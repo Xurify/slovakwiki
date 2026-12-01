@@ -11,6 +11,8 @@
     },
     "resolveJsonModule": true,
     "skipLibCheck": true,
+    "incremental": true,
+    "tsBuildInfoFile": "./.astro/tsconfig.tsbuildinfo",
     "sourceMap": true,
     "strict": true
   },
