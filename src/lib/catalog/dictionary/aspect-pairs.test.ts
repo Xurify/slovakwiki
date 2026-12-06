@@ -19,8 +19,7 @@ describe("aspect pairs", () => {
     }
   });
 
-  // A gloss that names its own aspect catches a pair written the wrong way round.
-  it("agree with an aspect the gloss names", () => {
+  it("aren't written the wrong way round against an aspect the gloss names", () => {
     for (const [imperfective, perfective] of aspectPairs) {
       expect(bySlug.get(imperfective)?.english, imperfective).not.toMatch(
         /\bperfective\b|\bpf\./i,
