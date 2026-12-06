@@ -5,19 +5,29 @@ import { words } from "$lib/catalog/entries";
 import { dictionaryPagePropsForSlug } from "./detail-page";
 
 import aspectPairs from "../../../../content/dictionary/aspect-pairs.json";
-import dictionaryWords from "../../../../content/dictionary/words.json";
 
-const dictionarySlugs = new Map(dictionaryWords.map((word) => [word.slug, word]));
 const bySlug = new Map(words.map((word) => [word.slug, word]));
 
 describe("aspect pairs", () => {
-  it("list existing verbs in words.json, imperfective first", () => {
+  it("list existing verbs, imperfective first", () => {
     for (const [imperfective, perfective] of aspectPairs) {
       for (const slug of [imperfective, perfective]) {
-        const word = dictionarySlugs.get(slug);
+        const word = bySlug.get(slug);
         expect(word, slug).toBeDefined();
         expect(word!.category, slug).toBe("Verbs");
       }
+    }
+  });
+
+  // A gloss that names its own aspect catches a pair written the wrong way round.
+  it("agree with an aspect the gloss names", () => {
+    for (const [imperfective, perfective] of aspectPairs) {
+      expect(bySlug.get(imperfective)?.english, imperfective).not.toMatch(
+        /\bperfective\b|\bpf\./i,
+      );
+      expect(bySlug.get(perfective)?.english, perfective).not.toMatch(
+        /\bimperfective\b|\bimpf\./i,
+      );
     }
   });
 
