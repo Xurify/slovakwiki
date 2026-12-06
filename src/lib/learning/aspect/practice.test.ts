@@ -7,10 +7,6 @@ import aspectPairs from "../../../../content/dictionary/aspect-pairs.json";
 import { aspectLesson } from "./lesson";
 import { aspectChoiceExercise, aspectItem, aspectPracticeItems } from "./practice";
 
-function slug(form: string): string {
-  return form.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-}
-
 const pairByVerb = new Map<string, [string, string]>();
 for (const [imperfective, perfective] of aspectPairs) {
   pairByVerb.set(imperfective!, [imperfective!, perfective!]);
@@ -56,7 +52,7 @@ describe("aspect choice cards", () => {
         task.choices.map((choice) => choice.id),
         item.id,
       ).toEqual(["imperfective", "perfective"]);
-      const [first, second] = item.options.map(slug);
+      const [first, second] = item.options.map((option) => option.toLowerCase());
       const pair = pairByVerb.get(first!) ?? pairByVerb.get(second!);
       if (!pair) continue;
       expect([first, second], item.id).toEqual(pair);
