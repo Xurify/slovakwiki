@@ -833,7 +833,7 @@
   {
     "slug": "stat",
     "slovak": "stať",
-    "english": "to happen; to become",
+    "english": "to happen; to become (stať sa)",
     "category": "Verbs",
     "examples": [
       {
@@ -24355,7 +24355,7 @@
   {
     "slug": "sadnut",
     "slovak": "sadnúť",
-    "english": "to sit down",
+    "english": "to sit down (sadnúť si); to perch; to fit (of clothes)",
     "category": "Verbs",
     "examples": [
       {
@@ -52803,7 +52803,7 @@
   {
     "slug": "rodit",
     "slovak": "rodiť",
-    "english": "to give birth; to bear",
+    "english": "to give birth; to bear; to be born (rodiť sa)",
     "category": "Verbs",
     "examples": [
       {
@@ -53571,7 +53571,7 @@
   {
     "slug": "stahovat",
     "slovak": "sťahovať",
-    "english": "to move; to relocate; to download",
+    "english": "to move house (sťahovať sa); to download; to pull down",
     "category": "Verbs",
     "examples": [
       {
