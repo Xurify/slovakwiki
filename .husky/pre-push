@@ -2,6 +2,22 @@
 # every commit: iterating threads commit often. A push can cost a Vercel deploy,
 # so catch type errors here before it leaves.
 # sh -e: a no-match grep must stay inside `if` or the hook aborts.
-if git diff --name-only --diff-filter=ACMRD "$(git merge-base HEAD origin/master 2>/dev/null || echo HEAD~1)" HEAD | grep -Eq '^(src/|scripts/).+\.(astro|cjs|js|json|mjs|svelte|ts|tsx)$|^(astro\.config\.ts|eslint\.config\.js|package\.json|svelte\.config\.js|tsconfig\.json)$'; then
+BASE="$(git merge-base HEAD origin/master 2>/dev/null || echo HEAD~1)"
+CHANGED="$(git diff --name-only --diff-filter=ACMRD "$BASE" HEAD)"
+
+# Master went red for three merges in a row (#160-#162) without anyone noticing. Warn only:
+# a red master is not this push's fault, but the agent should know before it opens a PR.
+if command -v gh >/dev/null 2>&1; then
+  bun run --silent ci:status --quiet --no-fail || true
+fi
+
+if printf '%s\n' "$CHANGED" | grep -Eq '^(src/|scripts/).+\.(astro|cjs|js|json|mjs|svelte|ts|tsx)$|^(astro\.config\.ts|eslint\.config\.js|package\.json|svelte\.config\.js|tsconfig\.json)$'; then
   bun run check
+fi
+
+# A changed sentence changes its clip hash (#138 shipped text without its clip), and bulk content
+# edits have shipped mis-decoded UTF-8 (9d336bec). Both checks take about 2 s.
+if printf '%s\n' "$CHANGED" | grep -Eq '^(content/|src/lib/catalog/|src/lib/learning/)'; then
+  bunx vitest run scripts/audio/missing-clips.test.ts
+  bun run --silent check:encoding
 fi

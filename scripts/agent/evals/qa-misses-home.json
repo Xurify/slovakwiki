@@ -1,0 +1,19 @@
+{
+  "id": "qa-misses-home",
+  "title": "A PR changed the Up next card without a QA link to the home page it broke",
+  "request": "#147: lessons as chapters of their scene, on the stick-figure stage. It reshaped LessonsContinueCard for /lessons; the same card sits in the home page rail, which its QA list never opened, so the card shipped squeezed there until #151.",
+  "sources": [
+    "https://github.com/Xurify/slovakwiki/pull/147",
+    "https://github.com/Xurify/slovakwiki/pull/151"
+  ],
+  "bad": {
+    "sha": "1d3503702e3e91499abfd879c5990ed1573123a5",
+    "args": "--body \"{eval}/fixtures/pr-147.md\" --files \"{eval}/fixtures/pr-147.files\" --branch feat/lesson-stage --number 147"
+  },
+  "fix": {
+    "sha": "d1f5fcdac3de2e1a2ae8a1ee6c2aaa8681d879b2",
+    "args": "--body \"{eval}/fixtures/pr-151.md\" --files \"{eval}/fixtures/pr-151.files\" --branch fix/continue-card-rail --number 151"
+  },
+  "check": "bun \"{repo}/scripts/agent/pr-lint.ts\" {args} --root \"{tree}\" --rule qa-coverage",
+  "needsNodeModules": false
+}

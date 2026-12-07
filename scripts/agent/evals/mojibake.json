@@ -1,0 +1,13 @@
+{
+  "id": "mojibake",
+  "title": "A commit said it fixed corrupted diacritics and left hundreds behind",
+  "request": "9d336bec: fix corrupted diacritics in mass-curated adverb examples. It replaced 123 example sets but left mis-decoded UTF-8 elsewhere in the dictionary, fixed later in 56dbda43.",
+  "sources": [
+    "https://github.com/Xurify/slovakwiki/commit/9d336bec",
+    "https://github.com/Xurify/slovakwiki/commit/56dbda43"
+  ],
+  "bad": { "sha": "9d336bec" },
+  "fix": { "sha": "56dbda43" },
+  "check": "bun \"{repo}/scripts/agent/text-encoding.ts\" --root \"{tree}\"",
+  "needsNodeModules": false
+}

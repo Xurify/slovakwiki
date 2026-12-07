@@ -1,0 +1,58 @@
+---
+import {
+  levelTestNavigation,
+  navigationIsActive,
+  primaryNavigation,
+  referenceNavigationGroups,
+  type NavigationGroup,
+} from "./navigation";
+
+interface Props {
+  pathname: string;
+}
+
+const { pathname } = Astro.props;
+
+const groups: NavigationGroup[] = [
+  { label: "Study", items: [...primaryNavigation, levelTestNavigation] },
+  ...referenceNavigationGroups,
+];
+---
+
+<footer class="sf">
+  <div class="sf-in">
+    <div class="sf-brand">
+      <a href="/" aria-label="Slovak Wiki home">
+        <svg viewBox="3 3 58 58" aria-hidden="true">
+          <use href="#site-mark"></use>
+        </svg>
+        <strong>Slovak Wiki</strong>
+      </a>
+      <p>Reference and practice for English speakers.</p>
+    </div>
+
+    <nav class="sf-nav" aria-label="Footer">
+      {
+        groups.map((group) => (
+          <div>
+            <p class="sf-gl">{group.label}</p>
+            <ul>
+              {group.items.map((item) => (
+                <li>
+                  <a
+                    href={item.href}
+                    aria-current={
+                      navigationIsActive(pathname, item.href) ? "page" : undefined
+                    }
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </nav>
+  </div>
+</footer>

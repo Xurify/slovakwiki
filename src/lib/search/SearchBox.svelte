@@ -18,17 +18,18 @@
     type SearchDocKind,
   } from "$lib/catalog/search/ui";
   import {
-    isDictionaryLookupReady,
     lookupDictionary,
+    lookupDictionaryFromEntries,
     mergeSearchResults,
-    warmDictionaryLookup,
   } from "./dictionary-lookup";
+  import { isSearchDocKind, type PagefindResultData } from "./pagefind-client";
   import {
-    getPagefind,
-    isSearchDocKind,
-    SEARCH_DEBOUNCE_MS,
-    type PagefindResultData,
-  } from "./pagefind-client";
+    fetchSearchShard,
+    hasSearchSeed,
+    isSplitPrefixKey,
+    searchInstantSnapshot,
+    warmInstantSearchSeed,
+  } from "./shard-client";
   import { cx } from "$lib/ui/classes";
 
   let {
@@ -60,15 +61,10 @@
   let inputEl = $state<HTMLInputElement | null>(null);
   let rootEl = $state<HTMLDivElement | null>(null);
   let searchGeneration = 0;
+  let splitPrefixTimer: ReturnType<typeof setTimeout> | undefined;
 
-  const TOPIC_KINDS = [
-    "grammar",
-    "case",
-    "pronunciation",
-    "lesson",
-    "listening",
-    "practice",
-  ];
+  /** Brief coalesce for 2-letter split prefixes so typing char 3 skips the 2-letter fallback. */
+  const SPLIT_PREFIX_COALESCE_MS = 12;
 
   const trimmedQuery = $derived(query.trim());
   const searching = $derived(loading || pending);
@@ -190,6 +186,7 @@
   async function runSearch(value: string): Promise<void> {
     const normalized = normalizeSearchText(value);
     const generation = ++searchGeneration;
+    clearTimeout(splitPrefixTimer);
 
     if (!normalized) {
       results = [];
@@ -199,82 +196,80 @@
       return;
     }
 
-    pending = true;
     unavailable = false;
 
-    if (results.length === 0 || !resultsMatchQuery(results, normalized)) {
-      results = [];
-      loading = true;
+    if (!hasSearchSeed()) {
+      pending = true;
+      loading = results.length === 0;
+      try {
+        await applyDictionaryFallback(normalized, generation);
+      } finally {
+        if (generation === searchGeneration) {
+          loading = false;
+          pending = false;
+        }
+      }
+      return;
     }
 
-    const apiPromise = getPagefind();
+    const instant = searchInstantSnapshot(normalized, 6);
+    const instantDictionary = lookupDictionaryFromEntries(instant.entries, normalized, 8);
+    const instantMerged = mergeSearchResults(
+      instantDictionary,
+      instant.topics,
+      8,
+      normalized,
+    );
+
+    if (instant.shardReady || !instant.shardKey) {
+      results = instantMerged;
+      activeIndex = 0;
+      loading = false;
+      pending = false;
+      return;
+    }
+
+    // Show instant hits immediately while the tiny 0.5–3 KB prefix shard loads.
+    if (instantMerged.length > 0) {
+      results = instantMerged;
+      activeIndex = 0;
+      loading = false;
+      pending = true;
+    } else if (results.length === 0 || !resultsMatchQuery(results, normalized)) {
+      results = [];
+      loading = true;
+      pending = true;
+    } else {
+      pending = true;
+    }
+
+    const shardKey = instant.shardKey;
+
+    if (isSplitPrefixKey(shardKey)) {
+      await new Promise<void>((resolve) => {
+        splitPrefixTimer = setTimeout(resolve, SPLIT_PREFIX_COALESCE_MS);
+      });
+      if (generation !== searchGeneration) {
+        return;
+      }
+    }
 
     try {
-      await new Promise<void>((resolve) => {
-        setTimeout(resolve, SEARCH_DEBOUNCE_MS);
-      });
-
+      await fetchSearchShard(shardKey);
       if (generation !== searchGeneration) {
         return;
       }
 
-      const api = await apiPromise;
-      if (generation !== searchGeneration) {
-        return;
-      }
-
-      if (!api) {
-        await applyDictionaryFallback(normalized, generation);
-        return;
-      }
-
-      unavailable = false;
-      void api.preload(normalized);
-
-      const [allResponse, topicResponse] = await Promise.all([
-        api.search(normalized),
-        api.search(normalized, { filters: { kind: { any: TOPIC_KINDS } } }),
-      ]);
-      if (generation !== searchGeneration) {
-        return;
-      }
-
-      const dictionaryPending = lookupDictionary(normalized);
-      const rawResults = [
-        ...topicResponse.results.slice(0, 6),
-        ...allResponse.results.slice(0, 8),
-      ];
-      const seenIds = new Set<string>();
-      const uniqueResults = rawResults.filter((item) => {
-        if (seenIds.has(item.id)) {
-          return false;
-        }
-        seenIds.add(item.id);
-        return true;
-      });
-      const page = await Promise.all(uniqueResults.map((result) => result.data()));
-
-      if (generation !== searchGeneration) {
-        return;
-      }
-
-      // Index still loading: show Pagefind hits now, merge dictionary hits when it lands.
-      if (page.length > 0 && !isDictionaryLookupReady()) {
-        results = mergeSearchResults([], page, 8, normalized);
-        activeIndex = 0;
-        loading = false;
-        pending = false;
-      }
-
-      const dictionaryHits = await dictionaryPending;
-      if (generation !== searchGeneration) {
-        return;
-      }
-
-      results = mergeSearchResults(dictionaryHits, page, 8, normalized);
+      const refreshed = searchInstantSnapshot(normalized, 6);
+      const refreshedDictionary = lookupDictionaryFromEntries(
+        refreshed.entries,
+        normalized,
+        8,
+      );
+      results = mergeSearchResults(refreshedDictionary, refreshed.topics, 8, normalized);
       activeIndex = 0;
     } catch {
-      if (generation === searchGeneration) {
+      if (generation === searchGeneration && results.length === 0) {
         await applyDictionaryFallback(normalized, generation);
       }
     } finally {
@@ -294,10 +289,9 @@
   }
 
   // Tabbing through the header should not drop a panel over the page, so a
-  // keyboard focus only warms the lookup; a click, typing or Down opens it.
+  // keyboard focus only warms the local seed; a click, typing or Down opens it.
   function onFocus(): void {
-    warmDictionaryLookup();
-    void getPagefind();
+    warmInstantSearchSeed();
     if (trimmedQuery) {
       openPanel();
       void runSearch(query);
@@ -381,6 +375,7 @@
 
   onDestroy(() => {
     searchGeneration += 1;
+    clearTimeout(splitPrefixTimer);
   });
 
   $effect(() => {
@@ -443,8 +438,7 @@
     class={fieldClass}
     role="search"
     onpointerenter={() => {
-      warmDictionaryLookup();
-      void getPagefind();
+      warmInstantSearchSeed();
     }}
   >
     <label class="sr-only" for={id}>Search Slovak Wiki</label>

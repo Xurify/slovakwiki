@@ -1,0 +1,253 @@
+{
+  "static": {
+    "files": 20924,
+    "bytes": 631477507,
+    "htmlFiles": 10270,
+    "dictionaryHtmlFiles": 10179,
+    "byTopLevel": {
+      "dictionary": {
+        "bytes": 584162107,
+        "files": 10186
+      },
+      "pagefind": {
+        "bytes": 13729109,
+        "files": 10441
+      },
+      "downloads": {
+        "bytes": 9493971,
+        "files": 2
+      },
+      "_astro": {
+        "bytes": 4784143,
+        "files": 79
+      },
+      "lessons": {
+        "bytes": 3889555,
+        "files": 51
+      },
+      "dev": {
+        "bytes": 3678464,
+        "files": 5
+      },
+      "frequency": {
+        "bytes": 3384705,
+        "files": 6
+      },
+      "grammar": {
+        "bytes": 2365979,
+        "files": 27
+      },
+      "episodes": {
+        "bytes": 2257789,
+        "files": 15
+      },
+      "(root)": {
+        "bytes": 903468,
+        "files": 18
+      },
+      "practice": {
+        "bytes": 855506,
+        "files": 15
+      },
+      "level-test": {
+        "bytes": 774434,
+        "files": 2
+      },
+      "lesson-covers": {
+        "bytes": 314244,
+        "files": 11
+      },
+      "icons": {
+        "bytes": 290986,
+        "files": 56
+      },
+      "pronunciation": {
+        "bytes": 250816,
+        "files": 6
+      },
+      "resources": {
+        "bytes": 194799,
+        "files": 1
+      },
+      "references": {
+        "bytes": 51117,
+        "files": 1
+      },
+      "glossary": {
+        "bytes": 49370,
+        "files": 1
+      },
+      "search": {
+        "bytes": 46945,
+        "files": 1
+      }
+    }
+  },
+  "functions": {
+    "files": 338,
+    "bytes": 35079527,
+    "byFunction": {
+      "_render.func": {
+        "bytes": 35079527,
+        "files": 338
+      }
+    }
+  },
+  "total": {
+    "files": 21262,
+    "bytes": 666557034
+  },
+  "heaviestRoutes": [
+    {
+      "route": "/dev/scenes",
+      "source": "static",
+      "rawBytes": 2683679,
+      "gzipBytes": 467001
+    },
+    {
+      "route": "/dev/images",
+      "source": "static",
+      "rawBytes": 535534,
+      "gzipBytes": 72933
+    },
+    {
+      "route": "/episodes/imperative",
+      "source": "static",
+      "rawBytes": 350757,
+      "gzipBytes": 55649
+    },
+    {
+      "route": "/dev/stick-figures",
+      "source": "static",
+      "rawBytes": 324316,
+      "gzipBytes": 47106
+    },
+    {
+      "route": "/episodes/telling-time",
+      "source": "static",
+      "rawBytes": 316079,
+      "gzipBytes": 50501
+    },
+    {
+      "route": "/episodes/future-tense",
+      "source": "static",
+      "rawBytes": 298193,
+      "gzipBytes": 47568
+    },
+    {
+      "route": "/episodes/possessives",
+      "source": "static",
+      "rawBytes": 284101,
+      "gzipBytes": 44700
+    },
+    {
+      "route": "/episodes/past-tense",
+      "source": "static",
+      "rawBytes": 270467,
+      "gzipBytes": 44896
+    },
+    {
+      "route": "/episodes/demonstratives",
+      "source": "static",
+      "rawBytes": 261158,
+      "gzipBytes": 42711
+    },
+    {
+      "route": "/episodes/what-bobik-says",
+      "source": "static",
+      "rawBytes": 261088,
+      "gzipBytes": 43191
+    },
+    {
+      "route": "/grammar/demonstratives",
+      "source": "static",
+      "rawBytes": 217541,
+      "gzipBytes": 23442
+    },
+    {
+      "route": "/lessons/grammar/mat-present",
+      "source": "static",
+      "rawBytes": 204022,
+      "gzipBytes": 30355
+    },
+    {
+      "route": "/practice",
+      "source": "static",
+      "rawBytes": 197525,
+      "gzipBytes": 27415
+    },
+    {
+      "route": "/resources",
+      "source": "static",
+      "rawBytes": 194799,
+      "gzipBytes": 20991
+    },
+    {
+      "route": "/lessons/grammar/demonstratives",
+      "source": "static",
+      "rawBytes": 184931,
+      "gzipBytes": 31692
+    },
+    {
+      "route": "/lessons/grammar/possessives",
+      "source": "static",
+      "rawBytes": 180768,
+      "gzipBytes": 32948
+    },
+    {
+      "route": "/lessons/grammar/aspect",
+      "source": "static",
+      "rawBytes": 163673,
+      "gzipBytes": 30638
+    },
+    {
+      "route": "/lessons/everyday/meet-someone",
+      "source": "static",
+      "rawBytes": 160242,
+      "gzipBytes": 29268
+    },
+    {
+      "route": "/grammar/motion-verbs",
+      "source": "static",
+      "rawBytes": 142834,
+      "gzipBytes": 20093
+    },
+    {
+      "route": "/",
+      "source": "static",
+      "rawBytes": 134037,
+      "gzipBytes": 20136
+    }
+  ],
+  "samples": [
+    {
+      "label": "Home",
+      "route": "/",
+      "source": "static",
+      "rawBytes": 134037,
+      "gzipBytes": 20136
+    },
+    {
+      "label": "Dictionary (dobrý)",
+      "route": "/dictionary/dobry",
+      "source": "static",
+      "rawBytes": 60038,
+      "gzipBytes": 11400
+    },
+    {
+      "label": "Longest verb (prichádzať)",
+      "route": "/dictionary/prichadzat",
+      "source": "static",
+      "rawBytes": 61010,
+      "gzipBytes": 11729
+    },
+    {
+      "label": "Shortest particle (tobôž)",
+      "route": "/dictionary/toboz",
+      "source": "static",
+      "rawBytes": 55569,
+      "gzipBytes": 10935
+    }
+  ],
+  "sitemapUrls": 10261
+}

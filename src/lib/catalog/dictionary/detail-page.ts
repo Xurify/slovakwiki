@@ -23,7 +23,6 @@ import {
   type FrequencyNeighbor,
 } from "$lib/catalog/dictionary/frequency-neighbors";
 import { frequencyListFor } from "$lib/catalog/frequency/load";
-import { contentCacheKey } from "$lib/build/cache-key";
 import type { ContentEntry, VerbAspect } from "$lib/catalog/types";
 
 /** The other member of an aspect pair, linked from this page. */
@@ -176,19 +175,4 @@ export function dictionaryPagePropsForSlug(
   wordBySlug ??= new Map(words.map((entry) => [entry.slug, entry]));
   const entry = wordBySlug.get(slug);
   return entry ? dictionaryPageProps(entry) : undefined;
-}
-
-export function dictionaryStaticPaths() {
-  return words.flatMap((entry) => {
-    const props = dictionaryPageProps(entry);
-    if (!props) return [];
-
-    return [
-      {
-        params: { slug: entry.slug },
-        props,
-        cacheKey: contentCacheKey(props),
-      },
-    ];
-  });
 }

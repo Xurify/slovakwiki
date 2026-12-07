@@ -1105,19 +1105,29 @@ function markVariants(entries: ContentEntry[]): ContentEntry[] {
 
 /**
  * Imperfective and perfective verbs point at each other. Pairs are listed in
- * `aspect-pairs.json` as [imperfective, perfective]. A pair with a missing
- * member, or with a variant form that has no page of its own, is left unmarked.
+ * `aspect-pairs.json` by spelling, as [imperfective, perfective]. A spelling
+ * that matches no verb with a page of its own, or more than one, leaves its
+ * pair unmarked.
  */
 function markAspectPairs(entries: ContentEntry[]): ContentEntry[] {
-  const bySlug = new Map(entries.map((entry) => [entry.slug, entry]));
-  const partnerBySlug = new Map<string, Pick<ContentEntry, "aspect" | "aspectPartner">>();
-  const hasOwnPage = (slug: string) => {
-    const entry = bySlug.get(slug);
-    return entry !== undefined && entry.variantOf === undefined;
+  const slugsBySpelling = new Map<string, string[]>();
+  for (const entry of entries) {
+    if (entry.category !== "Verbs" || entry.variantOf !== undefined) continue;
+    slugsBySpelling.set(entry.slovak, [
+      ...(slugsBySpelling.get(entry.slovak) ?? []),
+      entry.slug,
+    ]);
+  }
+  const soleSlug = (spelling: string) => {
+    const slugs = slugsBySpelling.get(spelling);
+    return slugs?.length === 1 ? slugs[0] : undefined;
   };
+  const partnerBySlug = new Map<string, Pick<ContentEntry, "aspect" | "aspectPartner">>();
 
-  for (const [imperfective, perfective] of aspectPairs) {
-    if (!hasOwnPage(imperfective) || !hasOwnPage(perfective)) continue;
+  for (const [imperfectiveSpelling, perfectiveSpelling] of aspectPairs) {
+    const imperfective = soleSlug(imperfectiveSpelling!);
+    const perfective = soleSlug(perfectiveSpelling!);
+    if (!imperfective || !perfective) continue;
     partnerBySlug.set(imperfective, {
       aspect: "imperfective",
       aspectPartner: perfective,
