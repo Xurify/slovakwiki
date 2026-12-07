@@ -37,6 +37,7 @@ export const PR_RULES = [
   "sections",
   "screenshots",
   "placeholders",
+  "repo-slug",
   "pinned-links",
   "preview-host",
   "preview-paths",
@@ -49,6 +50,8 @@ export type PrRule = (typeof PR_RULES)[number];
 
 const REPO_LINK =
   /https:\/\/github\.com\/Xurify\/slovakwiki\/(?:blob|tree)\/([^/\s)]+)\//g;
+const WRONG_REPO_SLUG =
+  /https?:\/\/(?:github\.com|raw\.githubusercontent\.com)\/xurify\/slovak\.wiki\/[^\s)<>\]"']*/gi;
 const URL_PATTERN = /https?:\/\/[^\s)<>\]"']+/g;
 
 function stripComments(body: string): string {
@@ -142,6 +145,15 @@ export function lintPr(input: PrInput, only?: readonly PrRule[]): PrProblem[] {
     ]) {
       if (body.includes(placeholder))
         add("placeholders", `template placeholder left in: ${placeholder}`);
+    }
+  }
+
+  if (want("repo-slug")) {
+    for (const [link] of body.matchAll(WRONG_REPO_SLUG)) {
+      add(
+        "repo-slug",
+        `wrong GitHub repo slug "Xurify/slovak.wiki" (use "Xurify/slovakwiki", no dot): ${link}`,
+      );
     }
   }
 

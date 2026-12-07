@@ -10,6 +10,7 @@
 import { access } from "node:fs/promises";
 import path from "node:path";
 
+import { fetchElevenLabsQuota, formatQuotaSummary } from "./quota";
 import {
   AUDIO_DIR,
   audioRelativePath,
@@ -40,6 +41,9 @@ async function main(): Promise<void> {
   let inManifest = 0;
   let uploaded = 0;
   let missing = 0;
+  let missingCharacters = 0;
+  let ungenerated = 0;
+  let ungeneratedCharacters = 0;
   let lemmaOnDisk = 0;
   let exampleOnDisk = 0;
   let lessonOnDisk = 0;
@@ -63,6 +67,11 @@ async function main(): Promise<void> {
     if (entry?.uploadedAt) uploaded += 1;
     if (!disk) {
       missing += 1;
+      missingCharacters += target.text.length;
+      if (!entry?.uploadedAt) {
+        ungenerated += 1;
+        ungeneratedCharacters += target.text.length;
+      }
       if (missingSamples.length < 8) {
         const who = target.characterId ? `/${target.characterId}` : "";
         missingSamples.push(`${target.kind}${who}: ${target.text} → ${relative}`);
@@ -80,12 +89,30 @@ async function main(): Promise<void> {
   console.log(
     `On disk (matched): ${onDisk} (lemma=${lemmaOnDisk}, example=${exampleOnDisk}, lesson=${lessonOnDisk})`,
   );
-  console.log(`Missing: ${missing}`);
+  console.log(
+    `Missing on disk: ${missing} (${missingCharacters.toLocaleString("en-US")} chars)`,
+  );
+  console.log(
+    `Ungenerated (not uploaded): ${ungenerated} (${ungeneratedCharacters.toLocaleString("en-US")} chars)`,
+  );
   console.log(
     `Manifest entries: ${Object.keys(manifest).length} (matched ${inManifest})`,
   );
   console.log(`Uploaded (manifest): ${uploaded}`);
   console.log(`Files in static/audio/{lemma,example,lesson}: ${fileCount}`);
+
+  const apiKey = process.env.ELEVENLABS_API_KEY?.trim();
+  if (apiKey) {
+    try {
+      const quota = await fetchElevenLabsQuota(apiKey);
+      console.log(formatQuotaSummary(quota, ungeneratedCharacters));
+    } catch (error: unknown) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.log(`ElevenLabs quota: unavailable (${message})`);
+    }
+  } else {
+    console.log("ElevenLabs quota: ELEVENLABS_API_KEY not set");
+  }
 
   if (missingSamples.length > 0) {
     console.log("Missing samples:");

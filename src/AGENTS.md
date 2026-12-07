@@ -168,7 +168,7 @@ The formatter wraps lines; **airiness is manual**. Keep markup breathable:
 1. Blank line between script clusters: imports → props → state → derived → effects/lifecycle → functions.
 2. Never crush control flow: `{#if}` / `{:else}` / `{#each}` / `{#key}` open on their own line, body indented, close on its own line.
 3. Blank line between major markup sections (`<nav>`, `<header>`, each `<section>`, `<footer>`).
-4. Long Tailwind: split into a multiline `cx("…", "…")` on the element. Do not hoist classes into local `const …Class = "…"` variables in the script; keep them on the markup they style.
+4. Long Tailwind: split into a multiline `cx("…", "…")` on the element. Do not hoist classes into local `const …Class = "…"` variables in the script (enforced by `src/lib/ui/no-class-vars.test.ts`); keep them on the markup they style.
 5. Sibling interactive elements (`<a>`, `<button>`, `<span>`) on separate lines inside flex/grid rows.
 
 ## Stack habits
@@ -182,7 +182,7 @@ The formatter wraps lines; **airiness is manual**. Keep markup breathable:
   - many files changed in one pass, or
   - types, exports, shared helpers, content loaders, learning/session logic, Astro pages/islands, or package scripts/config likely shifted
   - **any** new or edited file under `scripts/` (see **Scripts** above — mandatory)
-  - Skip for tiny copy-only or pure Tailwind class tweaks if `format` already ran. Fix failures before finishing — pre-commit runs `bun run check` only when staged files include `src/` or `scripts/` code (or root TS/Astro config); CI does not (only `format:check`).
+  - Skip for tiny copy-only or pure Tailwind class tweaks if `format` already ran. Fix failures before finishing — `.husky/pre-push` runs `bun run check` once before pushing when commits touch `src/`, `scripts/`, or root TS/Astro/Svelte/ESLint config; CI runs `test`, `eslint`, `format:check`, `check:encoding`, `pr:lint`, `typecheck`, and `build`.
 
 ## Checklist before finishing UI work
 

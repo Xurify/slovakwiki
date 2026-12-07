@@ -14,6 +14,7 @@
 //   node scripts/agent/page-check.cjs --save before.json                      # on master: record
 //   node scripts/agent/page-check.cjs --against before.json                   # on the branch: only new issues
 //   --widths 1280,390  --themes light,dark  --shots <dir> (JPEGs)  --max 20 (pages)
+//   --smoke  click primary interactive controls on each route (play/segments, practice options, search)
 //   --ignore <regex>  drop issues whose text matches, e.g. --ignore audio/ in a worktree with no
 //                     PUBLIC_AUDIO_BASE_URL (dev then 404s every clip that only lives on R2)
 //
@@ -330,6 +331,67 @@ function inspect({ phone }) {
   return issues;
 }
 
+async function runSmoke(page, route, add) {
+  const safeClick = async (locator, description) => {
+    const count = await locator.count();
+    if (count === 0) return false;
+    const target = locator.first();
+    if (!(await target.isVisible().catch(() => false))) return false;
+    if (!(await target.isEnabled().catch(() => false))) return false;
+    try {
+      await target.click({ timeout: 5_000 });
+      await page.waitForTimeout(250);
+      return true;
+    } catch (error) {
+      add(
+        "smoke",
+        `${description} click failed: ${String(error.message || error).split("\n")[0]}`,
+      );
+      return false;
+    }
+  };
+
+  if (/^\/(?:episodes|lessons)\//.test(route)) {
+    await safeClick(
+      page.locator("main button:has-text('Play'), main button:has-text('Listen')"),
+      "scene play button",
+    );
+    const segments = page.locator(
+      "main button[aria-label*='segment' i], main button[aria-label*='chapter' i], main button[aria-label*='part' i]",
+    );
+    if ((await segments.count()) >= 2) {
+      await safeClick(segments.nth(1), "second scene segment");
+    }
+  }
+
+  if (/^\/practice\//.test(route)) {
+    const clickedOption = await safeClick(
+      page.locator("main [role='radiogroup'] button, main button[aria-pressed]"),
+      "practice option",
+    );
+    if (clickedOption) {
+      await safeClick(
+        page.locator("main button:has-text('Check'), main button:has-text('Continue')"),
+        "practice check/continue",
+      );
+    }
+  }
+
+  const searchInput = page.locator("input[type='search']").first();
+  if (await searchInput.isVisible().catch(() => false)) {
+    try {
+      await searchInput.fill("kava", { timeout: 5_000 });
+      await page.waitForTimeout(300);
+      await searchInput.fill("", { timeout: 5_000 });
+    } catch (error) {
+      add(
+        "smoke",
+        `search input interaction failed: ${String(error.message || error).split("\n")[0]}`,
+      );
+    }
+  }
+}
+
 (async () => {
   const { chromium } = loadPlaywright();
   const list = routes().slice(0, Number(args.max));
@@ -434,6 +496,9 @@ function inspect({ phone }) {
         if (cls > 0.1) add("cls", `CLS ${cls.toFixed(3)} (over 0.1)`);
         for (const issue of await page.evaluate(inspect, { phone: width < 600 })) {
           add(issue.kind, issue.detail);
+        }
+        if (args.smoke && width === widths[0] && theme === themes[0]) {
+          await runSmoke(page, route, add);
         }
         if (args.shots) {
           const name = `${route.replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "") || "home"}-${width}-${theme}.jpg`;

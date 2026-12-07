@@ -97,4 +97,10 @@ describe("pr:lint", () => {
     );
     expect(lintPr(pr(broken), ["mojibake"])).toHaveLength(1);
   });
+
+  it("flags the wrong Xurify/slovak.wiki GitHub slug (#164-#170)", () => {
+    const wrongSlug = good.replaceAll("Xurify/slovakwiki", "Xurify/slovak.wiki");
+    expect(lintPr(pr(wrongSlug), ["repo-slug"])).toHaveLength(2);
+    expect(lintPr(pr(good), ["repo-slug"])).toEqual([]);
+  });
 });
