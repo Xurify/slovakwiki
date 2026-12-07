@@ -11,6 +11,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 import { EXAMPLE_DISPLAY_LIMIT } from "../../src/lib/catalog/dictionary/example-limits";
+import { clusterRefFor } from "../../src/lib/catalog/dictionary/related-clusters";
+import { words as catalogWords } from "../../src/lib/catalog/entries";
 import type { ContentEntry, Example } from "../../src/lib/catalog/types";
 import { lemmaToSlug } from "../../src/lib/catalog/frequency";
 import { ROOT } from "../lib/paths";
@@ -203,6 +205,7 @@ const verbsBySlug = new Map(
     .filter((word) => word.category === "Verbs")
     .map((word) => [word.slug, word]),
 );
+const catalogEntries = catalogWords.filter((entry) => entry.kind === "word");
 const clusters = JSON.parse(readFileSync(CLUSTERS_PATH, "utf8")) as Record<
   string,
   string[]
@@ -221,10 +224,11 @@ for (const word of verbsBySlug.values()) {
   const alt = `aspect-${lemmaToSlug(partner.slovak)}-${lemmaToSlug(word.slovak)}`;
   if (clusters[key] || clusters[alt]) continue;
 
-  const a = word.slug;
-  const b = partner.slug;
-  const [first, second] = a < b ? [a, b] : [b, a];
-  clusters[`aspect-${first}-${second}`] = [first, second];
+  const [first, second] = word.slug < partner.slug ? [word, partner] : [partner, word];
+  clusters[`aspect-${first.slug}-${second.slug}`] = [
+    clusterRefFor(first, catalogEntries),
+    clusterRefFor(second, catalogEntries),
+  ];
   clusterAdded += 1;
 }
 

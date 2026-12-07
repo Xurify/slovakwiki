@@ -10,6 +10,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { resolveClusterRef } from "../../src/lib/catalog/dictionary/related-clusters";
 import type { ContentEntry } from "../../src/lib/catalog/types";
 import { words } from "../../src/lib/catalog/entries";
 import { ROOT } from "../lib/paths";
@@ -25,12 +26,12 @@ const MAX_PEERS = 4;
 
 function expandClusters(
   clusters: Record<string, string[]>,
-  knownSlugs: Set<string>,
+  entries: readonly ContentEntry[],
 ): Map<string, string[]> {
   const peers = new Map<string, Map<string, number>>();
 
   for (const [name, members] of Object.entries(clusters)) {
-    const live = members.filter((slug) => knownSlugs.has(slug));
+    const live = members.map((ref) => resolveClusterRef(ref, entries).slug);
     if (live.length < 2) {
       console.warn(`Cluster "${name}" has fewer than 2 live slugs — skipped`);
       continue;
@@ -67,10 +68,10 @@ async function main(): Promise<void> {
     string[]
   >;
 
-  const known = new Set(
-    words.filter((entry) => entry.kind === "word").map((entry) => entry.slug),
+  const peerMap = expandClusters(
+    clusters,
+    words.filter((entry) => entry.kind === "word"),
   );
-  const peerMap = expandClusters(clusters, known);
 
   let filled = 0;
   let skippedHasRelated = 0;
