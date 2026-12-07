@@ -266,7 +266,7 @@
 
 <div
   class={cx(
-    "mx-auto w-full transition-[max-width] duration-300 ease-out",
+    "mx-auto w-full",
     compact && "max-w-[280px] sm:max-w-[300px] lg:max-w-none",
   )}
 >
@@ -307,7 +307,7 @@
         onclick={onstart}
       >
         <span
-          class="inline-flex h-11 items-center gap-2 rounded-full bg-white/95 pr-5 pl-4 text-sm font-semibold text-black shadow-(--shadow-float) transition-[background-color,scale] duration-150 ease-out group-hover:bg-white group-active:scale-[0.97] sm:h-12 sm:text-base"
+          class="inline-flex h-11 items-center gap-2 rounded-full bg-white/95 pr-5 pl-4 text-sm font-semibold text-black shadow-(--shadow-float) transition-[background-color] duration-150 ease-out group-hover:bg-white sm:h-12 sm:text-base"
           aria-hidden="true"
         >
           <svg class="size-5 fill-current" viewBox="0 0 24 24">

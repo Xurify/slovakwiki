@@ -2,6 +2,7 @@
   import { untrack, type Component } from "svelte";
   import { cubicInOut } from "svelte/easing";
 
+  import { playClockFrame } from "$lib/audio/play-clock";
   import { PlayTween } from "$lib/stick-figure/play-motion.svelte";
 
   import {
@@ -169,7 +170,23 @@
     if (!ids.length || !own?.parentElement || !width || !height) return;
     const frameView = shown;
     const root = own.parentElement;
-    let frame = requestAnimationFrame(function measure() {
+    let visible = true;
+    let cancel = (): void => {};
+    // The first measure runs on the wall clock, so a resize while paused still lands.
+    const measureNow = (): void => {
+      const frame = requestAnimationFrame(measure);
+      cancel = () => cancelAnimationFrame(frame);
+    };
+    // Each read forces a layout, so stop while the stage is paused or scrolled away.
+    const observer = new IntersectionObserver(([entry]) => {
+      const now = entry?.isIntersecting ?? true;
+      if (now === visible) return;
+      visible = now;
+      cancel();
+      if (visible) measureNow();
+    });
+
+    const measure = (): void => {
       const stage = own.getBoundingClientRect();
       let changed = false;
       const next: Record<string, ThingBox | null> = {};
@@ -202,10 +219,16 @@
               1;
       }
       if (changed) drawnAt = next;
-      // Carried things move every frame, so this keeps measuring.
-      frame = requestAnimationFrame(measure);
-    });
-    return () => cancelAnimationFrame(frame);
+      // Carried things move every frame, so this keeps measuring while play time runs.
+      cancel = visible ? playClockFrame(measure) : () => {};
+    };
+
+    measureNow();
+    observer.observe(own);
+    return () => {
+      cancel();
+      observer.disconnect();
+    };
   });
   /** Which thing the Tab key lands on: the last one focused, so leaving and coming back keeps the place. */
   let tabStop = $state(0);

@@ -319,10 +319,7 @@
   {/if}
 
   {#key listKey}
-    <div
-      in:fade={canAnimateList ? { duration: 140 } : undefined}
-      out:fade={canAnimateList ? { duration: 100 } : undefined}
-    >
+    <div in:fade={canAnimateList ? { duration: 140 } : undefined}>
       {#if waitingForFilteredView}
         <ul
           class="m-0 list-none p-0"

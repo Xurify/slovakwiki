@@ -305,7 +305,7 @@
     </div>
 
     <div
-      class="h-1 bg-slate-200"
+      class="h-1 overflow-hidden bg-slate-200"
       role="progressbar"
       aria-label="Test progress"
       aria-valuemin={0}
@@ -313,8 +313,8 @@
       aria-valuenow={Math.max(0, index)}
     >
       <div
-        class="h-full bg-blue-600 transition-[width] duration-200 ease-out"
-        style:width={`${(finished ? 1 : progress) * 100}%`}
+        class="h-full bg-blue-600 transition-transform duration-200 ease-out"
+        style:transform={`translateX(${((finished ? 1 : progress) - 1) * 100}%)`}
       ></div>
     </div>
   </header>

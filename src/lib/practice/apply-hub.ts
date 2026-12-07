@@ -33,7 +33,7 @@ function paintBrowse(view: PracticeHubView): void {
     const bar = track.querySelector<HTMLElement>("[data-track-bar]");
 
     if (done) done.textContent = String(doneCount);
-    if (bar) bar.style.width = `${pct}%`;
+    if (bar) bar.style.transform = `translateX(${pct - 100}%)`;
   }
 }
 

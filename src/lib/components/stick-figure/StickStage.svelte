@@ -2538,9 +2538,8 @@
       <!-- The place is in the server's HTML, so the first paint shows it. Only the cast
            waits to be measured and seated, then fades in. -->
       <div
-        class="pointer-events-none absolute inset-0 transition-[opacity,filter] duration-900 ease-in-out motion-reduce:transition-none"
+        class="pointer-events-none absolute inset-0 transition-opacity duration-900 ease-in-out motion-reduce:transition-none"
         style:opacity={revealed ? 1 : 0}
-        style:filter={revealed ? "none" : "brightness(0.78) saturate(0.8)"}
       >
         <!-- Unmeasured, the server's render and the first frame would draw the cast tiny in a corner. -->
         {#if measured}
@@ -2561,12 +2560,11 @@
             <div
               class="pointer-events-none absolute"
               style:bottom="{FLOOR}px"
-              style:left="{stageX(frame, { x: piece.x, y: 0 }) -
-                frame.figureWidth / 2 -
-                (piece.kind === 'chair'
-                  ? (piece.facing ?? 1) * chairOut(chair) * unit
-                  : 0)}px"
+              style:left="{stageX(frame, { x: piece.x, y: 0 }) - frame.figureWidth / 2}px"
               style:width="{frame.figureWidth}px"
+              style:transform={piece.kind === "chair"
+                ? `translateX(${-(piece.facing ?? 1) * chairOut(chair) * unit}px)`
+                : undefined}
             >
               <StickFurniture
                 {piece}
