@@ -10,6 +10,7 @@ import { frequencyStatic } from "./src/integrations/frequency-static";
 import { groupedSitemap } from "./src/integrations/grouped-sitemap";
 import { onDemandRoutes } from "./src/integrations/on-demand-routes";
 import { pagefindSearch } from "./src/integrations/pagefind-search";
+import { searchShards } from "./src/integrations/search-shards";
 import { SITE_ORIGIN } from "./src/lib/seo/site";
 
 // Every retained Vercel deployment counts toward Deployment Storage, and the ~7k
@@ -33,6 +34,7 @@ export default defineConfig({
     pagefindSearch(),
     dictionaryDownloads(),
     dictionaryIndex(),
+    searchShards(),
     frequencyStatic(),
     onDemandRoutes(renderDictionaryOnDemand ? ["src/pages/dictionary/[slug].astro"] : []),
   ],

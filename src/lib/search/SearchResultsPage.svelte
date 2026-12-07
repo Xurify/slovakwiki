@@ -22,6 +22,13 @@
     type PagefindSearchResult,
   } from "./pagefind-client";
   import {
+    fetchSearchShard,
+    hasSearchSeed,
+    isSplitPrefixKey,
+    searchInstantSnapshot,
+    warmInstantSearchSeed,
+  } from "./shard-client";
+  import {
     clearRecentQueries,
     pushRecentQuery,
     readRecentQueries,
@@ -69,18 +76,11 @@
     url: string;
   }
 
-  const TYPE_DELAY_MS = 250;
+  const BACKGROUND_DELAY_MS = 300;
+  const SPLIT_PREFIX_COALESCE_MS = 12;
   const EXAMPLE_PREVIEW = 3;
   const EXAMPLE_PAGE = 20;
   const TOPIC_LIMIT = 12;
-  const TOPIC_KINDS = [
-    "grammar",
-    "case",
-    "pronunciation",
-    "lesson",
-    "listening",
-    "practice",
-  ];
 
   let mounted = $state(false);
   let query = $state("");
@@ -96,8 +96,7 @@
   let examplesExhausted = $state(false);
   let loadingExamples = $state(false);
   let pagefindPending = $state(false);
-  /** Only the first search waits on the dictionary index; later ones match instantly. */
-  let wordsPending = $state(false);
+  let shardPending = $state(false);
   let pagefindUnavailable = $state(false);
 
   let recentQueries = $state<RecentQuery[]>([]);
@@ -110,7 +109,8 @@
   let spellingCandidates: SpellingCandidate[] | null = null;
   let exampleCursor = 0;
   let generation = 0;
-  let typeTimer: ReturnType<typeof setTimeout> | undefined;
+  let backgroundTimer: ReturnType<typeof setTimeout> | undefined;
+  let splitPrefixTimer: ReturnType<typeof setTimeout> | undefined;
 
   const shownQuery = $derived(corrected?.to ?? activeQuery);
 
@@ -141,7 +141,7 @@
       : Math.max(examples.length, exampleHits.length - coveredUrls.size),
   );
   const totalCount = $derived(wordCount + topicRows.length + exampleCount);
-  const nothingFound = $derived(totalCount === 0 && !pagefindPending);
+  const nothingFound = $derived(totalCount === 0 && !shardPending && !pagefindPending);
 
   const visibleExamples = $derived(
     filter === "examples" ? examples : examples.slice(0, EXAMPLE_PREVIEW),
@@ -183,21 +183,15 @@
     return dictionary;
   }
 
-  async function searchPagefind(
+  async function searchPagefindExamples(
     normalized: string,
-  ): Promise<{ examples: PagefindSearchResult[]; topics: PagefindResultData[] } | null> {
+  ): Promise<PagefindSearchResult[] | null> {
     const api = await getPagefind();
     if (!api) return null;
 
     try {
-      const [words, others] = await Promise.all([
-        api.search(normalized, { filters: { kind: "word" } }),
-        api.search(normalized, { filters: { kind: { any: TOPIC_KINDS } } }),
-      ]);
-      const topicData = await Promise.all(
-        others.results.slice(0, TOPIC_LIMIT).map((result) => result.data()),
-      );
-      return { examples: words.results, topics: topicData };
+      const words = await api.search(normalized, { filters: { kind: "word" } });
+      return words.results;
     } catch {
       return null;
     }
@@ -216,88 +210,173 @@
     filter = "all";
   }
 
+  function applyLocalResults(
+    value: string,
+    entries: readonly PreparedEntry[],
+    topicHits: readonly PagefindResultData[],
+  ): { namesTopic: boolean; words: WordResults } {
+    const words = buildWordResults(value, entries);
+    wordResults = words;
+    const leadTopicId =
+      words.best?.type === "pronoun" ? words.best.pronoun.topicId : undefined;
+    const named = namedTopicHits(topicHits);
+    topicRows = groupTopicHits(
+      words.best ? named : topicHits,
+      topics,
+      leadTopicId,
+    );
+    return { words, namesTopic: named.length > 0 };
+  }
+
+  async function enrichInBackground(
+    value: string,
+    current: number,
+    options: { remember: boolean; spell: boolean; topicHits: readonly PagefindResultData[] },
+  ): Promise<void> {
+    if (current !== generation) return;
+
+    syncUrl(value, !options.spell);
+    pagefindPending = true;
+
+    const normalized = normalizeSearchText(value);
+    const examplesPromise = searchPagefindExamples(normalized);
+
+    let currentWords = wordResults;
+    const namesTopic = namedTopicHits(options.topicHits).length > 0;
+
+    // Only fetch the full browse index when the shard had no best match (typos / mid-word fallback).
+    if (!currentWords.best && !namesTopic && options.spell) {
+      const fullIndex = await ensureDictionary();
+      if (current !== generation) return;
+
+      if (fullIndex.length > 0) {
+        const fullWords = buildWordResults(value, fullIndex);
+        if (fullWords.best || fullWords.others.length > currentWords.others.length) {
+          const applied = applyLocalResults(value, fullIndex, options.topicHits);
+          currentWords = applied.words;
+        }
+      }
+
+      const foundExamples = await examplesPromise;
+      if (current !== generation) return;
+      pagefindUnavailable = foundExamples === null;
+
+      if (!currentWords.best && fullIndex.length > 0) {
+        spellingCandidates ??= buildSpellingCandidates(fullIndex);
+        const fix = suggestSpelling(value, spellingCandidates)?.text ?? null;
+        const empty =
+          currentWords.others.length === 0 && (foundExamples?.length ?? 0) === 0;
+
+        if (fix && empty) {
+          if (options.remember) rememberQuery(fix);
+          await showCorrected(value, fix, current);
+          return;
+        }
+        suggestion = fix;
+      }
+
+      if (options.remember) rememberQuery(value);
+      applyExamples(foundExamples);
+      await loadMoreExamples(EXAMPLE_PREVIEW, current, value);
+
+      if (suggestion && examples.some((item) => usesWholeWord(item.example, value))) {
+        suggestion = null;
+      }
+      return;
+    }
+
+    const foundExamples = await examplesPromise;
+    if (current !== generation) return;
+
+    pagefindUnavailable = foundExamples === null;
+    if (options.remember) rememberQuery(value);
+    applyExamples(foundExamples);
+    await loadMoreExamples(EXAMPLE_PREVIEW, current, value);
+  }
+
   /** `remember` stores the query once it resolves, so a corrected typo is saved as the fix. */
   async function runSearch(
     raw: string,
-    { spell = true, remember = false } = {},
+    { spell = true, remember = false, immediateBackground = false } = {},
   ): Promise<void> {
     const value = raw.trim();
     const current = ++generation;
-    clearTimeout(typeTimer);
-    syncUrl(value, !spell);
+    clearTimeout(backgroundTimer);
+    clearTimeout(splitPrefixTimer);
     resetResults();
     activeQuery = value;
 
     if (!value) {
+      syncUrl("", false);
       pagefindPending = false;
-      wordsPending = false;
+      shardPending = false;
       return;
     }
 
-    wordsPending = dictionary === null;
-    pagefindPending = true;
-    const pagefindPromise = searchPagefind(normalizeSearchText(value));
-    const index = await ensureDictionary();
-    if (current !== generation) return;
-    wordsPending = false;
-
-    const words = buildWordResults(value, index);
-    wordResults = words;
-
-    const found = await pagefindPromise;
-    if (current !== generation) return;
-
-    pagefindUnavailable = found === null;
-
-    const namesTopic = namedTopicHits(found?.topics ?? []).length > 0;
-
-    if (!words.best && !namesTopic && spell && index.length > 0) {
-      spellingCandidates ??= buildSpellingCandidates(index);
-      const fix = suggestSpelling(value, spellingCandidates)?.text ?? null;
-      // A lesson that happens to mention the typo doesn't make it a word.
-      const empty = words.others.length === 0 && (found?.examples.length ?? 0) === 0;
-
-      if (fix && empty) {
-        if (remember) rememberQuery(fix);
-        await showCorrected(value, fix, current);
-        return;
-      }
-      suggestion = fix;
+    if (immediateBackground) {
+      syncUrl(value, !spell);
     }
 
-    if (remember) rememberQuery(value);
-    applyPagefind(found);
-    await loadMoreExamples(EXAMPLE_PREVIEW, current, value);
+    let topicHits: PagefindResultData[] = [];
 
-    if (suggestion && examples.some((item) => usesWholeWord(item.example, value))) {
-      suggestion = null;
+    if (hasSearchSeed()) {
+      const instant = searchInstantSnapshot(value, TOPIC_LIMIT);
+      topicHits = instant.topics;
+      applyLocalResults(value, instant.entries, instant.topics);
+
+      if (!instant.shardReady && instant.shardKey) {
+        shardPending = true;
+        const shardKey = instant.shardKey;
+
+        if (isSplitPrefixKey(shardKey)) {
+          await new Promise<void>((resolve) => {
+            splitPrefixTimer = setTimeout(resolve, SPLIT_PREFIX_COALESCE_MS);
+          });
+          if (current !== generation) return;
+        }
+
+        await fetchSearchShard(shardKey);
+        if (current !== generation) return;
+
+        const refreshed = searchInstantSnapshot(value, TOPIC_LIMIT);
+        topicHits = refreshed.topics;
+        applyLocalResults(value, refreshed.entries, refreshed.topics);
+        shardPending = false;
+      } else {
+        shardPending = false;
+      }
+    } else {
+      shardPending = dictionary === null;
+      const fullIndex = await ensureDictionary();
+      if (current !== generation) return;
+      shardPending = false;
+      applyLocalResults(value, fullIndex, []);
+    }
+
+    if (immediateBackground) {
+      await enrichInBackground(value, current, { spell, remember, topicHits });
+    } else {
+      pagefindPending = true;
+      backgroundTimer = setTimeout(() => {
+        void enrichInBackground(value, current, { spell, remember, topicHits });
+      }, BACKGROUND_DELAY_MS);
     }
   }
 
   async function showCorrected(from: string, to: string, current: number): Promise<void> {
     const index = await ensureDictionary();
-    const words = buildWordResults(to, index);
-    const found = await searchPagefind(normalizeSearchText(to));
+    const snapshot = hasSearchSeed() ? searchInstantSnapshot(to, TOPIC_LIMIT) : null;
+    const foundExamples = await searchPagefindExamples(normalizeSearchText(to));
     if (current !== generation) return;
 
-    wordResults = words;
+    applyLocalResults(to, index, snapshot?.topics ?? []);
     corrected = { from, to };
-    applyPagefind(found);
+    applyExamples(foundExamples);
     await loadMoreExamples(EXAMPLE_PREVIEW, current, to);
   }
 
-  function applyPagefind(
-    found: { examples: PagefindSearchResult[]; topics: PagefindResultData[] } | null,
-  ): void {
-    const leadTopicId =
-      wordResults.best?.type === "pronoun" ? wordResults.best.pronoun.topicId : undefined;
-    const topicHits = found?.topics ?? [];
-    topicRows = groupTopicHits(
-      wordResults.best ? namedTopicHits(topicHits) : topicHits,
-      topics,
-      leadTopicId,
-    );
-    exampleHits = found?.examples ?? [];
+  function applyExamples(foundExamples: PagefindSearchResult[] | null): void {
+    exampleHits = foundExamples ?? [];
     examplesExhausted = exampleHits.length === 0;
     pagefindPending = false;
   }
@@ -361,8 +440,7 @@
 
   function onInput(event: Event): void {
     query = (event.currentTarget as HTMLInputElement).value;
-    clearTimeout(typeTimer);
-    typeTimer = setTimeout(() => void runSearch(query), TYPE_DELAY_MS);
+    void runSearch(query);
   }
 
   function resultLinks(): HTMLAnchorElement[] {
@@ -394,20 +472,21 @@
 
   function onSubmit(event: SubmitEvent): void {
     event.preventDefault();
-    void runSearch(query, { remember: true });
+    void runSearch(query, { remember: true, immediateBackground: true });
   }
 
   function pickRecent(value: string): void {
     query = value;
-    void runSearch(value, { remember: true });
+    void runSearch(value, { remember: true, immediateBackground: true });
   }
 
   function searchInstead(value: string): void {
     query = value;
-    void runSearch(value, { spell: false });
+    void runSearch(value, { spell: false, immediateBackground: true });
   }
 
   onMount(() => {
+    warmInstantSearchSeed();
     recentQueries = readRecentQueries(localStorage);
     viewed = readSearchHistory(localStorage);
 
@@ -417,13 +496,18 @@
     mounted = true;
 
     if (initial) {
-      void runSearch(initial, { spell: params.get("spell") !== "off", remember: true });
+      void runSearch(initial, {
+        spell: params.get("spell") !== "off",
+        remember: true,
+        immediateBackground: true,
+      });
     }
   });
 
   onDestroy(() => {
     generation += 1;
-    clearTimeout(typeTimer);
+    clearTimeout(backgroundTimer);
+    clearTimeout(splitPrefixTimer);
   });
 </script>
 
@@ -470,16 +554,16 @@
       onvisit={visit}
     />
   </div>
-{:else if wordsPending}
-  <p class="sr-only" role="status">Loading results…</p>
-
-  <SearchSkeleton variant="results" />
+{:else if shardPending && totalCount === 0}
+  <div class="mt-6">
+    <DotLoader label="Searching…" />
+  </div>
 {:else}
   <!-- svelte-ignore a11y_no_static_element_interactions -->
   <div
     class="mt-5 flex flex-col gap-8"
     aria-live="polite"
-    aria-busy={pagefindPending}
+    aria-busy={shardPending || pagefindPending}
     bind:this={resultsEl}
     onkeydown={onResultsKeydown}
   >
@@ -629,12 +713,15 @@
       </section>
     {/if}
 
-    {#if pagefindPending && topicRows.length === 0 && examples.length === 0}
-      <DotLoader label="Searching lessons and examples…" />
+    {#if pagefindPending && examples.length === 0}
+      <DotLoader
+        label={wordCount === 0 && topicRows.length === 0
+          ? "Searching…"
+          : "Searching examples…"}
+      />
     {:else if pagefindUnavailable}
       <p class="m-0 text-sm text-slate-500">
-        Lessons and example sentences can't be searched right now: the search index isn't
-        built yet.
+        Example sentences can't be searched right now: the search index isn't built yet.
       </p>
     {/if}
 

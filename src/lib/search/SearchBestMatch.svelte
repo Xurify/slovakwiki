@@ -1,5 +1,6 @@
 <script lang="ts">
   import { panelClass, tagClass } from "$lib/components/ui/system-ui";
+  import { searchFormsForLemma } from "$lib/catalog/search/forms";
   import { pronounById, wordCategoryLabel } from "$lib/catalog/search/pronouns";
   import { normalizeSearchText } from "$lib/catalog/search/ui";
 
@@ -26,11 +27,18 @@
   );
   const entry = $derived(match.entry);
   const entryHref = $derived(entry ? dictionaryEntryHref(entry) : undefined);
-  const formsShown = $derived(
-    match.type === "word" && match.entry.formsVerified
-      ? [...new Set(match.entry.forms ?? [])].slice(0, 16)
-      : [],
-  );
+  const formsShown = $derived.by(() => {
+    if (match.type !== "word" || !match.entry.formsVerified) {
+      return [];
+    }
+    const generated = searchFormsForLemma(
+      match.entry.slovak,
+      match.entry.category,
+      match.entry.gender,
+    );
+    const source = generated.length > 0 ? generated : (match.entry.forms ?? []);
+    return [...new Set(source)].slice(0, 16);
+  });
   const related = $derived(
     match.type === "pronoun"
       ? match.pronoun.related
