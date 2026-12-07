@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  lookupDictionaryFromEntries,
   mergeSearchResults,
+  prepareEntry,
   scoreDictionaryEntry,
   type DictionaryIndexEntry,
 } from "./dictionary-lookup";
@@ -67,6 +69,15 @@ describe("dictionary lookup scoring", () => {
 
     const hovorit = entry("hovorit", "hovoriť", "to speak; to talk");
     expect(scoreDictionaryEntry(hovorit, "to speak")).toBe(3);
+  });
+
+  it("resolves inflected pronoun forms like tohto and mojej in header lookup", () => {
+    const entries = [
+      prepareEntry(entry("tento", "tento", "this")),
+      prepareEntry(entry("moj", "môj", "my")),
+    ];
+    expect(lookupDictionaryFromEntries(entries, "tohto")[0]?.meta.title).toBe("tento");
+    expect(lookupDictionaryFromEntries(entries, "mojej")[0]?.meta.title).toBe("môj");
   });
 });
 

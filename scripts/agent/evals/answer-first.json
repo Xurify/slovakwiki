@@ -1,0 +1,16 @@
+{
+  "id": "answer-first",
+  "title": "The right answer was option 1 in most lesson questions",
+  "request": "#146: mix the order of answers in lessons and practice. Authors wrote the right answer first and the player kept that order, so pressing 1 every time passed 41 of 45 lesson choice questions.",
+  "sources": ["https://github.com/Xurify/slovakwiki/pull/146"],
+  "bad": { "sha": "afc15847" },
+  "fix": { "sha": "6697a3e0" },
+  "copy": [
+    {
+      "from": "answer-first.check.ts",
+      "to": "src/lib/learning/answer-first.eval.test.ts"
+    }
+  ],
+  "check": "bunx vitest run src/lib/learning/answer-first.eval.test.ts",
+  "needsNodeModules": true
+}

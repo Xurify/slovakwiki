@@ -24,6 +24,25 @@ Domain-specific authoring and pipelines live next to the work — not here:
 | Stick-figure scenes, stage & talks          | [`docs/agents/stick-figure-scenes.md`](docs/agents/stick-figure-scenes.md)  |
 | PR templates, QA links & preview rules      | [`docs/agents/pull-requests.md`](docs/agents/pull-requests.md)              |
 
+## Prove your work
+
+Run these yourself instead of asking the owner to look. Each one exits non-zero when it finds something.
+
+| Check                                                  | Command                                                                                                 |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| Is master CI red, and which step failed                | `bun run ci:status` at the start of a task and before opening a PR; pre-push prints it too              |
+| Which pages this branch's files render on              | `bun run pages:affected -- --why` (`--urls --base <server>` for concrete URLs)                          |
+| Sweep those pages: errors, overflow, contrast, focus   | `bun run pages:check -- --base http://localhost:4321 --state returning` (Playwright; dev server first)  |
+| The same on a Vercel preview, past its login           | `bun run pages:check -- --base https://slovakwiki-git-<branch>-xurifys-projects.vercel.app`             |
+| Seeded learner progress for a page check or screenshot | `bun scripts/agent/demo-state.ts fresh\|returning\|finished` prints the localStorage to load            |
+| PR body against the template, diff and routes          | `bun run pr:lint -- --body <file>` before `gh pr create`, `--pr <n>` after                              |
+| Mis-decoded UTF-8 or `?` in place of letters           | `bun run check:encoding`                                                                                |
+| Replay past agent failures                             | `bun run evals` (specs in `scripts/agent/evals/`; each must fail on the bad commit and pass on its fix) |
+
+Pass `pages:check` `--ignore audio/` when dev has no `PUBLIC_AUDIO_BASE_URL` and lesson clips 404.
+
+A worktree gets the main checkout's `.env` (R2, ElevenLabs, audio host) when `bun install` runs (`scripts/agent/link-env.sh`; `bun run env:link` by hand). With `.env` present, R2 uploads and ElevenLabs work from any local worktree. Only a cloud session linked to a computer cannot reach R2.
+
 **Don't stop to ask. Execute autonomously end-to-end.** Never end a turn on a question or ask the user whether to proceed. Do not ask "should I start on this?", "do you want me to do X?", or ask for permission to run tools, audio generation, tests, or bug fixes. Take the option you recommend, execute it completely, verify with tests, and report only when finished. Use models to invent, and code to enforce ($token-minimization). Taking away something learners already have is the exception (Pull requests → **Removed**).
 
 ## Tooling

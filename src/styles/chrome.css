@@ -1,0 +1,248 @@
+@reference "../styles.css";
+
+@layer components {
+  .sh-skip {
+    @apply fixed left-3 top-3 z-[100] -translate-y-[160%] rounded-(--control-radius) bg-(--surface) px-3.5 py-2.5 font-bold text-(--accent-strong) shadow-(--shadow-border) transition-transform focus:translate-y-0;
+  }
+
+  .sh {
+    @apply sticky top-0 z-50 border-b border-panel-inverse-ink/12 bg-panel-inverse;
+  }
+
+  .sh.is-open {
+    @apply z-[80];
+  }
+
+  .sh-in {
+    @apply mx-auto flex min-h-(--header-height) w-[min(var(--workspace-max),calc(100%-48px))] items-center gap-8 max-[800px]:w-[calc(100%-28px)] max-[800px]:flex-wrap max-[800px]:gap-x-3 max-[800px]:gap-y-2.5 max-[800px]:py-3 max-[480px]:w-[calc(100%-24px)];
+  }
+
+  .sh-brand {
+    @apply inline-flex shrink-0 items-center gap-2.5 leading-none;
+  }
+
+  .sh-brand svg {
+    @apply size-7;
+  }
+
+  .sh-brand strong {
+    @apply font-serif text-[1.05rem] font-semibold leading-none tracking-tight text-panel-inverse-ink;
+  }
+
+  .sh-srch {
+    @apply relative w-full max-w-[540px] min-w-0 flex-1;
+  }
+
+  .sh-srch-wrap {
+    @apply max-[800px]:order-3 max-[800px]:basis-full max-[800px]:max-w-none;
+  }
+
+  .sh-srch-form {
+    @apply flex min-h-11 w-full items-stretch overflow-hidden rounded-[4px] bg-(--surface) ring-1 ring-inset ring-black/10 transition-[box-shadow] focus-within:shadow-[0_0_0_3px_color-mix(in_srgb,var(--surface)_35%,transparent)];
+  }
+
+  .sh-srch-ico {
+    @apply ml-3 w-4 shrink-0 self-center fill-none stroke-(--muted) stroke-[1.8];
+  }
+
+  .sh-srch-in {
+    @apply min-h-11 min-w-0 flex-1 border-0 bg-transparent px-2.5 text-[0.9rem] text-(--ink) outline-none placeholder:text-(--muted) [&::-webkit-search-cancel-button]:hidden;
+  }
+
+  .sh-srch-k {
+    @apply mr-2 hidden self-center rounded border border-(--line) px-1.5 py-0.5 text-[0.65rem] font-semibold text-(--muted) min-[900px]:inline;
+  }
+
+  .sh-srch-btn {
+    @apply cursor-pointer border-0 bg-brand px-4 text-[0.85rem] font-semibold text-brand-ink hover:opacity-90;
+  }
+
+  .sh-end {
+    @apply ml-auto flex shrink-0 items-center gap-0.5 min-[801px]:gap-1;
+  }
+
+  .sh-nav {
+    @apply hidden items-center gap-1 min-[801px]:flex;
+  }
+
+  .sh-link {
+    @apply relative inline-flex h-10 items-center px-3 text-[0.85rem] font-semibold leading-none text-panel-inverse-ink/80 transition-colors duration-150 hover:text-panel-inverse-ink after:absolute after:inset-x-3 after:bottom-1.5 after:h-px after:origin-left after:scale-x-0 after:bg-panel-inverse-ink after:transition-transform after:duration-150 aria-[current=page]:text-panel-inverse-ink aria-[current=page]:after:scale-x-100;
+  }
+
+  .sh-more {
+    @apply relative;
+  }
+
+  .sh-more > summary {
+    @apply flex h-10 cursor-pointer list-none items-center gap-1 px-3 text-[0.85rem] font-semibold leading-none text-panel-inverse-ink/80 transition-colors duration-150 hover:text-panel-inverse-ink marker:content-none [&::-webkit-details-marker]:hidden;
+  }
+
+  .sh-more[open] > summary,
+  .sh-more[data-active] > summary {
+    @apply text-panel-inverse-ink;
+  }
+
+  .sh-more > summary svg {
+    @apply w-3 fill-none stroke-current stroke-2 transition-transform duration-150;
+  }
+
+  .sh-more[open] > summary svg {
+    @apply rotate-180;
+  }
+
+  .sh-menu {
+    @apply absolute top-full left-0 z-50 mt-1.5 w-60 rounded-(--frame-radius) bg-surface py-1 shadow-(--shadow-float);
+  }
+
+  .sh-grp {
+    @apply border-t border-slate-200/80 px-1.5 py-1 first:border-t-0;
+  }
+
+  .sh-gl {
+    @apply m-0 px-2.5 pt-2 pb-1 font-sans text-sm leading-snug font-semibold text-slate-500;
+  }
+
+  .sh-menu a {
+    @apply flex items-center justify-between gap-3 rounded-(--control-radius) px-2.5 py-1.5 text-sm text-slate-700 no-underline transition-colors duration-150 hover:bg-subtle hover:text-slate-900 aria-[current=page]:font-semibold aria-[current=page]:text-blue-800;
+  }
+
+  .sh-dot {
+    @apply size-1.5 shrink-0 rounded-full bg-current;
+  }
+
+  .sh-ib {
+    @apply inline-grid size-11 shrink-0 cursor-pointer place-items-center rounded-(--control-radius) border-0 bg-transparent text-panel-inverse-ink/80 transition-colors duration-150 ease-out hover:text-panel-inverse-ink;
+  }
+
+  .sh-sfx {
+    @apply hover:bg-panel-inverse-ink/10 data-muted:text-slate-400 min-[801px]:ml-1;
+  }
+
+  .sh-ib svg {
+    @apply size-5 fill-none stroke-current;
+  }
+
+  .sh-mb {
+    @apply flex min-h-11 min-w-11 cursor-pointer items-center justify-center border-0 bg-transparent p-2 text-panel-inverse-ink min-[801px]:hidden;
+  }
+
+  .sh-mb svg {
+    @apply h-6 w-6 fill-none stroke-current stroke-2;
+  }
+
+  /* Mobile drawer created lazily by chrome-client.ts */
+  .sh-bd {
+    @apply fixed inset-x-0 bottom-0 z-[60] touch-manipulation select-none bg-panel-inverse/30 p-0 transition-opacity duration-200 ease-out [-webkit-touch-callout:none] min-[801px]:hidden;
+  }
+
+  .sh-dr {
+    @apply fixed right-0 bottom-0 z-[70] flex w-[min(20rem,calc(100vw-2.5rem))] flex-col overflow-y-auto border-l border-slate-200 bg-paper px-5 pt-3 pb-8 shadow-(--shadow-float) transition-transform duration-200 ease-out will-change-transform select-none min-[801px]:hidden;
+  }
+
+  .sh-dr-p {
+    @apply block border-b border-slate-200 py-3.5 text-[0.95rem] font-semibold text-slate-800 no-underline aria-[current=page]:text-blue-800;
+  }
+
+  .sh-dr-g {
+    @apply m-0 mt-5 mb-1 font-sans text-sm leading-snug font-semibold text-slate-500;
+  }
+
+  .sh-dr-i {
+    @apply block border-b border-slate-200/70 py-3 text-[0.95rem] text-slate-800 no-underline aria-[current=page]:font-semibold aria-[current=page]:text-blue-800;
+  }
+
+  /* Site footer */
+  .sf {
+    @apply border-t border-slate-200 bg-paper;
+  }
+
+  .sf-in {
+    @apply mx-auto flex w-[min(var(--workspace-max),calc(100%-48px))] items-start justify-between gap-x-12 gap-y-8 py-10 max-[900px]:flex-col max-[800px]:w-[calc(100%-28px)] max-[560px]:py-8 max-[480px]:w-[calc(100%-24px)];
+  }
+
+  .sf-brand {
+    @apply w-56 shrink-0;
+  }
+
+  .sf-brand > a {
+    @apply inline-flex w-fit items-center gap-2.5 leading-none;
+  }
+
+  .sf-brand svg {
+    @apply size-5;
+  }
+
+  .sf-brand strong {
+    @apply font-serif text-[0.95rem] leading-none text-(--ink);
+  }
+
+  .sf-brand p {
+    @apply m-0 mt-3 text-sm text-slate-500;
+  }
+
+  .sf-nav {
+    @apply grid w-full min-w-0 flex-1 grid-cols-4 gap-x-8 gap-y-8 max-[680px]:grid-cols-2;
+  }
+
+  .sf-nav > div {
+    @apply space-y-2;
+  }
+
+  .sf-gl {
+    @apply m-0 font-sans text-sm leading-snug font-semibold text-slate-500;
+  }
+
+  .sf-nav ul {
+    @apply m-0 flex list-none flex-col p-0;
+  }
+
+  .sf-nav a {
+    @apply inline-block py-1 text-sm text-slate-800 transition-colors duration-150 hover:text-slate-900 hover:underline aria-[current=page]:font-semibold aria-[current=page]:text-slate-900;
+  }
+
+  /* Delegated audio buttons (dictionary pages, zero Svelte island) */
+  .ab {
+    @apply relative inline-grid shrink-0 cursor-pointer place-items-center rounded-full border transition-[background-color,border-color,box-shadow] duration-150 ease-out disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .ab-md {
+    @apply size-11;
+  }
+
+  .ab-xs {
+    @apply size-7 border-slate-300 bg-(--surface) text-blue-900 hover:border-blue-700 hover:bg-blue-50 [&.playing]:border-blue-800 [&.playing]:bg-blue-50;
+  }
+
+  .ab-inv {
+    @apply border-panel-inverse-ink/50 bg-panel-inverse-ink/12 text-panel-inverse-ink hover:border-panel-inverse-ink/75 hover:bg-panel-inverse-ink/20 [&.playing]:border-panel-inverse-ink/80 [&.playing]:bg-panel-inverse-ink/28;
+  }
+
+  .ab-md svg.ab-ico {
+    @apply relative size-5 fill-none stroke-current;
+  }
+
+  .ab-xs svg.ab-ico {
+    @apply relative size-4 fill-none stroke-current;
+  }
+
+  .ab-ring {
+    @apply pointer-events-none absolute inset-0 size-full;
+  }
+
+  .ab-ring-spin .ab-spin-g {
+    transform-origin: 12px 12px;
+    animation: ab-spin 0.9s linear infinite;
+  }
+
+  @keyframes ab-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ab-ring-spin .ab-spin-g {
+      animation: none;
+    }
+  }
+}

@@ -1,0 +1,891 @@
+---
+import { declensionRows } from "$lib/catalog/dictionary/declension";
+import type { DictionaryPageProps } from "$lib/catalog/dictionary/detail-page";
+import { groupExamplesByPattern } from "$lib/catalog/dictionary/example-groups";
+import { EXAMPLE_DISPLAY_LIMIT } from "$lib/catalog/dictionary/example-limits";
+import {
+  externalLookupsForLemma,
+  type ExternalLookupGroup,
+} from "$lib/catalog/dictionary/external-lookups";
+import { splitGlossGrammarTerms } from "$lib/catalog/dictionary/gloss-grammar-terms";
+import { highlightLemmaInText } from "$lib/catalog/dictionary/highlight-lemma";
+import { senseSectionId } from "$lib/catalog/dictionary/lemma-senses";
+import { FREQUENCY_PART_OF_SPEECH_LABEL } from "$lib/catalog/frequency/types";
+import { sentenceCase } from "$lib/catalog/search/ui";
+import {
+  DIALECT_CHIP_LABEL,
+  REGISTER_CHIP_LABEL,
+  nounGenderLabel,
+  type ContentEntry,
+  type Example,
+} from "$lib/catalog/types";
+
+interface Props {
+  data: DictionaryPageProps;
+}
+
+const { data } = Astro.props;
+const {
+  aspectPartner,
+  entry,
+  entriesNear,
+  exampleAudioSrcs,
+  frequencyNeighbors,
+  image,
+  lemmaAudioSrc,
+  relatedEntries,
+  senses,
+  variants,
+} = data;
+
+const senseViews = senses.length > 0 ? senses : [{ entry, exampleAudioSrcs }];
+const multiSense = senseViews.length > 1;
+const sourceLabel = entry.sourceLabel ?? "Jazykovedný ústav Ľudovíta Štúra SAV";
+
+const shownExamples = new Set<string>();
+type ExampleItem = { example: Example; index: number };
+const exampleItemsBySense: ExampleItem[][] = senseViews.map((sense) => {
+  const examples = sense.entry.examples;
+  const limit = Math.min(EXAMPLE_DISPLAY_LIMIT, examples.length);
+  const items: ExampleItem[] = [];
+  for (let index = 0; index < limit; index += 1) {
+    const example = examples[index]!;
+    if (shownExamples.has(example.slovak)) continue;
+    items.push({ example, index });
+  }
+  for (const item of items) shownExamples.add(item.example.slovak);
+  return items;
+});
+
+const forms = entry.declension
+  ? declensionRows(entry.slovak, entry.declension, entry.gender)
+  : undefined;
+const plural = entry.declension?.plural[0];
+const pluralNominative = forms?.[0]
+  ? `${forms[0].plural.stem}${forms[0].plural.ending}`
+  : "";
+const softLNote =
+  entry.slovak.endsWith("ľ") &&
+  pluralNominative !== "" &&
+  !pluralNominative.includes("ľ");
+
+const hasExamples = exampleItemsBySense.some((items) => items.length > 0);
+const hasUsage = senseViews.some((sense) => sense.entry.body.length > 0);
+const hasTatoeba = senseViews.some((sense) =>
+  sense.entry.examples.some((example) => example.note === "Tatoeba"),
+);
+const firstLetter = entry.slovak.at(0) ?? "";
+
+interface ContentsLink {
+  href: string;
+  label: string;
+}
+
+const mainContents: ContentsLink[] = [
+  { href: "#meaning", label: "Meaning" },
+  ...(hasExamples ? [{ href: "#examples", label: "Examples" }] : []),
+  ...(forms ? [{ href: "#forms", label: "Forms" }] : []),
+  ...(!multiSense && hasUsage ? [{ href: "#usage", label: "Usage" }] : []),
+  { href: "#lookups", label: "Elsewhere" },
+];
+
+const railContents: ContentsLink[] = [
+  ...(entriesNear.length > 0 ? [{ href: "#nearby", label: "Browse" }] : []),
+  ...(frequencyNeighbors.length > 0 ? [{ href: "#frequency", label: "Frequency" }] : []),
+  ...(relatedEntries.length > 0 ? [{ href: "#related", label: "Related" }] : []),
+  { href: "#source", label: "Sources" },
+];
+
+function categoryLabel(category: string): string {
+  return (category === "Nouns" ? "noun" : category.replace(/s$/, "")).toLowerCase();
+}
+
+function glossesFor(senseEntry: ContentEntry): string[] {
+  const seen = new Set<string>();
+  return senseEntry.english
+    .split(";")
+    .map((part) => part.trim())
+    .filter((part) => {
+      if (!part) return false;
+      const key = part.toLocaleLowerCase("sk");
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+}
+
+function frequencyDotsFor(senseEntry: ContentEntry): number {
+  if (!senseEntry.frequency) return 0;
+  if (senseEntry.frequency.rank <= 500) return 3;
+  if (senseEntry.frequency.rank <= 2000) return 2;
+  return 1;
+}
+
+function tipPrefix(text: string): string {
+  return `gloss-tip-${text
+    .slice(0, 24)
+    .replace(/[^a-z0-9]+/gi, "-")
+    .toLowerCase()}`;
+}
+
+const LOOKUP_GROUP_LABEL: Record<ExternalLookupGroup, string> = {
+  translate: "Translate",
+  dictionary: "Dictionaries",
+  forms: "Every form",
+  examples: "In context",
+  images: "Images",
+};
+
+const LOOKUP_GROUP_ORDER: ExternalLookupGroup[] = [
+  "dictionary",
+  "forms",
+  "translate",
+  "examples",
+  "images",
+];
+
+const allLookups = externalLookupsForLemma(entry.slovak, {
+  category: entry.category,
+  dialect: senseViews.some((sense) => sense.entry.dialect === true),
+});
+
+const lookupGroups = LOOKUP_GROUP_ORDER.map((group) => ({
+  group,
+  links: allLookups.filter((link) => link.group === group),
+})).filter((groupEntry) => groupEntry.links.length > 0);
+
+const hasAudioButtons =
+  Boolean(lemmaAudioSrc) ||
+  senseViews.some((sense, senseIndex) =>
+    (exampleItemsBySense[senseIndex] ?? []).some((item) =>
+      Boolean(sense.exampleAudioSrcs[item.index]),
+    ),
+  );
+---
+
+<main class="de">
+  <svg class="hidden" aria-hidden="true">
+    <defs>
+      {
+        hasAudioButtons && (
+          <g id="i-sp">
+            <path d="M11 6 7 9.5H4v5h3L11 18V6Z" fill="currentColor" stroke="none" />
+            <path d="M15.2 9.2a4.2 4.2 0 0 1 0 5.6M18.2 7a7 7 0 0 1 0 10" />
+          </g>
+        )
+      }
+      <path
+        id="i-ar"
+        d="M2.75 8h10.5M9.25 3.75 13.5 8 9.25 12.25"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"></path>
+    </defs>
+  </svg>
+
+  <div class="de-shell">
+    <nav class="de-bc" aria-label="Breadcrumb">
+      <a href="/dictionary">Dictionary</a>
+      <span aria-hidden="true">/</span>{" "}
+      <span lang="sk">{entry.slovak}</span>
+    </nav>
+
+    <header class="de-hd">
+      <div class="de-hd-row">
+        <h1 id="lemma-heading" lang="sk">{entry.slovak}</h1>
+        {
+          lemmaAudioSrc && (
+            <button
+              class="ab ab-md ab-inv"
+              type="button"
+              data-as={lemmaAudioSrc}
+              aria-label={`Play: ${entry.slovak}`}
+            >
+              <svg
+                class="ab-ico"
+                viewBox="0 0 24 24"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-sp" />
+              </svg>
+            </button>
+          )
+        }
+      </div>
+
+      {
+        multiSense ? (
+          <p class="de-hd-sub">
+            <span class="de-cat">
+              {senseViews.map((sense) => categoryLabel(sense.entry.category)).join(", ")}
+            </span>
+          </p>
+        ) : (
+          (() => {
+            const gender = entry.gender
+              ? nounGenderLabel(entry.gender, entry.pluralOnlyGender)
+              : undefined;
+            const dots = frequencyDotsFor(entry);
+            return (
+              <p class="de-meta">
+                <span class="de-cat">{categoryLabel(entry.category)}</span>
+                {gender && (
+                  <>
+                    {" "}
+                    <a
+                      class="de-gen"
+                      href="/grammar/grammatical-gender"
+                      title={`In Slovak: ${gender.slovak}`}
+                    >
+                      {gender.english}
+                    </a>
+                  </>
+                )}
+                {plural && (
+                  <>
+                    {" "}
+                    <span>
+                      plural{" "}
+                      <span class="de-pl" lang="sk">
+                        {plural}
+                      </span>
+                    </span>
+                  </>
+                )}
+                {entry.frequency && (
+                  <>
+                    {" "}
+                    <a
+                      class="de-fq"
+                      href={`/dictionary/common/${entry.frequency.partOfSpeech}`}
+                      title="Frequency in the Slovak National Corpus: ●●● top 500, ●●○ top 2,000, ●○○ less common"
+                    >
+                      <span class="de-dots" aria-hidden="true">
+                        <i class={dots >= 1 ? "on" : undefined} />
+                        <i class={dots >= 2 ? "on" : undefined} />
+                        <i class={dots >= 3 ? "on" : undefined} />
+                      </span>
+                      <span>
+                        #{entry.frequency.rank} among{" "}
+                        {FREQUENCY_PART_OF_SPEECH_LABEL[
+                          entry.frequency.partOfSpeech
+                        ].toLowerCase()}
+                      </span>
+                    </a>
+                  </>
+                )}
+                {entry.register && (
+                  <>
+                    {" "}
+                    <span class="de-chip">{REGISTER_CHIP_LABEL[entry.register]}</span>
+                  </>
+                )}
+                {entry.dialect && (
+                  <>
+                    {" "}
+                    <span class="de-chip">{DIALECT_CHIP_LABEL}</span>
+                  </>
+                )}
+              </p>
+            );
+          })()
+        )
+      }
+
+      {
+        variants.length > 0 && (
+          <p class="de-hd-sub">
+            Also{" "}
+            <span class="font-serif text-slate-900" lang="sk">
+              {variants.join(", ")}
+            </span>
+          </p>
+        )
+      }
+
+      {
+        aspectPartner && (
+          <p class="de-hd-sub">
+            {aspectPartner.aspect === "perfective" ? "Perfective" : "Imperfective"}{" "}
+            partner:{" "}
+            <a href={aspectPartner.href} lang="sk">
+              {aspectPartner.slovak}
+            </a>
+          </p>
+        )
+      }
+    </header>
+
+    <nav class="de-toc" aria-label="On this page">
+      <div>
+        {
+          multiSense &&
+            senseViews.map((sense) => (
+              <a href={`#${senseSectionId(sense.entry.category)}`}>
+                {sense.entry.category}
+              </a>
+            ))
+        }
+        {
+          mainContents.map(
+            (item) =>
+              !(multiSense && item.href === "#meaning") && (
+                <a href={item.href}>{item.label}</a>
+              ),
+          )
+        }
+        <span class="de-toc-gap" aria-hidden="true"></span>
+        {railContents.map((item) => <a href={item.href}>{item.label}</a>)}
+      </div>
+    </nav>
+
+    <div class="de-grid">
+      <article class="de-art">
+        {
+          senseViews.map((sense, senseIndex) => {
+            const senseEntry = sense.entry;
+            const glosses = glossesFor(senseEntry);
+            const summary =
+              senseEntry.summary &&
+              senseEntry.summary !== `${senseEntry.slovak} means “${senseEntry.english}.”`
+                ? senseEntry.summary
+                : undefined;
+            const examplesId =
+              multiSense && senseIndex > 0
+                ? `${senseSectionId(senseEntry.category)}-examples`
+                : "examples";
+            const visibleItems = exampleItemsBySense[senseIndex] ?? [];
+            const grouped = visibleItems.some((item) => item.example.demonstrates);
+            const exampleGroups = grouped
+              ? groupExamplesByPattern(visibleItems, senseEntry)
+              : [{ label: "", items: visibleItems }];
+            const senseGender = senseEntry.gender
+              ? nounGenderLabel(senseEntry.gender, senseEntry.pluralOnlyGender)
+              : undefined;
+            const senseDots = frequencyDotsFor(senseEntry);
+
+            return (
+              <section
+                id={multiSense ? senseSectionId(senseEntry.category) : "meaning"}
+                class="de-sense"
+                aria-label={`${senseEntry.slovak}, ${categoryLabel(senseEntry.category)}`}
+              >
+                <div>
+                  {multiSense ? (
+                    <>
+                      <h2 class="de-h2">
+                        <span lang="sk">{senseEntry.slovak}</span>{" "}
+                        <span class="de-h2-pos">
+                          {categoryLabel(senseEntry.category)}
+                        </span>
+                      </h2>
+                      <p class="de-meta">
+                        {senseGender && (
+                          <a
+                            class="de-gen"
+                            href="/grammar/grammatical-gender"
+                            title={`In Slovak: ${senseGender.slovak}`}
+                          >
+                            {senseGender.english}
+                          </a>
+                        )}
+                        {senseEntry.frequency && (
+                          <>
+                            {" "}
+                            <a
+                              class="de-fq"
+                              href={`/dictionary/common/${senseEntry.frequency.partOfSpeech}`}
+                              title="Frequency in the Slovak National Corpus: ●●● top 500, ●●○ top 2,000, ●○○ less common"
+                            >
+                              <span class="de-dots" aria-hidden="true">
+                                <i class={senseDots >= 1 ? "on" : undefined} />
+                                <i class={senseDots >= 2 ? "on" : undefined} />
+                                <i class={senseDots >= 3 ? "on" : undefined} />
+                              </span>
+                              <span>
+                                #{senseEntry.frequency.rank} among{" "}
+                                {FREQUENCY_PART_OF_SPEECH_LABEL[
+                                  senseEntry.frequency.partOfSpeech
+                                ].toLowerCase()}
+                              </span>
+                            </a>
+                          </>
+                        )}
+                        {senseEntry.register && (
+                          <>
+                            {" "}
+                            <span class="de-chip">
+                              {REGISTER_CHIP_LABEL[senseEntry.register]}
+                            </span>
+                          </>
+                        )}
+                        {senseEntry.dialect && (
+                          <>
+                            {" "}
+                            <span class="de-chip">{DIALECT_CHIP_LABEL}</span>
+                          </>
+                        )}
+                      </p>
+                    </>
+                  ) : (
+                    <h2 class="de-h2">Meanings</h2>
+                  )}
+
+                  <ol class="de-senses">
+                    {glosses.map((gloss, glossIndex) => {
+                      const segments = splitGlossGrammarTerms(gloss);
+                      const prefix = tipPrefix(gloss);
+                      return (
+                        <li>
+                          <span>{glossIndex + 1}</span>{" "}
+                          <span>
+                            {segments.map((segment, segmentIndex) =>
+                              segment.type === "text" ? (
+                                segment.value
+                              ) : (
+                                <a
+                                  class="de-gt"
+                                  href={segment.term.href}
+                                  aria-describedby={`${prefix}-${segmentIndex}`}
+                                >
+                                  {segment.value}{" "}
+                                  <span
+                                    id={`${prefix}-${segmentIndex}`}
+                                    class="de-tip"
+                                    role="tooltip"
+                                  >
+                                    {segment.term.tip}
+                                  </span>
+                                </a>
+                              ),
+                            )}
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ol>
+
+                  {summary && <p class="de-prose mt-3">{summary}</p>}
+                </div>
+
+                {visibleItems.length > 0 && (
+                  <div id={examplesId} class="de-sec">
+                    <h2 class="de-h2">Examples</h2>
+                    <div class={grouped ? "de-ex-groups" : "mt-2"}>
+                      {exampleGroups.map((group) => (
+                        <div>
+                          {grouped && <p class="de-ex-gl">{group.label}</p>}
+                          <ol class="de-ex">
+                            {group.items.map((item) => {
+                              const audioSrc = sense.exampleAudioSrcs[item.index];
+                              const parts = highlightLemmaInText(
+                                item.example.slovak,
+                                entry.slovak,
+                                entry.category,
+                                entry.gender,
+                              );
+                              return (
+                                <li>
+                                  <span class="de-ex-ctl">
+                                    {audioSrc ? (
+                                      <button
+                                        class="ab ab-xs"
+                                        type="button"
+                                        data-as={audioSrc}
+                                        aria-label={`Play: ${item.example.slovak}`}
+                                      >
+                                        <svg
+                                          class="ab-ico"
+                                          viewBox="0 0 24 24"
+                                          stroke-width="1.75"
+                                          stroke-linecap="round"
+                                          stroke-linejoin="round"
+                                          aria-hidden="true"
+                                        >
+                                          <use href="#i-sp" />
+                                        </svg>
+                                      </button>
+                                    ) : (
+                                      <span class="de-ex-dot" aria-hidden="true">
+                                        •
+                                      </span>
+                                    )}
+                                  </span>
+                                  <div class="de-ex-tx">
+                                    <p class="de-ex-sk" lang="sk">
+                                      {parts.map((part) =>
+                                        part.hit ? <b>{part.text}</b> : part.text,
+                                      )}
+                                    </p>
+                                    <p class="de-ex-en">{item.example.english}</p>
+                                  </div>
+                                  {item.example.note === "Tatoeba" &&
+                                    item.example.tatoebaId && (
+                                      <a
+                                        class="de-ex-src"
+                                        href={`https://tatoeba.org/sentences/show/${item.example.tatoebaId}`}
+                                        rel="noopener noreferrer"
+                                        target="_blank"
+                                        title="View on Tatoeba"
+                                      >
+                                        Tatoeba #{item.example.tatoebaId}
+                                        <span class="sr-only"> (opens in a new tab)</span>
+                                      </a>
+                                    )}
+                                </li>
+                              );
+                            })}
+                          </ol>
+                        </div>
+                      ))}
+                    </div>
+                    {visibleItems.some((item) => item.example.note === "Tatoeba") && (
+                      <p class="de-tat">
+                        Sentences from{" "}
+                        <a
+                          href="https://tatoeba.org/"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          Tatoeba<span class="sr-only">(opens in a new tab)</span>
+                        </a>{" "}
+                        (CC BY 2.0 FR).
+                      </p>
+                    )}
+                  </div>
+                )}
+
+                {senseEntry.body.length > 0 && (
+                  <div id={multiSense ? undefined : "usage"} class="de-sec">
+                    <h2 class="de-h2">How to use it</h2>
+                    <div class="de-usage">
+                      {senseEntry.body.map((paragraph) => (
+                        <p class="de-prose">{paragraph}</p>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </section>
+            );
+          })
+        }
+
+        {
+          forms && (
+            <section id="forms" class="de-sec" aria-labelledby="forms-heading">
+              <h2 id="forms-heading" class="de-h2">
+                Forms
+              </h2>
+              <p class="de-forms-intro">
+                Six cases, singular and plural. Endings are highlighted; open a case for
+                what it does.
+              </p>
+              <div class="de-forms">
+                <div>
+                  <table>
+                    <caption class="sr-only">Forms of {entry.slovak}</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Case</th>
+                        <th scope="col">Singular</th>
+                        <th scope="col">Plural</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {forms.map((row) => (
+                        <tr>
+                          <th scope="row">
+                            <a href={`/grammar/cases/${row.caseSlug}`}>
+                              {sentenceCase(row.caseName)}
+                            </a>{" "}
+                            <span lang="sk">{row.question}</span>
+                          </th>
+                          <td lang="sk">
+                            {row.singular.stem}
+                            {row.singular.ending && <b>{row.singular.ending}</b>}
+                          </td>
+                          <td lang="sk">
+                            {row.plural.stem}
+                            {row.plural.ending && <b>{row.plural.ending}</b>}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {softLNote && (
+                  <p class="de-forms-note">
+                    Before{" "}
+                    <span class="font-serif" lang="sk">
+                      i
+                    </span>{" "}
+                    and{" "}
+                    <span class="font-serif" lang="sk">
+                      e
+                    </span>
+                    ,{" "}
+                    <span class="font-serif" lang="sk">
+                      ľ
+                    </span>{" "}
+                    is written plain{" "}
+                    <span class="font-serif" lang="sk">
+                      l
+                    </span>{" "}
+                    and still sounds soft:{" "}
+                    <span class="font-serif text-slate-900" lang="sk">
+                      {pluralNominative}
+                    </span>
+                    .
+                  </p>
+                )}
+              </div>
+            </section>
+          )
+        }
+
+        {
+          lookupGroups.length > 0 && (
+            <section id="lookups" class="de-lk" aria-labelledby="lookups-heading">
+              <h2 id="lookups-heading">Look it up elsewhere</h2>
+              <dl>
+                {lookupGroups.map((groupEntry) => (
+                  <div>
+                    <dt>{LOOKUP_GROUP_LABEL[groupEntry.group]}</dt>
+                    <dd>
+                      <ul>
+                        {groupEntry.links.map((link) => (
+                          <li>
+                            <a
+                              data-lk={link.id}
+                              href={link.href}
+                              rel="noopener noreferrer"
+                              target="_blank"
+                            >
+                              {link.label}
+                              <span class="sr-only"> (opens in a new tab)</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )
+        }
+      </article>
+
+      <aside class="de-aside" aria-label="Word details">
+        {
+          image && (
+            <figure>
+              <img
+                alt={image.caption}
+                decoding="async"
+                height="280"
+                loading="lazy"
+                src={image.src}
+                width="352"
+              />
+              <figcaption>
+                <span>{image.caption}</span>
+                {image.artist && (
+                  <>
+                    <span aria-hidden="true"> · </span>
+                    {image.artistUrl ? (
+                      <a href={image.artistUrl} rel="noopener noreferrer" target="_blank">
+                        {image.artist}
+                        <span class="sr-only"> (opens in a new tab)</span>
+                      </a>
+                    ) : (
+                      <span>{image.artist}</span>
+                    )}
+                  </>
+                )}
+                {image.license && (
+                  <>
+                    <span aria-hidden="true"> · </span>
+                    {image.licenseUrl ? (
+                      <a
+                        href={image.licenseUrl}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        {image.license}
+                        <span class="sr-only"> (opens in a new tab)</span>
+                      </a>
+                    ) : (
+                      <span>{image.license}</span>
+                    )}
+                  </>
+                )}
+                {image.sourcePageUrl && (
+                  <>
+                    <span aria-hidden="true"> · </span>
+                    <a
+                      href={image.sourcePageUrl}
+                      rel="noopener noreferrer"
+                      target="_blank"
+                    >
+                      {image.sourceLabel}
+                      <span class="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  </>
+                )}
+              </figcaption>
+            </figure>
+          )
+        }
+
+        {
+          entriesNear.length > 0 && (
+            <section id="nearby" class="de-sec" aria-labelledby="nearby-heading">
+              <p class="de-ey">
+                <span id="nearby-heading">Browse</span>
+              </p>
+              <ul class="de-rail">
+                {entriesNear.map((nearby) => (
+                  <li>
+                    {nearby.current ? (
+                      <span class="de-rc" aria-current="true">
+                        <span lang="sk">
+                          <span class="de-mark">{nearby.slovak}</span>
+                        </span>{" "}
+                        <span>{nearby.english}</span>
+                      </span>
+                    ) : (
+                      <a href={nearby.href}>
+                        <span lang="sk">{nearby.slovak}</span>{" "}
+                        <span>{nearby.english}</span>
+                      </a>
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <a
+                class="de-more"
+                href={`/dictionary?letter=${encodeURIComponent(firstLetter.toLocaleLowerCase("sk"))}`}
+              >
+                More words in {firstLetter.toLocaleUpperCase("sk")}
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <use href="#i-ar" />
+                </svg>
+              </a>
+            </section>
+          )
+        }
+
+        {
+          frequencyNeighbors.length > 0 && entry.frequency && (
+            <section id="frequency" class="de-sec" aria-labelledby="frequency-heading">
+              <p class="de-ey">
+                <span id="frequency-heading">Word frequency</span>
+              </p>
+              <p class="de-freq-note">
+                Rank among{" "}
+                {FREQUENCY_PART_OF_SPEECH_LABEL[
+                  entry.frequency.partOfSpeech
+                ].toLowerCase()}{" "}
+                in the Slovak National Corpus.
+              </p>
+              <ol class="de-freq">
+                {frequencyNeighbors.map((row) => (
+                  <li aria-current={row.current ? "true" : undefined}>
+                    <span>#{row.rank}</span>{" "}
+                    {row.href && !row.current ? (
+                      <a href={row.href} lang="sk">
+                        {row.lemma}
+                      </a>
+                    ) : (
+                      <span lang="sk">
+                        {row.current ? (
+                          <span class="de-mark">{row.lemma}</span>
+                        ) : (
+                          row.lemma
+                        )}
+                      </span>
+                    )}{" "}
+                    <span>{row.count ? row.count.toLocaleString("en") : ""}</span>
+                  </li>
+                ))}
+              </ol>
+              <a
+                class="de-more"
+                href={`/dictionary/common/${entry.frequency.partOfSpeech}`}
+              >
+                Most common{" "}
+                {FREQUENCY_PART_OF_SPEECH_LABEL[
+                  entry.frequency.partOfSpeech
+                ].toLowerCase()}
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <use href="#i-ar" />
+                </svg>
+              </a>
+            </section>
+          )
+        }
+
+        {
+          relatedEntries.length > 0 && (
+            <section id="related" class="de-sec" aria-labelledby="related-heading">
+              <p class="de-ey">
+                <span id="related-heading">Related words</span>
+              </p>
+              <ul class="de-rail">
+                {relatedEntries.map((relatedEntry) => (
+                  <li>
+                    <a href={relatedEntry.href}>
+                      <span lang="sk">{relatedEntry.slovak}</span>{" "}
+                      <span>{relatedEntry.english}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
+
+        <section id="source" class="de-sec" aria-labelledby="source-heading">
+          <p class="de-ey">
+            <span id="source-heading">Sources</span>
+          </p>
+          <dl class="de-src-dl">
+            <dt>Meaning</dt>
+            <dd>
+              <a href={entry.source}>{sourceLabel}</a>
+            </dd>
+            {
+              entry.frequency && (
+                <>
+                  <dt>Frequency</dt>
+                  <dd>Slovak National Corpus</dd>
+                </>
+              )
+            }
+            {
+              hasTatoeba && (
+                <>
+                  <dt>Sentences</dt>
+                  <dd>
+                    <a href="https://tatoeba.org/">Tatoeba</a> (CC BY 2.0 FR)
+                  </dd>
+                </>
+              )
+            }
+          </dl>
+          {entry.sourceNote && <p class="de-src-note">{entry.sourceNote}</p>}
+          <a class="de-more" href="/references">
+            All references
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <use href="#i-ar"></use>
+            </svg>
+          </a>
+        </section>
+      </aside>
+    </div>
+  </div>
+</main>

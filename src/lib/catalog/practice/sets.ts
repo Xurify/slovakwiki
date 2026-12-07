@@ -126,6 +126,43 @@ export const practiceSets: PracticeSet[] = [
     ],
   },
   {
+    id: "retell-the-news",
+    lessonId: "everyday/retell-the-news",
+    title: "Retell the news",
+    summary:
+      "Pass on what someone said, name the source, and say by how much a number changed.",
+    track: "everyday",
+    itemIds: [
+      "everyday/retell-said-that",
+      "everyday/president-claims",
+      "everyday/minister-said-prices-high",
+      "everyday/according-to-genitive",
+      "everyday/vraj-reportedly",
+      "everyday/up-by-percent",
+      "everyday/percent-new-level",
+      "everyday/claims-not-confirmed",
+    ],
+  },
+  {
+    id: "plan-a-project",
+    lessonId: "everyday/plan-a-project",
+    title: "Plan a project at work",
+    summary:
+      "Promise what you'll do, set a deadline with do + genitive, and talk about work that keeps going.",
+    track: "everyday",
+    itemIds: [
+      "everyday/deadline-do-genitive",
+      "everyday/in-two-weeks",
+      "everyday/end-of-working-hours",
+      "everyday/perfective-future-show",
+      "everyday/boss-will-decide",
+      "everyday/find-out-by-wednesday",
+      "everyday/will-work-on-it",
+      "everyday/will-lead-project",
+      "everyday/which-futures-work",
+    ],
+  },
+  {
     id: "byt-present",
     lessonId: "grammar/byt-present",
     title: "Present forms of byť",
