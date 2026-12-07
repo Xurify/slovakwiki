@@ -19,6 +19,7 @@
     "ci:status": "bun scripts/agent/ci-status.ts",
     "check:encoding": "bun scripts/agent/text-encoding.ts",
     "pages:affected": "bun scripts/agent/affected-pages.ts",
+    "env:link": "sh scripts/agent/link-env.sh",
     "pages:check": "node scripts/agent/page-check.cjs",
     "pr:lint": "bun scripts/agent/pr-lint.ts",
     "evals": "bun scripts/agent/evals.ts",
@@ -27,7 +28,7 @@
     "fouc:boot": "bun scripts/fouc/generate.ts",
     "format": "bun fmt",
     "format:check": "bun fmt --check",
-    "prepare": "husky"
+    "prepare": "husky && sh scripts/agent/link-env.sh"
   },
   "dependencies": {
     "@fontsource-variable/caveat": "^5.3.0",

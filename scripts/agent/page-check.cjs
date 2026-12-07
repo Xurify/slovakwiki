@@ -10,6 +10,7 @@
 //
 //   node scripts/agent/page-check.cjs --base http://localhost:4321            # pages this branch reaches
 //   node scripts/agent/page-check.cjs --routes /,/lessons --state returning   # given pages, saved progress
+//   node scripts/agent/page-check.cjs --base https://slovakwiki-git-<branch>-xurifys-projects.vercel.app
 //   node scripts/agent/page-check.cjs --save before.json                      # on master: record
 //   node scripts/agent/page-check.cjs --against before.json                   # on the branch: only new issues
 //   --widths 1280,390  --themes light,dark  --shots <dir> (JPEGs)  --max 20 (pages)
@@ -59,6 +60,38 @@ for (let i = 2; i < process.argv.length; i++) {
   else args[key] = process.argv[++i];
 }
 args.base = args.base.replace(/\/$/, "");
+
+// Previews sit behind Vercel login. The project's "Protection Bypass for Automation" secret
+// sets a cookie that lets a browser in; it is read from the Vercel API with the local CLI login
+// and never printed. VERCEL_AUTOMATION_BYPASS_SECRET skips the lookup.
+function vercelBypassSecret() {
+  if (!/\.vercel\.app$/.test(new URL(args.base).hostname)) return null;
+  if (process.env.VERCEL_AUTOMATION_BYPASS_SECRET)
+    return process.env.VERCEL_AUTOMATION_BYPASS_SECRET;
+  try {
+    const json = execFileSync(
+      "bun",
+      [
+        "x",
+        "vercel@latest",
+        "api",
+        "/v9/projects/slovakwiki",
+        "--scope",
+        "xurifys-projects",
+      ],
+      { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], timeout: 90_000 },
+    );
+    const entry = Object.entries(JSON.parse(json).protectionBypass || {}).find(
+      ([, value]) => value.scope === "automation-bypass",
+    );
+    if (entry) return entry[0];
+  } catch {
+    // fall through to the error below
+  }
+  throw new Error(
+    "Could not read the Vercel bypass secret. Run `bunx vercel@latest login`, or set VERCEL_AUTOMATION_BYPASS_SECRET.",
+  );
+}
 
 // Git Bash rewrites an argument that starts with "/" into its install folder
 // ("/" becomes "C:/Program Files/Git/"), so undo that, and accept "lessons" for "/lessons".
@@ -305,6 +338,7 @@ function inspect({ phone }) {
   const themes = String(args.themes).split(",");
   if (args.shots) fs.mkdirSync(args.shots, { recursive: true });
 
+  const bypass = vercelBypassSecret();
   const browser = await chromium.launch();
   const issues = [];
   const ignore =
@@ -341,6 +375,12 @@ function inspect({ phone }) {
           },
           { storage, theme },
         );
+        if (bypass) {
+          await context.request.get(
+            `${args.base}/?x-vercel-protection-bypass=${encodeURIComponent(bypass)}&x-vercel-set-bypass-cookie=true`,
+            { maxRedirects: 0 },
+          );
+        }
         const page = await context.newPage();
         const where = `${route} ${width} ${theme}`;
         const add = (kind, detail) => {
@@ -376,6 +416,8 @@ function inspect({ phone }) {
             return null;
           });
         if (response && response.status() >= 400) add("status", `${response.status()}`);
+        if (!page.url().startsWith(args.base))
+          add("status", `left the site for ${page.url()}`);
         await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => {});
         const pending = await page
           .waitForFunction(
