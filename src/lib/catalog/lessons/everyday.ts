@@ -686,7 +686,7 @@ export const everydayLessons: Lesson[] = [
               id: "agreement",
               label: "To je dobrá správa pre mladí rodiny.",
               whyWrong:
-                "**Rodiny** is feminine plural, so the adjective is **mladé**. **Mladí** is only for men or mixed groups of people.",
+                "**Rodiny** is feminine plural, so the adjective is **mladé**. **Mladí** goes only with masculine nouns for people: **mladí ľudia**.",
             },
             {
               id: "bad",

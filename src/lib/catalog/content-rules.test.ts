@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, it } from "vitest";
 
-import { learnerTexts } from "./learner-texts";
+import { distinctLearnerTexts } from "./learner-texts";
 
 interface ContentRule {
   /** Keys whose text is a deliberately wrong form shown to the learner. */
@@ -209,7 +209,7 @@ const CONTENT_RULES: ContentRule[] = [
   {
     // The oni gloss "men or mixed groups — ony for women…" describes the pronoun and stays.
     pattern: /\bmen,? or (?:a )?mixed groups?\b(?![^.]*\bony\b)/iu,
-    rule: "The plural -i goes with masculine nouns for people, whoever is in the group: naši študenti for an all-female class.",
+    rule: "The plural -i goes with masculine nouns for people, whoever is in the group: mladí ľudia for a group of young women.",
     shipped: [
       "Masculine personal means a group of men, or a mixed group: moji bratia, naši rodičia, moji kolegovia.",
       "Men or mixed groups take **-i** in the plural: **moji priatelia**.",
@@ -349,12 +349,12 @@ describe("content rule patterns", () => {
 describe("learner-facing content rules", () => {
   // Building every learner text takes seconds, more while the full suite shares the machine.
   beforeAll(() => {
-    learnerTexts();
+    distinctLearnerTexts();
   }, 60_000);
 
   it("does not repeat statements that once shipped wrong", () => {
     const problems = new Map<string, string>();
-    for (const { key, path, text } of learnerTexts()) {
+    for (const { key, path, text } of distinctLearnerTexts()) {
       for (const { allowIn, pattern, rule } of CONTENT_RULES) {
         if (allowIn?.includes(key) || !pattern.test(text)) continue;
         const problem = `"${text}" → ${rule}`;
@@ -366,7 +366,7 @@ describe("learner-facing content rules", () => {
 
   it("keeps the rhythmic law: no two long syllables in a row", () => {
     const problems = new Map<string, string>();
-    for (const { key, path, text } of learnerTexts()) {
+    for (const { key, path, text } of distinctLearnerTexts()) {
       if (key === "wrong") continue;
       for (const word of rhythmicLawBreaks(text)) {
         if (!problems.has(word)) problems.set(word, `${path}: ${word} in "${text}"`);

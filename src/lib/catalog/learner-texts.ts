@@ -97,6 +97,26 @@ export function learnerTexts(): LearnerText[] {
   return texts;
 }
 
+let cachedDistinct: LearnerText[] | undefined;
+
+/**
+ * learnerTexts() with each text once per key, at its first path. Three strings in four
+ * repeat (a word's gloss on every page that lists it), and scans over all content time out
+ * without this.
+ */
+export function distinctLearnerTexts(): LearnerText[] {
+  if (cachedDistinct) return cachedDistinct;
+  const seen = new Map<string, Set<string>>();
+  cachedDistinct = learnerTexts().filter(({ key, text }) => {
+    let texts = seen.get(key);
+    if (!texts) seen.set(key, (texts = new Set()));
+    if (texts.has(text)) return false;
+    texts.add(text);
+    return true;
+  });
+  return cachedDistinct;
+}
+
 /** A Slovak line and its English, as examples, dialogue lines and feedback hold them. */
 export interface LearnerPair {
   english: string;

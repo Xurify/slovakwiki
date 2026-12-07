@@ -6,7 +6,7 @@ import {
   QUARTERS,
 } from "$lib/learning/time/clock";
 
-import { learnerPairs, learnerTexts } from "./learner-texts";
+import { learnerPairs, distinctLearnerTexts } from "./learner-texts";
 
 interface FormRule {
   /** The same lines after the fix: the pattern must leave them alone. */
@@ -212,7 +212,8 @@ const FORM_RULES: FormRule[] = [
     fixed: ["Spodný šuflík je plný starých fotografií."],
   },
   {
-    pattern: /\p{L}\?\p{L}|Ã|Ä[\u0080-¿]|Å[\u0080-¿]|�/u,
+    // Escaped so that this file does not itself trip `bun run check:encoding`.
+    pattern: /\p{L}\?\p{L}|\u00C3|\u00C4[\u0080-\u00BF]|\u00C5[\u0080-\u00BF]|\uFFFD/u,
     rule: "Broken encoding: a letter with a diacritic became ? or two Latin-1 characters.",
     shipped: ["Podmiene?ne s t?m s?hlas?m", "Takticky zmenili pl?n."],
     fixed: ["Podmienečne s tým súhlasím", "Takticky zmenili plán."],
@@ -350,13 +351,13 @@ describe("Slovak regression patterns", () => {
 describe("Slovak in every lesson, drill, episode and dictionary entry", () => {
   // Building every learner text takes seconds, more while the full suite shares the machine.
   beforeAll(() => {
-    learnerTexts();
+    distinctLearnerTexts();
     learnerPairs();
   }, 60_000);
 
   it("keeps the forms that once shipped wrong out", () => {
     const problems = new Map<string, string>();
-    for (const { key, path, text } of learnerTexts()) {
+    for (const { key, path, text } of distinctLearnerTexts()) {
       for (const span of slovakSpans(key, text)) {
         for (const { pattern, rule } of FORM_RULES) {
           const match = pattern.exec(span);
