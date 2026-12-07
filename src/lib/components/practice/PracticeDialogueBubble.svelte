@@ -46,7 +46,7 @@
   </div>
 
   {#if englishVisible}
-    <p class="m-0 mt-1.5 text-sm leading-snug text-slate-500">{line.english}</p>
+    <p class="m-0 mt-1.5 text-sm leading-snug text-slate-600">{line.english}</p>
   {:else if line.english && line.englishToggle}
     <button
       class="mt-2 cursor-pointer border-0 bg-transparent p-0 text-left text-xs font-semibold tracking-wide text-blue-700 underline decoration-blue-700/30 underline-offset-2"
