@@ -1,0 +1,13 @@
+{
+  "id": "missing-clip",
+  "title": "A sentence edit shipped without its audio clip",
+  "request": "#138: fix the Tatoeba question \"Kto vyhral zápas\" to end with a question mark. The text changed, so its clip hash changed, and no clip was generated; master went red until #141 added it.",
+  "sources": [
+    "https://github.com/Xurify/slovakwiki/pull/138",
+    "https://github.com/Xurify/slovakwiki/pull/141"
+  ],
+  "bad": { "sha": "e2aa613b" },
+  "fix": { "sha": "194d6bcb" },
+  "check": "bunx vitest run scripts/audio/missing-clips.test.ts",
+  "needsNodeModules": true
+}

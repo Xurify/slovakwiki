@@ -28,7 +28,10 @@ export function seededShuffle<T>(items: readonly T[], seed: string): T[] {
 // of 45 lesson choices and every dialogue gate.
 function mixExercise<T extends LessonExercise | PracticeItem["task"]>(exercise: T): T {
   if (exercise.type === "choice" || exercise.type === "selectAll") {
-    return { ...exercise, choices: seededShuffle(exercise.choices, exercise.id) };
+    // Explicit element type: inferring it from the union of two choice arrays picks whichever
+    // member the checker happened to create first, so adding unrelated files broke `astro check`.
+    const choices: ReadonlyArray<(typeof exercise.choices)[number]> = exercise.choices;
+    return { ...exercise, choices: seededShuffle(choices, exercise.id) };
   }
   return exercise;
 }

@@ -1,7 +1,6 @@
 ---
-import Footer from "$lib/chrome/Footer.svelte";
-import Header from "$lib/chrome/Header.svelte";
-import HeaderSearch from "$lib/search/HeaderSearch.svelte";
+import SiteFooter from "$lib/chrome/SiteFooter.astro";
+import SiteHeader from "$lib/chrome/SiteHeader.astro";
 import { absoluteSiteUrl, SITE_NAME } from "$lib/seo/site";
 import plexLatin from "@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2?url";
 import plexLatinExt from "@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-ext-wght-normal.woff2?url";
@@ -10,6 +9,7 @@ import serifLatinExt from "@fontsource-variable/source-serif-4/files/source-seri
 import handLatin from "@fontsource-variable/caveat/files/caveat-latin-wght-normal.woff2?url";
 import handLatinExt from "@fontsource-variable/caveat/files/caveat-latin-ext-wght-normal.woff2?url";
 import "../styles.css";
+import "../styles/chrome.css";
 
 interface Props {
   bodyClass?: string;
@@ -40,6 +40,9 @@ const query = Astro.url.searchParams.get("q") ?? "";
 const resolvedCanonicalPath = canonicalPath ?? pathname;
 const canonicalUrl = absoluteSiteUrl(resolvedCanonicalPath);
 const ogImage = absoluteSiteUrl("/icon-512.png");
+
+const themeBootScript =
+  '(function(){var d=document,r=d.documentElement,p="system",s="on",v;try{v=localStorage.getItem("slovak.wiki.theme-preference");if(v==="light"||v==="dark"||v==="system")p=v}catch{}try{v=localStorage.getItem("slovak.wiki.sfx-preference");if(v==="on"||v==="off")s=v}catch{}var t=p==="dark"||(p==="system"&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.sfxPreference=s;r.classList.add("js");r.style.colorScheme=t;var m=d.querySelector(\'meta[name="theme-color"]\');if(m)m.setAttribute("content",t==="dark"?"#0f172a":"#ffffff")})();';
 ---
 
 <!doctype html>
@@ -91,51 +94,19 @@ const ogImage = absoluteSiteUrl("/icon-512.png");
         </>
       )
     }
-    <script is:inline>
-      (function () {
-        var storageKey = "slovak.wiki.theme-preference";
-        var preference = "system";
-        try {
-          var stored = localStorage.getItem(storageKey);
-          if (stored === "light" || stored === "dark" || stored === "system") {
-            preference = stored;
-          }
-        } catch (e) {}
-        var sfx = "on";
-        try {
-          var storedSfx = localStorage.getItem("slovak.wiki.sfx-preference");
-          if (storedSfx === "on" || storedSfx === "off") {
-            sfx = storedSfx;
-          }
-        } catch (e) {}
-        var dark =
-          preference === "dark" ||
-          (preference === "system" &&
-            window.matchMedia("(prefers-color-scheme: dark)").matches);
-        var theme = dark ? "dark" : "light";
-        var root = document.documentElement;
-        root.dataset.theme = theme;
-        root.dataset.themePreference = preference;
-        root.dataset.sfxPreference = sfx;
-        root.classList.add("js");
-        root.style.colorScheme = theme;
-        var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) {
-          meta.setAttribute("content", theme === "dark" ? "#0f172a" : "#ffffff");
-        }
-      })();
-    </script>
+    <script is:inline set:html={themeBootScript} />
     <slot name="head" />
   </head>
   <body class={bodyClass}>
     <div class="relative z-[1] flex min-h-screen min-w-0 flex-col">
-      <Header client:load {pathname}>
-        <HeaderSearch client:idle slot="search" {pathname} {query} />
-      </Header>
+      <SiteHeader {pathname} {query} />
       <div id="main-content" class="min-h-0 flex-1" tabindex="-1">
         <slot />
       </div>
-      <Footer pathname={pathname} />
+      <SiteFooter {pathname} />
     </div>
+    <script>
+      import "$lib/chrome/chrome-client";
+    </script>
   </body>
 </html>
