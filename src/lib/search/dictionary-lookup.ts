@@ -1,5 +1,6 @@
 import { dictionaryPathFromIndexFields } from "$lib/catalog/dictionary/lemma-senses";
 import { fetchDictionaryIndex } from "$lib/catalog/dictionary/browse-query";
+import { findPronounForms, wordCategoryLabel } from "$lib/catalog/search/pronouns";
 import { normalizeSearchText, SEARCH_WEIGHTS } from "$lib/catalog/search/ui";
 import type { NounGender, PluralOnlyGender, WordRegister } from "$lib/catalog/types";
 
@@ -159,6 +160,116 @@ export function scoreDictionaryEntry(entry: DictionaryIndexEntry, query: string)
   return scorePrepared(prepareEntry(entry), query);
 }
 
+/** Synchronous dictionary + pronoun lookup over an already-loaded set of prepared entries. */
+export function lookupDictionaryFromEntries(
+  entries: readonly PreparedEntry[],
+  query: string,
+  limit = 8,
+): PagefindResultData[] {
+  const normalized = normalizeSearchText(query);
+  if (!normalized) {
+    return [];
+  }
+
+  const scored: Array<{
+    entry: DictionaryIndexEntry;
+    exactLemma: boolean;
+    score: number;
+  }> = [];
+
+  for (const prepared of entries) {
+    const score = scorePrepared(prepared, normalized);
+    if (score >= MIN_DICTIONARY_LOOKUP_SCORE) {
+      scored.push({
+        entry: prepared.entry,
+        exactLemma: prepared.slovak === normalized,
+        score,
+      });
+    }
+  }
+
+  scored.sort((first, second) => {
+    if (second.score !== first.score) {
+      return second.score - first.score;
+    }
+    if (first.exactLemma !== second.exactLemma) {
+      return first.exactLemma ? -1 : 1;
+    }
+    const rankFirst = first.entry.frequencyRank ?? Number.MAX_SAFE_INTEGER;
+    const rankSecond = second.entry.frequencyRank ?? Number.MAX_SAFE_INTEGER;
+    if (rankFirst !== rankSecond) {
+      return rankFirst - rankSecond;
+    }
+    return first.entry.slovak.localeCompare(second.entry.slovak, "sk");
+  });
+
+  const hits: PagefindResultData[] = [];
+  const seenUrls = new Set<string>();
+
+  const pushHit = (hit: PagefindResultData): void => {
+    if (seenUrls.has(hit.url) || hits.length >= limit) {
+      return;
+    }
+    seenUrls.add(hit.url);
+    hits.push(hit);
+  };
+
+  // Surface exact lemma hits first, then pronoun form matches (e.g. tohto → tento, mojej → môj).
+  for (const item of scored) {
+    if (!item.exactLemma) {
+      break;
+    }
+    pushHit(entryToResultData(item.entry));
+  }
+
+  const pronounHits = findPronounForms(normalized);
+  for (const hit of pronounHits) {
+    const normalizedLemma = normalizeSearchText(hit.pronoun.lemma);
+    const matchingEntry = entries.find(
+      (prepared) => prepared.slovak === normalizedLemma,
+    )?.entry;
+    if (matchingEntry) {
+      pushHit(entryToResultData(matchingEntry));
+    } else {
+      pushHit({
+        url: `/search?q=${encodeURIComponent(hit.pronoun.lemma)}`,
+        excerpt: "",
+        weighted_locations: [],
+        meta: {
+          title: hit.pronoun.lemma,
+          summary: hit.pronoun.english,
+          kind: "word",
+          category: "Pronoun",
+        },
+      });
+    }
+  }
+
+  for (const item of scored) {
+    if (item.exactLemma) {
+      continue;
+    }
+    pushHit(entryToResultData(item.entry));
+  }
+
+  return hits;
+}
+
+function entryToResultData(entry: DictionaryIndexEntry): PagefindResultData {
+  return {
+    url: dictionaryPathFromIndexFields(entry),
+    excerpt: "",
+    weighted_locations: [],
+    meta: {
+      title: entry.slovak,
+      summary: entry.english,
+      kind: "word",
+      category: wordCategoryLabel(entry.slovak, entry.category),
+      ...(entry.register ? { register: entry.register } : {}),
+    },
+  };
+}
+
 export async function lookupDictionary(
   query: string,
   limit = 8,
@@ -175,32 +286,7 @@ export async function lookupDictionary(
     return [];
   }
 
-  return index
-    .map((prepared) => ({
-      entry: prepared.entry,
-      score: scorePrepared(prepared, normalized),
-    }))
-    .filter((result) => result.score >= MIN_DICTIONARY_LOOKUP_SCORE)
-    .toSorted((first, second) => {
-      if (second.score !== first.score) {
-        return second.score - first.score;
-      }
-
-      return first.entry.slovak.localeCompare(second.entry.slovak, "sk");
-    })
-    .slice(0, limit)
-    .map(({ entry }) => ({
-      url: dictionaryPathFromIndexFields(entry),
-      excerpt: "",
-      weighted_locations: [],
-      meta: {
-        title: entry.slovak,
-        summary: entry.english,
-        kind: "word",
-        category: entry.category,
-        ...(entry.register ? { register: entry.register } : {}),
-      },
-    }));
+  return lookupDictionaryFromEntries(index, normalized, limit);
 }
 
 function pageTitleMatchesQuery(

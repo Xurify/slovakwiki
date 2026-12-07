@@ -10,6 +10,7 @@ import { dictionaryPrewarm } from "./src/integrations/dictionary-prewarm";
 import { frequencyStatic } from "./src/integrations/frequency-static";
 import { groupedSitemap } from "./src/integrations/grouped-sitemap";
 import { pagefindSearch } from "./src/integrations/pagefind-search";
+import { searchShards } from "./src/integrations/search-shards";
 import { SITE_ORIGIN } from "./src/lib/seo/site";
 
 // Production prewarms the top 500 dictionary words as static CDN files and
@@ -46,6 +47,7 @@ export default defineConfig({
     pagefindSearch(),
     dictionaryDownloads(),
     dictionaryIndex(),
+    searchShards(),
     frequencyStatic(),
     ...(isPreview ? [] : [dictionaryPrewarm(500)]),
   ],

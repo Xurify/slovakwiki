@@ -261,16 +261,17 @@ function initHeaderSearch(): void {
     if (hydrated || hydrating) return;
     hydrating = true;
 
+    const [{ mount }, { default: SearchBox }] = await Promise.all([
+      import("svelte"),
+      import("$lib/search/SearchBox.svelte"),
+    ]);
+
+    // Read the static input only now: whatever was typed while the chunks loaded is in it.
     const currentInput = host!.querySelector<HTMLInputElement>("#header-search");
     const typedValue = currentInput?.value ?? "";
     const selectionStart = currentInput?.selectionStart;
     const selectionEnd = currentInput?.selectionEnd;
     const hadFocus = document.activeElement === currentInput;
-
-    const [{ mount }, { default: SearchBox }] = await Promise.all([
-      import("svelte"),
-      import("$lib/search/SearchBox.svelte"),
-    ]);
 
     const placeholder = currentInput?.placeholder ?? "Search words, grammar, lessons";
 
