@@ -57,41 +57,55 @@ export function verticalNeighbour(
   return best;
 }
 
-/** A box cut to the part of the drawing the stage shows, `pad` inside its edges, so a ring never runs past them. */
-export function clipBox(
-  box: ThingBox,
-  view: { x: number; y: number; width: number; height: number },
-  pad = 0,
+/** Clipping an edge box to `view` can leave it under `least`, so it slides inside `view` instead. */
+export function tapBox(
+  drawn: ThingBox,
+  view: ThingBox,
+  pad: number,
+  least = 0,
 ): ThingBox {
-  const left = Math.max(box.x, view.x + pad);
-  const top = Math.max(box.y, view.y + pad);
-  const right = Math.min(box.x + box.width, view.x + view.width - pad);
-  const bottom = Math.min(box.y + box.height, view.y + view.height - pad);
-  return {
-    ...box,
-    x: left,
-    y: top,
-    width: Math.max(0, right - left),
-    height: Math.max(0, bottom - top),
-  };
+  const across = fitSpan(
+    drawn.x,
+    drawn.width,
+    least,
+    view.x + pad,
+    view.x + view.width - pad,
+  );
+  const down = fitSpan(
+    drawn.y,
+    drawn.height,
+    least,
+    view.y + pad,
+    view.y + view.height - pad,
+  );
+  return { x: across.start, y: down.start, width: across.size, height: down.size };
+}
+
+function fitSpan(
+  start: number,
+  size: number,
+  least: number,
+  low: number,
+  high: number,
+): { start: number; size: number } {
+  const grown = Math.max(size, least);
+  if (grown > high - low) return { start: low, size: high - low };
+  const at = start + size / 2 - grown / 2;
+  return { start: Math.min(Math.max(at, low), high - grown), size: grown };
 }
 
 /**
  * The order the tap targets are laid one over another, bottom first, so a
  * tap where two overlap goes to the one in front: scenery at the back
  * (`behind`) under everything, the set's things (`of`) over the backdrop's,
- * as the set is drawn over it, and otherwise the smaller box on top, so
- * what stands in front of a bigger thing (the fountain before a house, the
- * TV in the bookcase) gets its tap.
+ * as the set is drawn over it, and otherwise the smaller drawing on top, so
+ * a small thing in front of a big one gets its tap. Sizes are the drawn
+ * ones: grown rings all come out at the least size, so they would tie.
  */
 export function tapOrder<
-  T extends { box: ThingBox; thing: Pick<SceneThing, "of" | "behind"> },
+  T extends { drawn: ThingBox; thing: Pick<SceneThing, "of" | "behind"> },
 >(hits: readonly T[]): T[] {
   const layer = ({ thing }: T) => (thing.behind ? 0 : thing.of ? 2 : 1);
-  return hits
-    .slice()
-    .sort(
-      (a, b) =>
-        layer(a) - layer(b) || b.box.width * b.box.height - a.box.width * a.box.height,
-    );
+  const area = ({ drawn }: T) => drawn.width * drawn.height;
+  return hits.slice().sort((a, b) => layer(a) - layer(b) || area(b) - area(a));
 }
