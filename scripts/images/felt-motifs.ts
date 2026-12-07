@@ -171,6 +171,21 @@ const SCENES: Record<string, string> = {
     ),
   ].join(""),
 
+  project: [
+    rect(250, 250, 560, 560, 28, SLATE),
+    rect(214, 214, 560, 560, 28, CREAM),
+    rect(270, 270, 448, 70, 20, NAVY),
+    ...[
+      [270, 390, 200, ROYAL],
+      [380, 470, 230, SKY],
+      [450, 550, 190, SLATE],
+      [500, 630, 160, ROYAL],
+    ].map(([x, y, width, fill]) =>
+      rect(x as number, y as number, width as number, 46, 23, fill as string),
+    ),
+    rect(682, 370, 14, 340, 7, NAVY),
+  ].join(""),
+
   "grammatical-gender": [
     [NAVY, 250],
     [ROYAL, 450],

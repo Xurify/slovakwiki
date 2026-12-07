@@ -144,6 +144,25 @@ export const practiceSets: PracticeSet[] = [
     ],
   },
   {
+    id: "plan-a-project",
+    lessonId: "everyday/plan-a-project",
+    title: "Plan a project at work",
+    summary:
+      "Promise what you'll do, set a deadline with do + genitive, and talk about work that keeps going.",
+    track: "everyday",
+    itemIds: [
+      "everyday/deadline-do-genitive",
+      "everyday/in-two-weeks",
+      "everyday/end-of-working-hours",
+      "everyday/perfective-future-show",
+      "everyday/boss-will-decide",
+      "everyday/find-out-by-wednesday",
+      "everyday/will-work-on-it",
+      "everyday/will-lead-project",
+      "everyday/which-futures-work",
+    ],
+  },
+  {
     id: "byt-present",
     lessonId: "grammar/byt-present",
     title: "Present forms of byť",

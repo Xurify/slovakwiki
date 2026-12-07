@@ -48,6 +48,11 @@ const byLessonId: Record<string, LessonStorySetting> = {
     place: "Saturday breakfast with the paper",
     placeSk: "Pri raňajkách",
   },
+  "everyday/plan-a-project": {
+    art: "cafe",
+    place: "Monday team meeting over coffee",
+    placeSk: "Na porade pri káve",
+  },
   "grammar/present-tense-i": {
     art: "cafe",
     place: "A morning at the café",

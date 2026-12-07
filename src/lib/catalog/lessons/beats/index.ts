@@ -33,3 +33,9 @@ export {
 } from "./demonstratives";
 export { aspectBeatShells, withAspectExercises, aspectLineIds } from "./aspect";
 export { newsBeats, newsExercises, withNewsExercises, newsLineIds } from "./news";
+export {
+  projectBeats,
+  projectExercises,
+  withProjectExercises,
+  projectLineIds,
+} from "./project";
