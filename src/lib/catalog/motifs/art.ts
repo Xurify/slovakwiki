@@ -29,6 +29,7 @@ export const motifPaper: Record<PracticeGraphicId, string> = {
   greetings: "#efe4cd",
   mat: "#f5efde",
   negation: "#eee1c8",
+  news: "#ede5d1",
   numbers: "#f2ecd9",
   "phrase-stress": "#ece4cf",
   "present-tense": "#eee6d1",

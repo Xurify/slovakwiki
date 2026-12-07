@@ -126,6 +126,24 @@ export const practiceSets: PracticeSet[] = [
     ],
   },
   {
+    id: "retell-the-news",
+    lessonId: "everyday/retell-the-news",
+    title: "Retell the news",
+    summary:
+      "Pass on what someone said, name the source, and say by how much a number changed.",
+    track: "everyday",
+    itemIds: [
+      "everyday/retell-said-that",
+      "everyday/president-claims",
+      "everyday/minister-said-prices-high",
+      "everyday/according-to-genitive",
+      "everyday/vraj-reportedly",
+      "everyday/up-by-percent",
+      "everyday/percent-new-level",
+      "everyday/claims-not-confirmed",
+    ],
+  },
+  {
     id: "byt-present",
     lessonId: "grammar/byt-present",
     title: "Present forms of byť",

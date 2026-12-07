@@ -10,6 +10,8 @@ import {
   meetSomeoneLineIds,
   numbersLineIds,
   negationLineIds,
+  newsLineIds,
+  withNewsExercises,
 } from "./beats";
 
 export const everydayLessons: Lesson[] = [
@@ -560,6 +562,199 @@ export const everydayLessons: Lesson[] = [
     referenceLinks: [
       { href: "/grammar/negation", label: "Negation" },
       { href: "/grammar/word-order", label: "Word order" },
+    ],
+  },
+  {
+    id: "everyday/retell-the-news",
+    track: "everyday",
+    slug: "retell-the-news",
+    group: "Core tools",
+    title: "Retell the news",
+    promise:
+      "Pass on what you read: who said it (povedal, že …), where it comes from (podľa + genitive), and by how much (o dvadsať percent).",
+    scene: [
+      {
+        id: newsLineIds.marekAsksPaper,
+        speaker: "Marek",
+        slovak: "Anna, čo píšu v novinách?",
+        english: "Anna, what does the paper say?",
+        audio: { transcript: "Anna, čo píšu v novinách?" },
+        props: [null],
+      },
+      {
+        id: newsLineIds.annaParkingPrices,
+        speaker: "Anna",
+        slovak: "Mestský úrad zvýši ceny parkovania takmer o dvadsať percent.",
+        english: "The town office will raise parking prices by almost twenty percent.",
+        audio: {
+          transcript: "Mestský úrad zvýši ceny parkovania takmer o dvadsať percent.",
+        },
+        props: ["newspaper"],
+      },
+      {
+        id: newsLineIds.marekAsksWhy,
+        speaker: "Marek",
+        slovak: "Zase? A prečo?",
+        english: "Again? And why?",
+        audio: { transcript: "Zase? A prečo?" },
+      },
+      {
+        id: newsLineIds.annaMayorSaid,
+        speaker: "Anna",
+        slovak:
+          "Primátor povedal, že mesto nemá peniaze na nové cesty. Dodal, že parkovanie v centre je príliš lacné.",
+        english:
+          "The mayor said that the town has no money for new roads. He added that parking in the centre is too cheap.",
+        audio: {
+          transcript:
+            "Primátor povedal, že mesto nemá peniaze na nové cesty. Dodal, že parkovanie v centre je príliš lacné.",
+        },
+      },
+      {
+        id: newsLineIds.youProblemCentre,
+        speaker: "You",
+        slovak: "To je problém najmä pre ľudí, ktorí bývajú v centre.",
+        english: "That is a problem mainly for people who live in the centre.",
+        audio: { transcript: "To je problém najmä pre ľudí, ktorí bývajú v centre." },
+        sayChoices: {
+          answerId: "problem",
+          choices: [
+            {
+              id: "problem",
+              label: "To je problém najmä pre ľudí, ktorí bývajú v centre.",
+            },
+            {
+              id: "nominative",
+              label: "To je problém najmä pre ľudia, ktorí bývajú v centre.",
+              whyWrong: "**Pre** takes the accusative: **pre ľudí**, not **ľudia**.",
+            },
+            {
+              id: "good-news",
+              label: "To je dobrá správa.",
+              whyWrong:
+                "Dearer parking is not **dobrá správa** (good news) for anyone who parks.",
+            },
+          ],
+        },
+      },
+      {
+        id: newsLineIds.marekWalks,
+        speaker: "Marek",
+        slovak: "Pre mňa vôbec nie. Do centra totiž chodím pešo.",
+        english: "Not for me at all. I walk to the centre, you see.",
+        audio: { transcript: "Pre mňa vôbec nie. Do centra totiž chodím pešo." },
+      },
+      {
+        id: newsLineIds.annaGoodNews,
+        speaker: "Anna",
+        slovak:
+          "Je tu aj dobrá správa. Rodiny s deťmi vraj dostanú od štátu viac peňazí.",
+        english:
+          "There is good news too. Families with children will reportedly get more money from the state.",
+        audio: {
+          transcript:
+            "Je tu aj dobrá správa. Rodiny s deťmi vraj dostanú od štátu viac peňazí.",
+        },
+      },
+      {
+        id: newsLineIds.marekHowMuch,
+        speaker: "Marek",
+        slovak: "A koľko?",
+        english: "And how much?",
+        audio: { transcript: "A koľko?" },
+      },
+      {
+        id: newsLineIds.annaMinisterStated,
+        speaker: "Anna",
+        slovak: "Minister uviedol, že je to sto eur ročne na každé dieťa.",
+        english: "The minister stated that it is a hundred euros a year for each child.",
+        audio: { transcript: "Minister uviedol, že je to sto eur ročne na každé dieťa." },
+      },
+      {
+        id: newsLineIds.youGoodForFamilies,
+        speaker: "You",
+        slovak: "To je dobrá správa pre mladé rodiny.",
+        english: "That is good news for young families.",
+        audio: { transcript: "To je dobrá správa pre mladé rodiny." },
+        sayChoices: {
+          answerId: "good",
+          choices: [
+            { id: "good", label: "To je dobrá správa pre mladé rodiny." },
+            {
+              id: "agreement",
+              label: "To je dobrá správa pre mladí rodiny.",
+              whyWrong:
+                "**Rodiny** is feminine plural, so the adjective is **mladé**. **Mladí** is only for men or mixed groups of people.",
+            },
+            {
+              id: "bad",
+              label: "To je zlá správa pre mladé rodiny.",
+              whyWrong: "More money from the state is good news: **dobrá**, not **zlá**.",
+            },
+          ],
+        },
+      },
+    ],
+    keyPhrases: [
+      {
+        slovak: "Píšu, že …",
+        english: "They write that …",
+        audio: { transcript: "Píšu, že." },
+      },
+      {
+        slovak: "Povedal, že …",
+        english: "He said that …",
+        note: "Keep the speaker's tense after že.",
+        audio: { transcript: "Povedal, že." },
+      },
+      {
+        slovak: "Tvrdí, že …",
+        english: "He claims that …",
+        audio: { transcript: "Tvrdí, že." },
+      },
+      {
+        slovak: "Podľa novín …",
+        english: "According to the paper …",
+        note: "podľa + genitive",
+        audio: { transcript: "Podľa novín." },
+      },
+      {
+        slovak: "vraj",
+        english: "reportedly, they say",
+        audio: { transcript: "vraj" },
+      },
+      {
+        slovak: "o dvadsať percent",
+        english: "by twenty percent",
+        note: "jedno percento, dve percentá, päť percent",
+        audio: { transcript: "o dvadsať percent" },
+      },
+      {
+        slovak: "Uviedol, že … Dodal, že …",
+        english: "He stated that … He added that …",
+        note: "News words: you will read them more than say them.",
+        audio: { transcript: "Uviedol, že. Dodal, že." },
+      },
+      {
+        slovak: "To je dobrá správa.",
+        english: "That is good news.",
+        audio: { transcript: "To je dobrá správa." },
+      },
+    ],
+    pattern: {
+      title: "Pass it on with že",
+      body: "Name who said it, then add že and their words in their own tense: Minister povedal, že ceny sú vysoké. English shifts “are” to “were”; Slovak keeps sú. To name the source without a verb, use podľa + genitive (podľa vlády, podľa novín), or drop vraj into the sentence when you only heard it. For numbers, o gives the size of a change (zvýšili o päť percent) and na gives the new level (klesla na päť percent).",
+    },
+    beats: withNewsExercises({
+      id: "retell-the-news-personal",
+      type: "personal",
+      prompt:
+        "Pass on one piece of news you read or heard this week: who said it, and what they said.",
+      example: "Podľa novín vláda rozhodla, že … Minister povedal, že …",
+    }),
+    referenceLinks: [
+      { href: "/grammar/cases/genitive", label: "Genitive" },
+      { href: "/grammar/numbers-and-numerals", label: "Numbers and numerals" },
     ],
   },
 ];

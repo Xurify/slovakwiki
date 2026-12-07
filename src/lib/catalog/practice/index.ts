@@ -5,6 +5,7 @@ import { possessivesPracticeItems } from "$lib/learning/possessives/session";
 import { aspectPracticeItems } from "$lib/learning/aspect/practice";
 import { daysDatesTimePracticeItems } from "$lib/learning/time/practice-catalog";
 import { everydayPracticeItems } from "./items-everyday";
+import { newsPracticeItems } from "./items-news";
 import { grammarPracticeItems } from "./items-grammar";
 import { pronunciationPracticeItems } from "./items-pronunciation";
 import { practiceSets, type PracticeSet } from "./sets";
@@ -14,6 +15,7 @@ export { practiceSets } from "./sets";
 
 export const practiceItems: PracticeItem[] = [
   ...everydayPracticeItems,
+  ...newsPracticeItems,
   ...grammarPracticeItems,
   ...pronunciationPracticeItems,
   ...daysDatesTimePracticeItems,

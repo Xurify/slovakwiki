@@ -97,10 +97,21 @@ function topLemmas(): Ranked[] {
     .map((entry, index) => ({ rank: index + 1, ...entry }));
 }
 
+/**
+ * Forms word-tags cannot place: genitive plurals with an inserted vowel or a
+ * soft stem, and plural peniaze, which SNK counts under the lemma peniaz.
+ */
+const EXTRA_LEMMAS: Record<string, string[]> = {
+  novín: ["noviny"],
+  peniaze: ["peniaz"],
+  peňazí: ["peniaz", "peniaze"],
+  služieb: ["služba"],
+};
+
 /** Every lemma a word can stand for: its tagged lemma and itself, and for nemať, mať as well. */
 function lemmasOf(word: string, previous?: string, next?: string): string[] {
   const surface = lower(word);
-  const out = new Set([surface]);
+  const out = new Set([surface, ...(EXTRA_LEMMAS[surface] ?? [])]);
   const tag = tagWord(surface, { previous, next });
   if (tag.lemma) out.add(lower(tag.lemma));
   if (!tag.lemma && surface.startsWith("ne") && surface.length > 4) {

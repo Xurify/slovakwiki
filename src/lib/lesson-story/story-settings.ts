@@ -43,6 +43,11 @@ const byLessonId: Record<string, LessonStorySetting> = {
     place: "Catching up at a café",
     placeSk: "V kaviarni",
   },
+  "everyday/retell-the-news": {
+    art: "home",
+    place: "Saturday breakfast with the paper",
+    placeSk: "Pri raňajkách",
+  },
   "grammar/present-tense-i": {
     art: "cafe",
     place: "A morning at the café",

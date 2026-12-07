@@ -160,6 +160,17 @@ function petal(
 }
 
 const SCENES: Record<string, string> = {
+  news: [
+    rect(250, 230, 560, 620, 28, SLATE),
+    rect(214, 196, 560, 620, 28, CREAM),
+    rect(270, 256, 448, 70, 20, NAVY),
+    rect(270, 366, 200, 170, 18, SKY),
+    ...[366, 418, 470, 522].map((y) => rect(500, y, 218, 26, 13, SLATE)),
+    ...[586, 638, 690, 742].map((y, index) =>
+      rect(270, y, index === 3 ? 280 : 448, 26, 13, index % 2 === 0 ? ROYAL : SLATE),
+    ),
+  ].join(""),
+
   "grammatical-gender": [
     [NAVY, 250],
     [ROYAL, 450],

@@ -25,7 +25,7 @@ describe("practiceSessionContext", () => {
   });
 
   it("continues into the next track after a track's last set", () => {
-    const context = practiceSessionContext(setById("negation-in-conversation"));
+    const context = practiceSessionContext(setById("retell-the-news"));
 
     expect(context.step).toBe(context.stepCount);
     expect(context.nextSet?.href).toBe("/practice/present-tense-i");

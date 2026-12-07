@@ -3,62 +3,62 @@
     {
       "band": "1–100",
       "words": 100,
-      "met": 73,
-      "heard": 73,
-      "used": 45,
-      "metPercent": 73,
-      "heardPercent": 73,
-      "usedPercent": 45
+      "met": 84,
+      "heard": 84,
+      "used": 57,
+      "metPercent": 84,
+      "heardPercent": 84,
+      "usedPercent": 57
     },
     {
       "band": "101–250",
       "words": 150,
-      "met": 46,
-      "heard": 45,
-      "used": 11,
-      "metPercent": 30.7,
-      "heardPercent": 30,
-      "usedPercent": 7.3
+      "met": 68,
+      "heard": 66,
+      "used": 25,
+      "metPercent": 45.3,
+      "heardPercent": 44,
+      "usedPercent": 16.7
     },
     {
       "band": "251–500",
       "words": 250,
-      "met": 56,
-      "heard": 50,
-      "used": 31,
-      "metPercent": 22.4,
-      "heardPercent": 20,
-      "usedPercent": 12.4
+      "met": 62,
+      "heard": 56,
+      "used": 33,
+      "metPercent": 24.8,
+      "heardPercent": 22.4,
+      "usedPercent": 13.2
     },
     {
       "band": "501–1000",
       "words": 500,
-      "met": 84,
-      "heard": 74,
-      "used": 34,
-      "metPercent": 16.8,
-      "heardPercent": 14.8,
-      "usedPercent": 6.8
+      "met": 87,
+      "heard": 77,
+      "used": 35,
+      "metPercent": 17.4,
+      "heardPercent": 15.4,
+      "usedPercent": 7
     },
     {
       "band": "1–250",
       "words": 250,
-      "met": 119,
-      "heard": 118,
-      "used": 56,
-      "metPercent": 47.6,
-      "heardPercent": 47.2,
-      "usedPercent": 22.4
+      "met": 152,
+      "heard": 150,
+      "used": 82,
+      "metPercent": 60.8,
+      "heardPercent": 60,
+      "usedPercent": 32.8
     },
     {
       "band": "1–1000",
       "words": 1000,
-      "met": 259,
-      "heard": 242,
-      "used": 121,
-      "metPercent": 25.9,
-      "heardPercent": 24.2,
-      "usedPercent": 12.1
+      "met": 301,
+      "heard": 283,
+      "used": 150,
+      "metPercent": 30.1,
+      "heardPercent": 28.3,
+      "usedPercent": 15
     }
   ],
   "lemmas": [
@@ -66,31 +66,31 @@
       "rank": 1,
       "lemma": "byť",
       "partOfSpeech": "verb",
-      "lesson": 176,
-      "practice": 77,
+      "lesson": 200,
+      "practice": 86,
       "episode": 340,
-      "heard": 392,
-      "used": 124
+      "heard": 410,
+      "used": 138
     },
     {
       "rank": 2,
       "lemma": "a",
       "partOfSpeech": "conjunction",
-      "lesson": 26,
+      "lesson": 28,
       "practice": 10,
       "episode": 130,
-      "heard": 133,
+      "heard": 135,
       "used": 25
     },
     {
       "rank": 3,
       "lemma": "že",
       "partOfSpeech": "conjunction",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 17,
+      "practice": 7,
       "episode": 20,
-      "heard": 17,
-      "used": 1
+      "heard": 34,
+      "used": 8
     },
     {
       "rank": 4,
@@ -106,10 +106,10 @@
       "rank": 5,
       "lemma": "aj",
       "partOfSpeech": "particle",
-      "lesson": 1,
+      "lesson": 2,
       "practice": 1,
       "episode": 19,
-      "heard": 18,
+      "heard": 19,
       "used": 1
     },
     {
@@ -136,20 +136,20 @@
       "rank": 8,
       "lemma": "ale",
       "partOfSpeech": "conjunction",
-      "lesson": 9,
-      "practice": 0,
+      "lesson": 10,
+      "practice": 1,
       "episode": 31,
-      "heard": 32,
+      "heard": 34,
       "used": 10
     },
     {
       "rank": 9,
       "lemma": "už",
       "partOfSpeech": "particle",
-      "lesson": 4,
-      "practice": 4,
+      "lesson": 5,
+      "practice": 5,
       "episode": 30,
-      "heard": 32,
+      "heard": 34,
       "used": 3
     },
     {
@@ -186,31 +186,31 @@
       "rank": 13,
       "lemma": "nie",
       "partOfSpeech": "particle",
-      "lesson": 15,
-      "practice": 2,
+      "lesson": 18,
+      "practice": 3,
       "episode": 36,
-      "heard": 39,
-      "used": 13
+      "heard": 42,
+      "used": 15
     },
     {
       "rank": 14,
       "lemma": "len",
       "partOfSpeech": "particle",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 1,
       "episode": 20,
-      "heard": 17,
-      "used": 1
+      "heard": 19,
+      "used": 3
     },
     {
       "rank": 15,
       "lemma": "človek",
       "partOfSpeech": "noun",
-      "lesson": 4,
-      "practice": 3,
+      "lesson": 12,
+      "practice": 7,
       "episode": 5,
-      "heard": 9,
-      "used": 2
+      "heard": 16,
+      "used": 7
     },
     {
       "rank": 16,
@@ -226,11 +226,11 @@
       "rank": 17,
       "lemma": "nový",
       "partOfSpeech": "adjective",
-      "lesson": 3,
-      "practice": 2,
+      "lesson": 6,
+      "practice": 3,
       "episode": 5,
-      "heard": 6,
-      "used": 2
+      "heard": 8,
+      "used": 4
     },
     {
       "rank": 18,
@@ -246,11 +246,11 @@
       "rank": 19,
       "lemma": "povedať",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 10,
+      "practice": 5,
       "episode": 62,
-      "heard": 23,
-      "used": 0
+      "heard": 32,
+      "used": 5
     },
     {
       "rank": 20,
@@ -306,11 +306,11 @@
       "rank": 25,
       "lemma": "musieť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 3,
+      "practice": 2,
       "episode": 4,
-      "heard": 4,
-      "used": 0
+      "heard": 8,
+      "used": 2
     },
     {
       "rank": 26,
@@ -336,11 +336,11 @@
       "rank": 28,
       "lemma": "dobrý",
       "partOfSpeech": "adjective",
-      "lesson": 18,
-      "practice": 3,
+      "lesson": 28,
+      "practice": 6,
       "episode": 30,
-      "heard": 44,
-      "used": 7
+      "heard": 51,
+      "used": 13
     },
     {
       "rank": 29,
@@ -356,10 +356,10 @@
       "rank": 30,
       "lemma": "ešte",
       "partOfSpeech": "particle",
-      "lesson": 3,
-      "practice": 0,
+      "lesson": 4,
+      "practice": 1,
       "episode": 28,
-      "heard": 28,
+      "heard": 30,
       "used": 3
     },
     {
@@ -416,11 +416,11 @@
       "rank": 36,
       "lemma": "mesto",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 3,
       "episode": 4,
-      "heard": 4,
-      "used": 0
+      "heard": 9,
+      "used": 2
     },
     {
       "rank": 37,
@@ -446,10 +446,10 @@
       "rank": 39,
       "lemma": "dieťa",
       "partOfSpeech": "noun",
-      "lesson": 6,
+      "lesson": 8,
       "practice": 6,
       "episode": 11,
-      "heard": 13,
+      "heard": 15,
       "used": 4
     },
     {
@@ -466,11 +466,11 @@
       "rank": 41,
       "lemma": "strana",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 3,
+      "practice": 2,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 4,
+      "used": 2
     },
     {
       "rank": 42,
@@ -486,11 +486,11 @@
       "rank": 43,
       "lemma": "nemať",
       "partOfSpeech": "verb",
-      "lesson": 13,
-      "practice": 2,
+      "lesson": 18,
+      "practice": 5,
       "episode": 9,
-      "heard": 11,
-      "used": 13
+      "heard": 16,
+      "used": 15
     },
     {
       "rank": 44,
@@ -536,11 +536,11 @@
       "rank": 48,
       "lemma": "práca",
       "partOfSpeech": "noun",
-      "lesson": 1,
-      "practice": 2,
+      "lesson": 5,
+      "practice": 5,
       "episode": 7,
-      "heard": 6,
-      "used": 2
+      "heard": 10,
+      "used": 4
     },
     {
       "rank": 49,
@@ -566,10 +566,10 @@
       "rank": 51,
       "lemma": "dostať",
       "partOfSpeech": "verb",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -606,11 +606,11 @@
       "rank": 55,
       "lemma": "vysoký",
       "partOfSpeech": "adjective",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 1,
+      "used": 2
     },
     {
       "rank": 56,
@@ -666,20 +666,20 @@
       "rank": 61,
       "lemma": "problém",
       "partOfSpeech": "noun",
-      "lesson": 0,
+      "lesson": 3,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 1,
+      "used": 3
     },
     {
       "rank": 62,
       "lemma": "cesta",
       "partOfSpeech": "noun",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 1,
-      "heard": 1,
+      "heard": 2,
       "used": 0
     },
     {
@@ -706,11 +706,11 @@
       "rank": 65,
       "lemma": "cena",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 7,
+      "practice": 4,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 6,
+      "used": 4
     },
     {
       "rank": 66,
@@ -736,11 +736,11 @@
       "rank": 68,
       "lemma": "teraz",
       "partOfSpeech": "adverb",
-      "lesson": 3,
-      "practice": 3,
+      "lesson": 11,
+      "practice": 9,
       "episode": 23,
-      "heard": 24,
-      "used": 4
+      "heard": 32,
+      "used": 8
     },
     {
       "rank": 69,
@@ -786,11 +786,11 @@
       "rank": 73,
       "lemma": "vláda",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 4,
+      "used": 3
     },
     {
       "rank": 74,
@@ -846,31 +846,31 @@
       "rank": 79,
       "lemma": "štát",
       "partOfSpeech": "noun",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
       "rank": 80,
       "lemma": "najmä",
       "partOfSpeech": "particle",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 2,
+      "used": 5
     },
     {
       "rank": 81,
       "lemma": "zákon",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 1,
+      "used": 2
     },
     {
       "rank": 82,
@@ -946,11 +946,11 @@
       "rank": 89,
       "lemma": "mladý",
       "partOfSpeech": "adjective",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 2,
+      "used": 5
     },
     {
       "rank": 90,
@@ -1036,11 +1036,11 @@
       "rank": 98,
       "lemma": "percento",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 3,
+      "practice": 2,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 3,
+      "used": 2
     },
     {
       "rank": 99,
@@ -1086,11 +1086,11 @@
       "rank": 103,
       "lemma": "rodina",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 7,
+      "practice": 1,
       "episode": 2,
-      "heard": 2,
-      "used": 0
+      "heard": 5,
+      "used": 6
     },
     {
       "rank": 104,
@@ -1156,11 +1156,11 @@
       "rank": 110,
       "lemma": "firma",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 4,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 6,
+      "used": 2
     },
     {
       "rank": 111,
@@ -1226,21 +1226,21 @@
       "rank": 117,
       "lemma": "situácia",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 4,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 4,
+      "used": 2
     },
     {
       "rank": 118,
       "lemma": "služba",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 4,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 4,
+      "used": 2
     },
     {
       "rank": 119,
@@ -1296,11 +1296,11 @@
       "rank": 124,
       "lemma": "správa",
       "partOfSpeech": "noun",
-      "lesson": 0,
+      "lesson": 7,
       "practice": 0,
       "episode": 1,
-      "heard": 1,
-      "used": 0
+      "heard": 4,
+      "used": 5
     },
     {
       "rank": 125,
@@ -1316,10 +1316,10 @@
       "rank": 126,
       "lemma": "takmer",
       "partOfSpeech": "particle",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -1356,10 +1356,10 @@
       "rank": 130,
       "lemma": "úrad",
       "partOfSpeech": "noun",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -1406,11 +1406,11 @@
       "rank": 135,
       "lemma": "rozhodnúť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 2,
+      "used": 1
     },
     {
       "rank": 136,
@@ -1576,10 +1576,10 @@
       "rank": 152,
       "lemma": "totiž",
       "partOfSpeech": "particle",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -1656,11 +1656,11 @@
       "rank": 160,
       "lemma": "banka",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 4,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 4,
+      "used": 2
     },
     {
       "rank": 161,
@@ -1766,21 +1766,21 @@
       "rank": 171,
       "lemma": "uviesť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 3,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
+      "heard": 4,
       "used": 0
     },
     {
       "rank": 172,
       "lemma": "prezident",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 1,
+      "used": 2
     },
     {
       "rank": 173,
@@ -1846,11 +1846,11 @@
       "rank": 179,
       "lemma": "vrátiť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 4,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 6,
+      "used": 2
     },
     {
       "rank": 180,
@@ -1916,11 +1916,11 @@
       "rank": 186,
       "lemma": "predseda",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 3,
+      "practice": 2,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 4,
+      "used": 2
     },
     {
       "rank": 187,
@@ -2006,10 +2006,10 @@
       "rank": 195,
       "lemma": "ministerstvo",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 3,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
+      "heard": 5,
       "used": 0
     },
     {
@@ -2106,10 +2106,10 @@
       "rank": 205,
       "lemma": "voľba",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 2,
       "episode": 0,
-      "heard": 0,
+      "heard": 3,
       "used": 0
     },
     {
@@ -2156,20 +2156,20 @@
       "rank": 210,
       "lemma": "minister",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 4,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 2,
+      "used": 3
     },
     {
       "rank": 211,
       "lemma": "mestský",
       "partOfSpeech": "adjective",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -2276,10 +2276,10 @@
       "rank": 222,
       "lemma": "súd",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 1,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
+      "heard": 2,
       "used": 0
     },
     {
@@ -2326,21 +2326,21 @@
       "rank": 227,
       "lemma": "dodať",
       "partOfSpeech": "verb",
-      "lesson": 0,
+      "lesson": 2,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 2,
       "used": 0
     },
     {
       "rank": 228,
       "lemma": "pomôcť",
       "partOfSpeech": "verb",
-      "lesson": 2,
-      "practice": 2,
+      "lesson": 4,
+      "practice": 3,
       "episode": 4,
-      "heard": 6,
-      "used": 2
+      "heard": 7,
+      "used": 4
     },
     {
       "rank": 229,
@@ -2366,21 +2366,21 @@
       "rank": 231,
       "lemma": "zlý",
       "partOfSpeech": "adjective",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
       "heard": 0,
-      "used": 0
+      "used": 1
     },
     {
       "rank": 232,
       "lemma": "centrum",
       "partOfSpeech": "noun",
-      "lesson": 0,
+      "lesson": 5,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 3,
+      "used": 3
     },
     {
       "rank": 233,
@@ -2416,20 +2416,20 @@
       "rank": 236,
       "lemma": "peniaz",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 11,
+      "practice": 7,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 12,
+      "used": 4
     },
     {
       "rank": 237,
       "lemma": "vôbec",
       "partOfSpeech": "particle",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -3406,10 +3406,10 @@
       "rank": 335,
       "lemma": "áno",
       "partOfSpeech": "particle",
-      "lesson": 24,
-      "practice": 1,
+      "lesson": 26,
+      "practice": 3,
       "episode": 26,
-      "heard": 34,
+      "heard": 36,
       "used": 21
     },
     {
@@ -3616,10 +3616,10 @@
       "rank": 356,
       "lemma": "september",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 2,
       "episode": 0,
-      "heard": 0,
+      "heard": 3,
       "used": 0
     },
     {
@@ -3806,10 +3806,10 @@
       "rank": 375,
       "lemma": "chodiť",
       "partOfSpeech": "verb",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -4026,10 +4026,10 @@
       "rank": 397,
       "lemma": "písať",
       "partOfSpeech": "verb",
-      "lesson": 16,
+      "lesson": 18,
       "practice": 4,
       "episode": 4,
-      "heard": 18,
+      "heard": 20,
       "used": 6
     },
     {
@@ -4066,10 +4066,10 @@
       "rank": 401,
       "lemma": "nemusieť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 1,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -4096,10 +4096,10 @@
       "rank": 404,
       "lemma": "potvrdiť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 1,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -4186,11 +4186,11 @@
       "rank": 413,
       "lemma": "vraj",
       "partOfSpeech": "particle",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 6,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 6,
+      "used": 2
     },
     {
       "rank": 414,
@@ -4516,11 +4516,11 @@
       "rank": 446,
       "lemma": "zvýšiť",
       "partOfSpeech": "verb",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 5,
+      "practice": 3,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 5,
+      "used": 2
     },
     {
       "rank": 447,
@@ -5096,11 +5096,11 @@
       "rank": 504,
       "lemma": "bývať",
       "partOfSpeech": "verb",
-      "lesson": 6,
+      "lesson": 9,
       "practice": 0,
       "episode": 0,
-      "heard": 2,
-      "used": 5
+      "heard": 3,
+      "used": 8
     },
     {
       "rank": 505,
@@ -5156,10 +5156,10 @@
       "rank": 510,
       "lemma": "čo",
       "partOfSpeech": "conjunction",
-      "lesson": 7,
-      "practice": 3,
+      "lesson": 9,
+      "practice": 4,
       "episode": 53,
-      "heard": 35,
+      "heard": 38,
       "used": 2
     },
     {
@@ -5316,11 +5316,11 @@
       "rank": 526,
       "lemma": "noviny",
       "partOfSpeech": "noun",
-      "lesson": 2,
+      "lesson": 4,
       "practice": 2,
       "episode": 0,
-      "heard": 1,
-      "used": 2
+      "heard": 2,
+      "used": 3
     },
     {
       "rank": 527,
@@ -5926,10 +5926,10 @@
       "rank": 587,
       "lemma": "primátor",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 2,
+      "practice": 1,
       "episode": 0,
-      "heard": 0,
+      "heard": 3,
       "used": 0
     },
     {
@@ -6406,10 +6406,10 @@
       "rank": 635,
       "lemma": "príliš",
       "partOfSpeech": "adverb",
-      "lesson": 0,
+      "lesson": 1,
       "practice": 0,
       "episode": 0,
-      "heard": 0,
+      "heard": 1,
       "used": 0
     },
     {
@@ -7716,11 +7716,11 @@
       "rank": 766,
       "lemma": "peniaze",
       "partOfSpeech": "noun",
-      "lesson": 0,
-      "practice": 0,
+      "lesson": 11,
+      "practice": 7,
       "episode": 0,
-      "heard": 0,
-      "used": 0
+      "heard": 12,
+      "used": 4
     },
     {
       "rank": 767,
@@ -7806,11 +7806,11 @@
       "rank": 775,
       "lemma": "to",
       "partOfSpeech": "conjunction",
-      "lesson": 57,
-      "practice": 21,
+      "lesson": 71,
+      "practice": 24,
       "episode": 106,
-      "heard": 144,
-      "used": 30
+      "heard": 153,
+      "used": 40
     },
     {
       "rank": 776,
