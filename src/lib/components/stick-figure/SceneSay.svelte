@@ -136,7 +136,10 @@
         Stop
       </Button>
       <div class="h-2 w-40 overflow-hidden rounded-full bg-subtle" aria-hidden="true">
-        <div class="h-full rounded-full bg-rose-500" style:width="{meter * 100}%"></div>
+        <div
+          class="h-full rounded-full bg-rose-500"
+          style:transform="translateX({(meter - 1) * 100}%)"
+        ></div>
       </div>
       <span class="text-sm text-slate-600" role="status">Recording</span>
     </div>

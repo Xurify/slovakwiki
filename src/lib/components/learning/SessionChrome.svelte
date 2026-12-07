@@ -177,10 +177,10 @@
             <!-- Past the part on screen, what was reached shows paler, as a video bar does ahead of the playhead. -->
             <span
               class={cx(
-                "absolute inset-y-0 left-0 rounded-full transition-[width,background-color] duration-300 ease-out",
+                "absolute inset-0 rounded-full transition-[transform,background-color] duration-300 ease-out",
                 !complete && index > chapterAt ? "bg-blue-600/35" : "bg-blue-600",
               )}
-              style:width="{done * 100}%"
+              style:transform="translateX({(done - 1) * 100}%)"
             ></span>
           </span>
         </button>

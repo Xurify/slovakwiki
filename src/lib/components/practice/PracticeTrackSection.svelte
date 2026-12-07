@@ -46,9 +46,9 @@
 
   <span class="mt-4 mb-5 block h-1 overflow-hidden rounded-full bg-slate-200">
     <span
-      class="block h-full rounded-full bg-emerald-700 transition-[width] duration-300"
+      class="block h-full rounded-full bg-emerald-700 transition-transform duration-300"
       data-track-bar
-      style:width="0%"
+      style:transform="translateX(-100%)"
     ></span>
   </span>
 

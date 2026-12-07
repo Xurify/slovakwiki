@@ -18,13 +18,13 @@
     class="relative {compact ? 'h-1.5' : 'h-2.5'} overflow-visible rounded-full bg-slate-200"
   >
     <div
-      class="h-full rounded-full bg-blue-600 transition-all duration-300"
+      class="h-full rounded-full bg-blue-600"
       style:width={`${clampedScore}%`}
     ></div>
 
     {#if !compact}
       <div
-        class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 size-3.5 rounded-full border-2 border-surface bg-blue-600 shadow-xs transition-all duration-300"
+        class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 size-3.5 rounded-full border-2 border-surface bg-blue-600 shadow-xs"
         style:left={`${clampedScore}%`}
       ></div>
     {/if}

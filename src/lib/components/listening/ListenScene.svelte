@@ -22,7 +22,7 @@
 
 <script lang="ts">
   import { untrack } from "svelte";
-  import { slide } from "svelte/transition";
+  import { fade } from "svelte/transition";
 
   import SceneCaption from "$lib/components/stick-figure/SceneCaption.svelte";
   import StickStage from "$lib/components/stick-figure/StickStage.svelte";
@@ -278,13 +278,14 @@
 
     <!--
       A minimum height, not a fixed one, so a short line and its English row do not move the
-      controls on load or pause. A longer line grows past it, eased by `animateResize`, and
-      `transition:slide` eases the band's own mount and unmount when subtitles are toggled.
+      controls on load or pause. A longer line grows past it, eased by `animateResize`. The
+      band itself fades rather than slides when subtitles are toggled: a slide animates its
+      height, which re-lays out the page on every frame while the stage is playing.
     -->
     <div
       class="border-t border-slate-200/70"
       data-listen-captions
-      transition:slide={{ duration: reducedMotion() ? 0 : 200 }}
+      transition:fade={{ duration: reducedMotion() ? 0 : 150 }}
     >
       <div
         class={cx(
