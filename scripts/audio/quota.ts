@@ -39,10 +39,17 @@ export async function fetchElevenLabsQuota(
     signal: AbortSignal.timeout(10_000),
   });
   if (!response.ok) {
-    if (response.status === 401 || response.status === 403) {
-      throw new Error(`API key lacks user_read scope (HTTP ${response.status})`);
-    }
-    throw new Error(`ElevenLabs subscription API returned HTTP ${response.status}`);
+    // 401 covers a key without user_read, a revoked key and an unpaid account
+    // (detail.status "payment_issue"), so pass ElevenLabs' own reason through.
+    const detail = await response
+      .json()
+      .then((body: { detail?: { status?: string; message?: string } }) =>
+        [body.detail?.status, body.detail?.message].filter(Boolean).join(": "),
+      )
+      .catch(() => "");
+    throw new Error(
+      `ElevenLabs subscription API returned HTTP ${response.status}${detail ? ` (${detail})` : ""}`,
+    );
   }
   const payload = (await response.json()) as {
     character_count?: number;

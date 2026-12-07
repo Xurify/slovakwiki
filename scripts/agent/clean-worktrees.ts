@@ -4,6 +4,10 @@
  * Usage:
  *   bun run worktrees:clean           # dry run (prints status of every worktree)
  *   bun run worktrees:clean --apply   # remove clean worktrees already merged into origin/master
+ *
+ * A branch counts as merged only when it was pushed to its own remote branch. A worktree that
+ * T3 just created from origin/master has no commits of its own, so it is an ancestor of
+ * origin/master too, and would otherwise look merged while its thread is still starting.
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, rmSync } from "node:fs";
@@ -24,6 +28,7 @@ export type WorktreeDisposition =
   | "keep-current"
   | "keep-dirty"
   | "keep-unmerged"
+  | "keep-unpushed"
   | "prune-merged"
   | "prune-temp-scratchpad";
 
@@ -65,16 +70,18 @@ export function classifyWorktree(options: {
   entry: WorktreeEntry;
   mainRoot: string;
   mergedIntoBase: boolean;
+  pushed: boolean;
 }): WorktreeDisposition {
   const target = path.resolve(options.entry.path).toLowerCase();
   if (target === path.resolve(options.mainRoot).toLowerCase()) return "keep-main";
   if (target === path.resolve(options.currentRoot).toLowerCase()) return "keep-current";
+  if (options.dirty) return "keep-dirty";
   if (options.entry.detached && isTempScratchpadPath(options.entry.path)) {
     return "prune-temp-scratchpad";
   }
-  if (options.dirty) return "keep-dirty";
-  if (options.mergedIntoBase) return "prune-merged";
-  return "keep-unmerged";
+  if (!options.mergedIntoBase) return "keep-unmerged";
+  if (!options.pushed) return "keep-unpushed";
+  return "prune-merged";
 }
 
 function git(args: string[], cwd: string): { code: number; stdout: string } {
@@ -124,12 +131,21 @@ if (isMain()) {
       entry.head.length > 0 &&
       git(["merge-base", "--is-ancestor", entry.head, baseRef], ROOT).code === 0;
 
+    const upstream = entry.branch
+      ? git(
+          ["for-each-ref", "--format=%(upstream:short)", `refs/heads/${entry.branch}`],
+          ROOT,
+        ).stdout.trim()
+      : "";
+    const pushed = upstream.length > 0 && !/^origin\/(?:master|main)$/.test(upstream);
+
     const disposition = classifyWorktree({
       currentRoot: ROOT,
       dirty,
       entry,
       mainRoot,
       mergedIntoBase,
+      pushed,
     });
 
     const label = entry.branch ?? (entry.detached ? "(detached)" : "(unknown)");

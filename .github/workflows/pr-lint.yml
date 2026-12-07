@@ -1,0 +1,23 @@
+name: PR lint
+
+# Separate from CI so that editing a PR description re-checks it without re-running test and build.
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+jobs:
+  pr-lint:
+    if: github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+
+      - run: bun install --frozen-lockfile
+
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: bun run pr:lint -- --pr ${{ github.event.pull_request.number }}

@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bun scripts/agent/hooks/check-pr-slug.ts"
+            "command": "bun \"$CLAUDE_PROJECT_DIR/scripts/agent/hooks/check-pr-slug.ts\""
           }
         ]
       }

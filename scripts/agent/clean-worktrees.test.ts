@@ -42,6 +42,7 @@ describe("clean-worktrees", () => {
         entry: mainEntry,
         mainRoot: mainEntry.path,
         mergedIntoBase: true,
+        pushed: true,
       }),
     ).toBe("keep-main");
 
@@ -52,6 +53,7 @@ describe("clean-worktrees", () => {
         entry: mergedEntry,
         mainRoot: mainEntry.path,
         mergedIntoBase: true,
+        pushed: true,
       }),
     ).toBe("keep-current");
 
@@ -62,6 +64,7 @@ describe("clean-worktrees", () => {
         entry: mergedEntry,
         mainRoot: mainEntry.path,
         mergedIntoBase: true,
+        pushed: true,
       }),
     ).toBe("keep-dirty");
 
@@ -72,6 +75,7 @@ describe("clean-worktrees", () => {
         entry: mergedEntry,
         mainRoot: mainEntry.path,
         mergedIntoBase: false,
+        pushed: true,
       }),
     ).toBe("keep-unmerged");
 
@@ -82,6 +86,7 @@ describe("clean-worktrees", () => {
         entry: mergedEntry,
         mainRoot: mainEntry.path,
         mergedIntoBase: true,
+        pushed: true,
       }),
     ).toBe("prune-merged");
 
@@ -89,11 +94,39 @@ describe("clean-worktrees", () => {
     expect(
       classifyWorktree({
         currentRoot: mainEntry.path,
+        dirty: false,
+        entry: scratchEntry,
+        mainRoot: mainEntry.path,
+        mergedIntoBase: false,
+        pushed: false,
+      }),
+    ).toBe("prune-temp-scratchpad");
+  });
+
+  it("keeps uncommitted scratchpads and unpushed branches that only look merged", () => {
+    const [mainEntry, mergedEntry, scratchEntry] =
+      parseWorktreePorcelain(SAMPLE_PORCELAIN);
+
+    expect(
+      classifyWorktree({
+        currentRoot: mainEntry.path,
         dirty: true,
         entry: scratchEntry,
         mainRoot: mainEntry.path,
         mergedIntoBase: false,
+        pushed: false,
       }),
-    ).toBe("prune-temp-scratchpad");
+    ).toBe("keep-dirty");
+
+    expect(
+      classifyWorktree({
+        currentRoot: mainEntry.path,
+        dirty: false,
+        entry: mergedEntry,
+        mainRoot: mainEntry.path,
+        mergedIntoBase: true,
+        pushed: false,
+      }),
+    ).toBe("keep-unpushed");
   });
 });
