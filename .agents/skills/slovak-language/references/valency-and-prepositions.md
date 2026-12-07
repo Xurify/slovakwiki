@@ -84,54 +84,54 @@ Use `s/so` for people and instruments, but not automatically for every English �
 
 ## 2. Verbs with a preposition
 
-| Frame                                        | Meaning and example                                                                                             |
-| -------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| `starať sa o + acc.`                         | take care of: `Stará sa o deti.`                                                                                |
-| `uchádzať sa o + acc.`                       | apply/compete for: `Uchádza sa o prácu.`                                                                        |
-| `zaujímať sa o + acc.`                       | be interested in: `Zaujíma sa o históriu.`                                                                      |
-| `rozhodnúť sa pre + acc.`                    | decide in favour of: `Rozhodli sa pre vlak.`                                                                    |
-| `sťažovať sa na + acc.`                      | complain about: `Sťažoval sa na hluk.`                                                                          |
-| `spomenúť si na + acc.`                      | remember: `Spomenul si na meno.`                                                                                |
-| `tešiť sa na + acc.`                         | look forward to: `Teším sa na dovolenku.`                                                                       |
-| `naraziť na + acc.`                          | come across / encounter: `Narazili sme na problém.`                                                             |
-| `patriť k + dat.`                            | belong to: `Patrí to k tradícii.`                                                                               |
-| `prispieť k + dat.`                          | contribute to: `Prispelo to k zmene.`                                                                           |
-| `podobať sa na + acc.`                       | resemble: `Podobá sa na otca.`                                                                                  |
-| `záležať na + loc.`                          | depend on / matter to: `Záleží na okolnostiach.`                                                                |
-| `hovoriť o + loc.`                           | speak about: `Hovoríme o práci.`                                                                                |
-| `radiť sa o + loc.`                          | consult, confer about (with a person: `s + instr.`): `Na porade sa radíme o problémoch.`                        |
-| `rozhodovať o + loc.`                        | decide about: `Rozhodujú o rozpočte.`                                                                           |
-| `premýšľať o + loc.`                         | think about: `Premýšľam o tom.`                                                                                 |
-| `snívať o + loc.`                            | dream about: `Sníva o mori.`                                                                                    |
-| `spoliehať sa na + acc.`                     | rely on: `Spolieham sa na teba.`                                                                                |
-| `šetriť na + acc.`                           | save up for: `Šetríme na nový byt.`                                                                             |
-| `mať názor na + acc.`                        | have an opinion on: `Aký máš názor na to?`                                                                      |
-| `dúfať v + acc.`, `veriť v + acc.`           | hope for, believe in: `Dúfam v lepšie výsledky.` `Verí v Boha.` (`veriť + dat.` is trust a person: `Verím ti.`) |
-| `plakať za + instr.`                         | cry for, miss someone gone: `Plakala za mamou.`                                                                 |
-| `priznať sa k + dat.`                        | confess to: `Priznal sa k chybe.`                                                                               |
-| `mať vzťah k + dat.`                         | have a relationship with, a feeling for: `Má vzťah k prírode.`                                                  |
-| `ozvať sa / ozývať sa + dat.`                | get in touch: `Ozvi sa mi zajtra.`                                                                              |
-| `túžiť po + loc.`                            | long for: `Túži po deťoch.`                                                                                     |
-| `byť dobrý v + loc.`                         | be good at: `Je dobrý v matematike.`                                                                            |
-| `rozmýšľať nad + instr.`                     | think something over: `Rozmýšľam nad zmenami.`                                                                  |
-| `uprednostňovať + acc. pred + instr.`        | prefer one to another: `Uprednostňuje koncerty pred výstavami.`                                                 |
-| `vyjadriť sa k + dat.`, `pridať sa k + dat.` | comment on; join: `Vyjadril sa k návrhu.` `Pridám sa k vám.`                                                    |
-| `závisieť od + gen.`                         | depend on: `Závisí to od počasia.`                                                                              |
-| `pochádzať z/zo + gen.`                      | come from: `Pochádza zo Slovenska.`                                                                             |
-| `vyplývať z/zo + gen.`                       | follow from: `Vyplýva to z údajov.`                                                                             |
-| `porovnať s + instr.`                        | compare with: `Porovnajte to s pôvodným textom.`                                                                |
-| `pozvať niekoho na + acc.` | invite to: `Chcem ťa pozvať na večeru.` |
-| `považovať + acc. za + acc.` | consider something to be: `Považuje oslavy za nudné.` |
-| `obviniť niekoho z + gen.` | accuse of: `Obvinili ho z krádeže.` |
-| `hlasovať za + acc.`, `proti + dat.` | vote for, against: `Hlasoval za nového riaditeľa.` |
-| `kandidovať na + acc.`, `do + gen.` | stand for an office, for a body: `kandidovať na prezidenta`, `do parlamentu` |
-| `investovať do + gen.` | invest in: `Investuje do bytov.` |
-| `pozostávať z + gen.`, `žiť z + gen.` | consist of; live on: `Pozostáva z troch častí.` `Žije z dôchodku.` |
-| `zaobísť sa bez + gen.` | do without: `Zaobídem sa bez auta.` |
-| `podieľať sa na + loc.` | take part in, share in: `Podieľal sa na projekte.` |
-| `zakladať si na + loc.` | take pride in: `Zakladá si na svojom pôvode.` |
-| `oprieť sa / opierať sa o + acc.` | lean on, be based on: `Opiera sa o fakty.` |
-| `brať ohľad na + acc.`, `klásť dôraz na + acc.` | take into account; put emphasis on: `Berie ohľad na ostatných.` |
+| Frame                                           | Meaning and example                                                                                             |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `starať sa o + acc.`                            | take care of: `Stará sa o deti.`                                                                                |
+| `uchádzať sa o + acc.`                          | apply/compete for: `Uchádza sa o prácu.`                                                                        |
+| `zaujímať sa o + acc.`                          | be interested in: `Zaujíma sa o históriu.`                                                                      |
+| `rozhodnúť sa pre + acc.`                       | decide in favour of: `Rozhodli sa pre vlak.`                                                                    |
+| `sťažovať sa na + acc.`                         | complain about: `Sťažoval sa na hluk.`                                                                          |
+| `spomenúť si na + acc.`                         | remember: `Spomenul si na meno.`                                                                                |
+| `tešiť sa na + acc.`                            | look forward to: `Teším sa na dovolenku.`                                                                       |
+| `naraziť na + acc.`                             | come across / encounter: `Narazili sme na problém.`                                                             |
+| `patriť k + dat.`                               | belong to: `Patrí to k tradícii.`                                                                               |
+| `prispieť k + dat.`                             | contribute to: `Prispelo to k zmene.`                                                                           |
+| `podobať sa na + acc.`                          | resemble: `Podobá sa na otca.`                                                                                  |
+| `záležať na + loc.`                             | depend on / matter to: `Záleží na okolnostiach.`                                                                |
+| `hovoriť o + loc.`                              | speak about: `Hovoríme o práci.`                                                                                |
+| `radiť sa o + loc.`                             | consult, confer about (with a person: `s + instr.`): `Na porade sa radíme o problémoch.`                        |
+| `rozhodovať o + loc.`                           | decide about: `Rozhodujú o rozpočte.`                                                                           |
+| `premýšľať o + loc.`                            | think about: `Premýšľam o tom.`                                                                                 |
+| `snívať o + loc.`                               | dream about: `Sníva o mori.`                                                                                    |
+| `spoliehať sa na + acc.`                        | rely on: `Spolieham sa na teba.`                                                                                |
+| `šetriť na + acc.`                              | save up for: `Šetríme na nový byt.`                                                                             |
+| `mať názor na + acc.`                           | have an opinion on: `Aký máš názor na to?`                                                                      |
+| `dúfať v + acc.`, `veriť v + acc.`              | hope for, believe in: `Dúfam v lepšie výsledky.` `Verí v Boha.` (`veriť + dat.` is trust a person: `Verím ti.`) |
+| `plakať za + instr.`                            | cry for, miss someone gone: `Plakala za mamou.`                                                                 |
+| `priznať sa k + dat.`                           | confess to: `Priznal sa k chybe.`                                                                               |
+| `mať vzťah k + dat.`                            | have a relationship with, a feeling for: `Má vzťah k prírode.`                                                  |
+| `ozvať sa / ozývať sa + dat.`                   | get in touch: `Ozvi sa mi zajtra.`                                                                              |
+| `túžiť po + loc.`                               | long for: `Túži po deťoch.`                                                                                     |
+| `byť dobrý v + loc.`                            | be good at: `Je dobrý v matematike.`                                                                            |
+| `rozmýšľať nad + instr.`                        | think something over: `Rozmýšľam nad zmenami.`                                                                  |
+| `uprednostňovať + acc. pred + instr.`           | prefer one to another: `Uprednostňuje koncerty pred výstavami.`                                                 |
+| `vyjadriť sa k + dat.`, `pridať sa k + dat.`    | comment on; join: `Vyjadril sa k návrhu.` `Pridám sa k vám.`                                                    |
+| `závisieť od + gen.`                            | depend on: `Závisí to od počasia.`                                                                              |
+| `pochádzať z/zo + gen.`                         | come from: `Pochádza zo Slovenska.`                                                                             |
+| `vyplývať z/zo + gen.`                          | follow from: `Vyplýva to z údajov.`                                                                             |
+| `porovnať s + instr.`                           | compare with: `Porovnajte to s pôvodným textom.`                                                                |
+| `pozvať niekoho na + acc.`                      | invite to: `Chcem ťa pozvať na večeru.`                                                                         |
+| `považovať + acc. za + acc.`                    | consider something to be: `Považuje oslavy za nudné.`                                                           |
+| `obviniť niekoho z + gen.`                      | accuse of: `Obvinili ho z krádeže.`                                                                             |
+| `hlasovať za + acc.`, `proti + dat.`            | vote for, against: `Hlasoval za nového riaditeľa.`                                                              |
+| `kandidovať na + acc.`, `do + gen.`             | stand for an office, for a body: `kandidovať na prezidenta`, `do parlamentu`                                    |
+| `investovať do + gen.`                          | invest in: `Investuje do bytov.`                                                                                |
+| `pozostávať z + gen.`, `žiť z + gen.`           | consist of; live on: `Pozostáva z troch častí.` `Žije z dôchodku.`                                              |
+| `zaobísť sa bez + gen.`                         | do without: `Zaobídem sa bez auta.`                                                                             |
+| `podieľať sa na + loc.`                         | take part in, share in: `Podieľal sa na projekte.`                                                              |
+| `zakladať si na + loc.`                         | take pride in: `Zakladá si na svojom pôvode.`                                                                   |
+| `oprieť sa / opierať sa o + acc.`               | lean on, be based on: `Opiera sa o fakty.`                                                                      |
+| `brať ohľad na + acc.`, `klásť dôraz na + acc.` | take into account; put emphasis on: `Berie ohľad na ostatných.`                                                 |
 
 For formal style, `vyplynulo z analýzy` and `záleží na podmienkach` are more natural than literal English noun-heavy phrases.
 
