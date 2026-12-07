@@ -26,6 +26,56 @@ export function backdropToStage(
   };
 }
 
+export function stageView(width: number, height: number, align: number): ThingBox {
+  const visibleWidth = width / backdropScale(width, height);
+  const excess = BACKDROP_WIDTH - visibleWidth;
+  return {
+    x: Math.max(0, Math.min(excess, excess * align)),
+    y: 0,
+    width: visibleWidth,
+    height: BACKDROP_HEIGHT,
+  };
+}
+
+/** Px per backdrop unit under the `meet` ratio the measured art is drawn with. */
+export function renderedScale(
+  width: number,
+  height: number,
+  view: { width: number; height: number },
+): number {
+  return Math.min(width / view.width, height / view.height);
+}
+
+export function leastBox(
+  width: number,
+  height: number,
+  view: { width: number; height: number },
+  pad: number,
+  minPx: number,
+): number {
+  return minPx / renderedScale(width, height, view) - pad * 2;
+}
+
+/**
+ * The drawing sits centred on the stage, so its letterbox comes off before
+ * the scale does.
+ */
+export function pxToView(
+  px: ThingBox,
+  stage: { width: number; height: number },
+  view: ThingBox,
+): ThingBox {
+  const scale = renderedScale(stage.width, stage.height, view);
+  const left = (stage.width - view.width * scale) / 2;
+  const top = (stage.height - view.height * scale) / 2;
+  return {
+    x: view.x + (px.x - left) / scale,
+    y: view.y + (px.y - top) / scale,
+    width: px.width / scale,
+    height: px.height / scale,
+  };
+}
+
 /** How much of a copy must be on the stage for it to count as there to tap. */
 const IN_VIEW_SHARE = 0.6;
 

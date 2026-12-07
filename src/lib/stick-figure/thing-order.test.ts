@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { arrowOrder, clipBox, tapOrder, verticalNeighbour } from "./thing-order";
+import { leastBox, renderedScale, stageView } from "./backdrop-geometry";
+import { arrowOrder, tapBox, tapOrder, verticalNeighbour } from "./thing-order";
 
 const hit = (id: string, x: number, y: number, width = 20, height = 20) => ({
   id,
@@ -88,10 +89,13 @@ describe("verticalNeighbour", () => {
   });
 });
 
-describe("clipBox", () => {
+describe("tapBox", () => {
+  const river = { x: 180, y: 0, width: 600, height: 300 };
+  const whole = { x: 0, y: 0, width: 960, height: 300 };
+  const EPSILON = 1e-9;
+
   it("cuts the park's river to the part of the drawing the stage shows", () => {
-    const view = { x: 180, y: 0, width: 600, height: 300 };
-    expect(clipBox({ x: -140, y: 200, width: 1240, height: 60 }, view, 5)).toEqual({
+    expect(tapBox({ x: -140, y: 200, width: 1240, height: 60 }, river, 5)).toEqual({
       x: 185,
       y: 200,
       width: 590,
@@ -100,7 +104,76 @@ describe("clipBox", () => {
   });
   it("leaves a box inside alone", () => {
     const box = { x: 300, y: 100, width: 40, height: 40 };
-    expect(clipBox(box, { x: 0, y: 0, width: 960, height: 300 }, 5)).toEqual(box);
+    expect(tapBox(box, whole, 5)).toEqual(box);
+  });
+  it("slides a box at an edge in rather than shrinking it", () => {
+    expect(tapBox({ x: 182, y: 100, width: 10, height: 10 }, river, 5)).toEqual({
+      x: 185,
+      y: 100,
+      width: 10,
+      height: 10,
+    });
+  });
+  it("slides a box at the bottom up so its ring stays on the stage", () => {
+    expect(tapBox({ x: 300, y: 285, width: 30, height: 30 }, whole, 5)).toEqual({
+      x: 300,
+      y: 265,
+      width: 30,
+      height: 30,
+    });
+  });
+  it("moves a box in the corner off both edges", () => {
+    expect(tapBox({ x: -30, y: -20, width: 40, height: 40 }, whole, 5)).toEqual({
+      x: 5,
+      y: 5,
+      width: 40,
+      height: 40,
+    });
+  });
+  it("grows a thin box to the least side, centred on itself", () => {
+    expect(tapBox({ x: 100, y: 100, width: 10, height: 4 }, whole, 5, 20)).toEqual({
+      x: 95,
+      y: 92,
+      width: 20,
+      height: 20,
+    });
+  });
+  it("keeps every ring at 24 px each way and on the stage, on phones and wide stages", () => {
+    const stages = Array.from({ length: 56 }, (_, index) => 320 + index * 2).map(
+      (width) => ({ width, height: width / 2 }),
+    );
+    stages.push({ width: 1040, height: 299 });
+    for (const stage of stages) {
+      for (const align of [0, 0.5, 1]) {
+        const view = stageView(stage.width, stage.height, align);
+        const scale = renderedScale(stage.width, stage.height, view);
+        const least = leastBox(stage.width, stage.height, view, 5, 24);
+        for (let index = 0; index < 48; index++) {
+          const drawn = {
+            x: (index * 197) % 960,
+            y: (index * 61) % 290,
+            width: 4 + ((index * 13) % 60),
+            height: 4 + ((index * 29) % 60),
+          };
+          const centreX = drawn.x + drawn.width / 2;
+          const centreY = drawn.y + drawn.height / 2;
+          if (centreX < view.x || centreX > view.x + view.width) continue;
+          if (centreY < view.y || centreY > view.y + view.height) continue;
+
+          const box = tapBox(drawn, view, 5, least);
+          expect((box.width + 10) * scale).toBeGreaterThanOrEqual(24 - EPSILON);
+          expect((box.height + 10) * scale).toBeGreaterThanOrEqual(24 - EPSILON);
+          expect(box.x - 5).toBeGreaterThanOrEqual(view.x - EPSILON);
+          expect(box.x + box.width + 5).toBeLessThanOrEqual(
+            view.x + view.width + EPSILON,
+          );
+          expect(box.y - 5).toBeGreaterThanOrEqual(view.y - EPSILON);
+          expect(box.y + box.height + 5).toBeLessThanOrEqual(
+            view.y + view.height + EPSILON,
+          );
+        }
+      }
+    }
   });
 });
 
@@ -108,9 +181,17 @@ describe("tapOrder", () => {
   const thing = (behind = false, of?: string[]) => ({ behind, of });
   it("puts the houses under the tram shelter in front of them, though each house is smaller", () => {
     const order = tapOrder([
-      { id: "zastavka", box: { x: 200, y: 54, width: 160, height: 234 }, thing: thing() },
-      { id: "dom", box: { x: 240, y: 82, width: 130, height: 144 }, thing: thing(true) },
-      { id: "kos", box: { x: 359, y: 250, width: 16, height: 36 }, thing: thing() },
+      {
+        id: "zastavka",
+        drawn: { x: 200, y: 54, width: 160, height: 234 },
+        thing: thing(),
+      },
+      {
+        id: "dom",
+        drawn: { x: 240, y: 82, width: 130, height: 144 },
+        thing: thing(true),
+      },
+      { id: "kos", drawn: { x: 359, y: 250, width: 16, height: 36 }, thing: thing() },
     ]).map(({ id }) => id);
     expect(order).toEqual(["dom", "zastavka", "kos"]);
   });
@@ -118,17 +199,35 @@ describe("tapOrder", () => {
     const order = tapOrder([
       {
         id: "stolicka",
-        box: { x: 800, y: 220, width: 20, height: 50 },
+        drawn: { x: 800, y: 220, width: 20, height: 50 },
         thing: thing(false, ["stool-1"]),
       },
       {
         id: "pult",
-        box: { x: 782, y: 196, width: 150, height: 82 },
+        drawn: { x: 782, y: 196, width: 150, height: 82 },
         thing: thing(false, ["bar"]),
       },
-      { id: "polica", box: { x: 800, y: 28, width: 128, height: 104 }, thing: thing() },
-      { id: "kolac", box: { x: 843, y: 62, width: 26, height: 32 }, thing: thing() },
+      { id: "polica", drawn: { x: 800, y: 28, width: 128, height: 104 }, thing: thing() },
+      { id: "kolac", drawn: { x: 843, y: 62, width: 26, height: 32 }, thing: thing() },
     ]).map(({ id }) => id);
     expect(order).toEqual(["polica", "kolac", "pult", "stolicka"]);
+  });
+  it("stacks a basket by what it draws, not by the ring it is given", () => {
+    // Both rings are the same 37-unit square, so only the drawn sizes tell them apart.
+    const order = tapOrder([
+      {
+        id: "kos",
+        drawn: { x: 359, y: 250, width: 16, height: 36 },
+        box: { x: 349, y: 250, width: 37, height: 37 },
+        thing: thing(),
+      },
+      {
+        id: "kolac",
+        drawn: { x: 343, y: 251, width: 26, height: 32 },
+        box: { x: 338, y: 249, width: 37, height: 37 },
+        thing: thing(),
+      },
+    ]).map(({ id }) => id);
+    expect(order).toEqual(["kolac", "kos"]);
   });
 });

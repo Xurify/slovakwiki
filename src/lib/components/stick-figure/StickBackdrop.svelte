@@ -7,8 +7,10 @@
   import {
     BACKDROP_HEIGHT,
     BACKDROP_WIDTH,
-    backdropScale,
     boxInView,
+    leastBox,
+    pxToView,
+    stageView,
   } from "$lib/stick-figure/backdrop-geometry";
   import { PLACES, backdropAlign, thingsIn, withProps } from "$lib/stick-figure/places";
   import type { StageSetting } from "$lib/stick-figure/stage-setting";
@@ -18,7 +20,7 @@
     withDrawn,
     type ThingBox,
   } from "$lib/stick-figure/thing-words";
-  import { arrowOrder, clipBox, tapOrder, verticalNeighbour } from "$lib/stick-figure/thing-order";
+  import { arrowOrder, tapBox, tapOrder, verticalNeighbour } from "$lib/stick-figure/thing-order";
   import { cx } from "$lib/ui/classes";
   import Cafe from "./backdrops/Cafe.svelte";
   import Classroom from "./backdrops/Classroom.svelte";
@@ -128,12 +130,9 @@
         ratio: `${toward}YMid slice`,
       };
     }
-    const scale = backdropScale(width, height);
-    const visibleWidth = width / scale;
-    const excess = BACKDROP_WIDTH - visibleWidth;
-    const x = Math.max(0, Math.min(excess, excess * align));
+    const frame = stageView(width, height, align);
     return {
-      box: `${x} 0 ${visibleWidth} ${BACKDROP_HEIGHT}`,
+      box: `${frame.x} ${frame.y} ${frame.width} ${frame.height}`,
       ratio: "xMidYMid meet" as const,
     };
   });
@@ -168,11 +167,10 @@
     const ids = measured;
     const own = svg;
     if (!ids.length || !own?.parentElement || !width || !height) return;
-    const [left, top, across] = view.box.split(" ").map(Number);
+    const frameView = shown;
     const root = own.parentElement;
     let frame = requestAnimationFrame(function measure() {
       const stage = own.getBoundingClientRect();
-      const unit = across / stage.width;
       let changed = false;
       const next: Record<string, ThingBox | null> = {};
       for (const id of ids) {
@@ -181,12 +179,16 @@
           ?.getBoundingClientRect();
         next[id] =
           drawn && drawn.width > 0
-            ? {
-                x: left + (drawn.left - stage.left) * unit,
-                y: top + (drawn.top - stage.top) * unit,
-                width: drawn.width * unit,
-                height: drawn.height * unit,
-              }
+            ? pxToView(
+                {
+                  x: drawn.left - stage.left,
+                  y: drawn.top - stage.top,
+                  width: drawn.width,
+                  height: drawn.height,
+                },
+                stage,
+                frameView,
+              )
             : null;
         const was = untrack(() => drawnAt[id]);
         const now = next[id];
@@ -219,6 +221,8 @@
   const RING_PAD = 5;
   /** The smallest a target is, ring and all, in screen px: a held lead was 16×19 to hit. */
   const MIN_TARGET = 24;
+  /** The stage's px are whole (clientWidth) and the drawing's are not, so a ring can land a fraction under MIN_TARGET. */
+  const MEASURE_SLACK = 1;
 
   /** The drawing's part the stage shows, in backdrop units. */
   const shown = $derived.by(() => {
@@ -226,38 +230,25 @@
     return { x, y, width: across, height: down };
   });
 
-  /**
-   * Only what the stage shows: a phone slices off the ends, and a hidden box
-   * must not take focus. A box that runs past the stage (the park's river) is
-   * cut at its edge, ring and all.
-   */
-  const boxes = $derived(
-    things.flatMap((thing) =>
-      thingBoxes(thing).flatMap((whole, copy) => {
-        const box = clipBox(atLeast(whole), shown, RING_PAD);
-        return boxInView(whole, setting, width, height) && box.width > 0
-          ? [{ box, copy, thing }]
-          : [];
-      }),
-    ),
+  const least = $derived(
+    width && height ? leastBox(width, height, shown, RING_PAD, MIN_TARGET + MEASURE_SLACK) : 0,
   );
 
-  /** A box grown about its middle until its ring is MIN_TARGET px each way. */
-  function atLeast(box: ThingBox): ThingBox {
-    if (!width) return box;
-    const least = (MIN_TARGET * shown.width) / width - RING_PAD * 2;
-    const grow = (size: number) => Math.max(0, least - size) / 2;
-    const across = grow(box.width);
-    const down = grow(box.height);
-    if (!across && !down) return box;
-    return {
-      ...box,
-      x: box.x - across,
-      y: box.y - down,
-      width: box.width + across * 2,
-      height: box.height + down * 2,
-    };
-  }
+  /** The whole stage in backdrop units, letterbox included, so a thing in the letterbox keeps its ring there. */
+  const reach = $derived(
+    width && height ? pxToView({ x: 0, y: 0, width, height }, { width, height }, shown) : shown,
+  );
+
+  /** A box the stage does not show must not take focus. */
+  const boxes = $derived(
+    things.flatMap((thing) =>
+      thingBoxes(thing).flatMap((drawn, copy) =>
+        boxInView(drawn, setting, width, height)
+          ? [{ box: tapBox(drawn, reach, RING_PAD, least), copy, drawn, thing }]
+          : [],
+      ),
+    ),
+  );
 
   /** The order the arrow keys visit things in: Left and Right across the screen, Up and Down to the nearest above or below. */
   const hitOrder = $derived(arrowOrder(boxes));
