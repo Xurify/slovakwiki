@@ -4,6 +4,7 @@
  */
 
 import {
+  ANIMAL_MASCULINES,
   ANIMATE_NOMINATIVE_PLURAL,
   GENITIVE_A,
   GENITIVE_A_OR_U,
@@ -264,20 +265,23 @@ function conjugateVerb(lemma: string): string[] {
       `${stem}ávalo`,
       `${stem}ávali`,
     ];
-  } else if (lower.endsWith("núť")) {
+  } else if (/n[uú]ť$/u.test(lower)) {
     const stem = lower.slice(0, -3);
+    // The rhythmic law shortens -núť after a long syllable (zvládnuť), and with it
+    // the third person plural: zvládnu, not zvládnú.
+    const they = lower.endsWith("nuť") ? "nu" : "nú";
     // After a vowel or syllabic r/l: minúť → miniem, minul. Otherwise stretnúť →
     // stretnem, stretol (stretnul is colloquial but still searched).
     forms = VOWEL_OR_SYLLABIC_FINAL.test(stem)
       ? [
-          ...personFromBase(stem, ["niem", "nieš", "nie", "nieme", "niete", "nú"]),
+          ...personFromBase(stem, ["niem", "nieš", "nie", "nieme", "niete", they]),
           `${stem}nul`,
           `${stem}nula`,
           `${stem}nulo`,
           `${stem}nuli`,
         ]
       : [
-          ...personFromBase(stem, ["nem", "neš", "ne", "neme", "nete", "nú"]),
+          ...personFromBase(stem, ["nem", "neš", "ne", "neme", "nete", they]),
           `${stem}ol`,
           `${stem}la`,
           `${stem}lo`,
@@ -568,9 +572,21 @@ function adjectivalMasculineForms(lower: string): NounForms | null {
   };
 }
 
+/** stroj rather than dub: soft finals, and kalendár, papier, meter (metre). */
+function softMasculineStem(lower: string, stem: string): boolean {
+  return (
+    SOFT_FINAL.test(stem) ||
+    (/(?:ár|iar|ier)$/u.test(stem) && syllableCount(stem) > 1) ||
+    (/[bdtn]r$/u.test(stem) && lower.endsWith("er"))
+  );
+}
+
 function animateNominativePlural(lower: string, stem: string): string[] {
   const listed = ANIMATE_NOMINATIVE_PLURAL[lower];
   if (listed) return listed;
+  if (ANIMAL_MASCULINES.has(lower)) {
+    return [softMasculineStem(lower, stem) ? inflect(stem, "e") : `${stem}y`];
+  }
   if (/(?:teľ|[cčďjľňšťž]an|slovan)$/u.test(lower)) return [inflect(stem, "ia")];
   if (stem.endsWith("ch")) return [`${stem.slice(0, -2)}si`];
   if (/[gh]$/u.test(stem)) return [`${stem}ovia`];
@@ -633,10 +649,7 @@ function masculineInanimateForms(
   if (VOWEL_FINAL.test(lower)) return NO_FORMS;
 
   const stem = masculineStem(lower);
-  const soft =
-    SOFT_FINAL.test(stem) ||
-    (/(?:ár|iar|ier)$/u.test(stem) && syllableCount(stem) > 1) ||
-    (/[bdtn]r$/u.test(stem) && lower.endsWith("er"));
+  const soft = softMasculineStem(lower, stem);
   const genitives = GENITIVE_U.has(lower)
     ? ["u"]
     : place || soft || GENITIVE_A.has(lower) || /(?:ík|ček)$/u.test(lower)

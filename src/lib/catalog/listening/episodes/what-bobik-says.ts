@@ -265,7 +265,7 @@ const lead: ListeningChapter = {
       [
         "Prečo pozeráš hore? ",
         PAUSE,
-        "Čo tam je? Vodítko! ",
+        "Čo tam je? Vôdzka! ",
         PAUSE,
         "Aha. Ty chceš von. Teraz.",
       ],
@@ -273,7 +273,7 @@ const lead: ListeningChapter = {
       {
         act: [
           { who: "bobik", do: "look", to: "lead", on: "start" },
-          { do: "look", to: "lead", on: "voditko" },
+          { do: "look", to: "lead", on: "vodzka" },
         ],
         to: "Bobík",
       },
@@ -289,7 +289,7 @@ const lead: ListeningChapter = {
         PAUSE,
         "Zapisujem: tento haf znamená von. ",
         PAUSE,
-        "Vezmem vodítko.",
+        "Vezmem vôdzku.",
       ],
       "Change of plan. I'm writing it down: this woof means out. I'll take the lead.",
       {
@@ -338,7 +338,7 @@ const lead: ListeningChapter = {
       answerId: "out",
       feedback: {
         english: "You want to go out. Now.",
-        why: "Bobík looks up at his **vodítko**, and Robo gets it: **ty chceš von. Teraz.**",
+        why: "Bobík looks up at his **vôdzka**, and Robo gets it: **ty chceš von. Teraz.**",
       },
     },
     {
@@ -347,12 +347,12 @@ const lead: ListeningChapter = {
       promptEnglish: "What is Bobík looking at?",
       replayLineId: `${PREFIX}robo-the-lead`,
       choices: [
-        { id: "lead", label: "Na vodítko." },
+        { id: "lead", label: "Na vôdzku." },
         {
           id: "ball",
           label: "Na loptu.",
           whyWrong:
-            "**Na loptu** means at a ball. Nobody mentions one; Robo says **vodítko!**",
+            "**Na loptu** means at a ball. Nobody mentions one; Robo says **vôdzka!**",
         },
         {
           id: "dictionary",
@@ -364,7 +364,7 @@ const lead: ListeningChapter = {
       answerId: "lead",
       feedback: {
         english: "What's up there? The lead!",
-        why: "**Čo tam je? Vodítko!** A lead means a walk.",
+        why: "**Čo tam je? Vôdzka!** A lead means a walk.",
       },
     },
   ],
@@ -649,7 +649,7 @@ const waiting: ListeningChapter = {
       [
         "Chceš von? ",
         PAUSE,
-        "Nie. Nepozeráš na vodítko. ",
+        "Nie. Nepozeráš na vôdzku. ",
         PAUSE,
         "Si hladný? ",
         PAUSE,
@@ -658,7 +658,7 @@ const waiting: ListeningChapter = {
       "Do you want to go out? No. You're not looking at the lead. Are you hungry? No. Your dinner is still in the bowl.",
       {
         act: [
-          { do: "look", to: "lead", on: "vodítko" },
+          { do: "look", to: "lead", on: "vôdzku" },
           { do: "look", to: "bowl", on: "miske" },
         ],
       },
@@ -742,7 +742,7 @@ const waiting: ListeningChapter = {
           id: "out",
           label: "Chce ísť von.",
           whyWrong:
-            "**Chce ísť von** means he wants to go out. Robo checks where he looks, and it is not the lead: **nepozeráš na vodítko**.",
+            "**Chce ísť von** means he wants to go out. Robo checks where he looks, and it is not the lead: **nepozeráš na vôdzku**.",
         },
         {
           id: "hungry",
@@ -1000,7 +1000,7 @@ export const whatBobikSaysEpisode: ListeningEpisode = {
     { slovak: "pes", english: "dog" },
     { slovak: "haf", english: "woof" },
     { slovak: "von", english: "out, outside" },
-    { slovak: "vodítko", english: "lead, leash" },
+    { slovak: "vôdzka", english: "lead, leash" },
     { slovak: "vrtieť chvostom", english: "to wag your tail" },
     { slovak: "konečne", english: "at last" },
   ],

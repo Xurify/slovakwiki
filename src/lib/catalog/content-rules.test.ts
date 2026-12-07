@@ -1,28 +1,12 @@
-import { describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 
-import { maybeMaterializeBuildItem } from "$lib/learning/exercises/materialize-build";
-import {
-  DEMONSTRATIVE_KINDS,
-  materializeDemonstrativeItem,
-} from "$lib/learning/demonstratives/session";
-import {
-  POSSESSIVE_KINDS,
-  materializePossessiveItem,
-  seededRng,
-} from "$lib/learning/possessives/session";
-import { daysDatesTimePracticeItemIds } from "$lib/learning/time/practice-catalog";
-import {
-  materializeDaysDatesTimeItem,
-  type DaysDatesTimeKind,
-} from "$lib/learning/time/session";
-import { caseTopics, grammarEntries, pronunciationEntries, words } from "./entries";
-import { lessons } from "./lessons";
-import { listeningEpisodes } from "./listening";
-import { practiceItems } from "./practice";
+import { distinctLearnerTexts } from "./learner-texts";
 
 interface ContentRule {
   /** Keys whose text is a deliberately wrong form shown to the learner. */
   allowIn?: string[];
+  /** The corrected wording, which the pattern must leave alone. */
+  fixed?: string[];
   pattern: RegExp;
   rule: string;
   /** Wrong wording the pattern must catch, so a pattern that stops matching fails. */
@@ -143,6 +127,119 @@ const CONTENT_RULES: ContentRule[] = [
     shipped: ["Dačo is eastern Slovak."],
   },
   {
+    pattern: /\bch\b[^.]{0,40}\bbreathy\b/iu,
+    rule: "Ch is one rough sound at the back of the mouth, as in Scottish loch, not a breathy h.",
+    shipped: [
+      "Read each marked letter clearly, then make ch as one breathy sound instead of pausing between c and h.",
+    ],
+    fixed: [
+      "Read each marked letter clearly, then make ch as one rough sound at the back of the mouth, as in Scottish loch or German Bach, instead of pausing between c and h.",
+    ],
+  },
+  {
+    pattern: /\blast letter is (?:only )?a hint\b/iu,
+    rule: "The last letter gives the gender of most nouns; learn the exceptions with theirs: hrdina, noc, dievča.",
+    shipped: ["The last letter is a hint, not a rule. Learn each noun with its gender."],
+    fixed: [
+      "The last letter gives the gender of most nouns. Learn the exceptions with their gender: hrdina, noc, dievča.",
+    ],
+  },
+  {
+    pattern: /\bmasculine (?:nouns for )?people take \**-ovi\b/iu,
+    rule: "Masculine nouns for people and animals take -ovi: bratovi, psovi.",
+    shipped: [
+      "Masculine people take **-ovi**, other masculine and neuter nouns **-u**, feminine nouns **-e**.",
+      "Masculine people take **-ovi**. Other singular nouns take **-e**; after **k**, **g**, **h**, and **ch**, masculine nouns take **-u**: **v parku**.",
+    ],
+    fixed: [
+      "Masculine nouns for people and animals take **-ovi** (**bratovi**, **psovi**); other masculine nouns and neuter nouns take **-u**.",
+    ],
+  },
+  {
+    pattern:
+      /\b(?:does not|doesn't|never) (?:normally )?sits? separately before a (?:finite )?verb\b/iu,
+    rule: "The present of byť keeps a separate nie: nie som, nie je, nie sú.",
+    shipped: [
+      "Nie can stand alone as “no,” but it does not normally sit separately before a finite verb.",
+    ],
+    fixed: [
+      "The present of byť is the exception and stays two words: nie som, nie si, nie je, nie sme, nie ste, nie sú. On its own, nie means “no.”",
+    ],
+  },
+  {
+    pattern: /\bfor many feminine nouns, the accusative\b/iu,
+    rule: "Feminine nouns in -a and masculine nouns for people and animals change in the accusative; most other singular nouns keep the nominative.",
+    shipped: [
+      "For many feminine nouns, the accusative ending differs from the nominative. Learn the object form inside a complete phrase.",
+    ],
+    fixed: [
+      "Feminine nouns in **-a** (**káva → kávu**) and masculine nouns for people and animals (**brat → brata**) change in the accusative; most other singular nouns keep the nominative form.",
+    ],
+  },
+  {
+    pattern: /\bthe hand is near\b[^.]*\bbut Slovak looks ahead\b/iu,
+    rule: "At a quarter to, the hour hand is already close to the next hour, and Slovak names that hour.",
+    shipped: [
+      "For quarter to seven, name **sedem** after **na** — the hand is near **6**, but Slovak looks ahead.",
+    ],
+    fixed: [
+      "For quarter to seven, name **sedem** after **na** — the hour hand is already close to **7**, and Slovak names that hour.",
+    ],
+  },
+  {
+    pattern:
+      /(?:(?:naš|vaš|moj|tvoj|svoj)ich|t(?:amt)?ých(?:to)?)\** is genitive or locative\b/iu,
+    rule: "Named without a noun, našich, mojich, tých are also the accusative plural of masculine nouns for people: vidím našich priateľov. “The genitive or locative form” is fine for one noun that isn't.",
+    shipped: ["**Našich** is genitive or locative."],
+    fixed: [
+      "**Našich** is genitive, accusative or locative.",
+      "**Vašich** is the genitive or locative form.",
+    ],
+  },
+  {
+    pattern: /\banimals?\b[^.]*\binanimate in (?:the )?plural\b/iu,
+    rule: "Animals are animate in the singular and take the plural forms of things: vidím dobré psy.",
+    shipped: [
+      "Animals usually behave like animate in singular but often inanimate in plural.",
+    ],
+    fixed: [
+      "Animals are animate in the singular but take the plural forms of things: `dobré psy`, `vidím dobré psy`.",
+    ],
+  },
+  {
+    // The oni gloss "men or mixed groups — ony for women…" describes the pronoun and stays.
+    pattern: /\bmen,? or (?:a )?mixed groups?\b(?![^.]*\bony\b)/iu,
+    rule: "The plural -i goes with masculine nouns for people, whoever is in the group: mladí ľudia for a group of young women.",
+    shipped: [
+      "Masculine personal means a group of men, or a mixed group: moji bratia, naši rodičia, moji kolegovia.",
+      "Men or mixed groups take **-i** in the plural: **moji priatelia**.",
+      "**Študenti** are men or a mixed group, so **vaši**, not **vaše**.",
+    ],
+    fixed: [
+      "**Študenti** is a masculine noun for people, so **vaši**, not **vaše**.",
+      "they (men or mixed groups — ony for women, children, things)",
+      "Oni for men or mixed groups, ony for women, children and things.",
+    ],
+  },
+  {
+    pattern: /\bfollows? (?:its|the) noun\b(?!'s)/iu,
+    rule: "A demonstrative or possessive agrees with its noun and comes before it: tomu chlapcovi.",
+    shipped: [
+      "**Pomáhať** (to help) takes the dative, and the demonstrative follows its noun: **tomu chlapcovi**.",
+      "On its own, to means this, that, or it, and it never changes. Only the verb follows the noun: To je môj brat.",
+    ],
+    fixed: [
+      "**Pomáhať** (to help) takes the dative, and the demonstrative takes the same case: **tomu chlapcovi**.",
+      "On its own, to means this, that, or it, and it never changes. Only the verb changes, je for one and sú for more: To je môj brat.",
+    ],
+  },
+  {
+    pattern: /\bto je\b[^.]*\bto introduce someone\b/iu,
+    rule: "To je …, to sú … says who or what something is, for people and things alike.",
+    shipped: ["To je …, to sú … to introduce someone"],
+    fixed: ["To je …, to sú …: saying who or what it is"],
+  },
+  {
     allowIn: ["wrong"],
     pattern: /(?<!\p{L})(?<!(?<!\*)\*)nieje\b/iu,
     rule: "Nie je is two words.",
@@ -203,70 +300,19 @@ function rhythmicLawBreaks(text: string): string[] {
     .map(([word]) => word);
 }
 
-interface Text {
-  key: string;
-  path: string;
-  text: string;
-}
-
-function collectTexts(value: unknown, path: string, key: string, out: Text[]): void {
-  if (typeof value === "string") {
-    out.push({ key, path, text: value });
-    return;
-  }
-  if (Array.isArray(value)) {
-    value.forEach((item, index) => collectTexts(item, `${path}[${index}]`, key, out));
-    return;
-  }
-  if (value && typeof value === "object") {
-    for (const [childKey, child] of Object.entries(value)) {
-      collectTexts(child, `${path}.${childKey}`, childKey, out);
-    }
-  }
-}
-
-function generatedTasks(): unknown[] {
-  const seeds = Array.from({ length: 40 }, (_, seed) => seededRng(seed + 1));
-  return [
-    ...POSSESSIVE_KINDS.flatMap((kind) =>
-      seeds.map((rng) => materializePossessiveItem(kind, rng)),
-    ),
-    ...DEMONSTRATIVE_KINDS.flatMap((kind) =>
-      seeds.map((rng) => materializeDemonstrativeItem(kind, rng)),
-    ),
-    ...daysDatesTimePracticeItemIds.flatMap((kind) =>
-      seeds.map((rng) => materializeDaysDatesTimeItem(kind as DaysDatesTimeKind, rng)),
-    ),
-    ...practiceItems.flatMap((item) =>
-      seeds.map((rng) => maybeMaterializeBuildItem(item, rng)),
-    ),
-  ];
-}
-
-function learnerTexts(): Text[] {
-  const texts: Text[] = [];
-  const sources: Record<string, unknown> = {
-    lessons,
-    practiceItems,
-    grammarEntries,
-    caseTopics,
-    pronunciationEntries,
-    listeningEpisodes,
-    words,
-    generated: generatedTasks(),
-  };
-  for (const [name, source] of Object.entries(sources)) {
-    collectTexts(source, name, name, texts);
-  }
-  return texts;
-}
-
 describe("content rule patterns", () => {
   it("match the wording that shipped", () => {
     const missed = CONTENT_RULES.flatMap(({ pattern, shipped }) =>
       shipped.filter((text) => !pattern.test(text)).map((text) => `${pattern}: ${text}`),
     );
     expect(missed).toEqual([]);
+  });
+
+  it("leave the corrected wording alone", () => {
+    const flagged = CONTENT_RULES.flatMap(({ fixed = [], pattern }) =>
+      fixed.filter((text) => pattern.test(text)).map((text) => `${pattern}: ${text}`),
+    );
+    expect(flagged).toEqual([]);
   });
 
   it("finds a long ending after a long syllable, bold or plain", () => {
@@ -301,9 +347,14 @@ describe("content rule patterns", () => {
 });
 
 describe("learner-facing content rules", () => {
+  // Building every learner text takes seconds, more while the full suite shares the machine.
+  beforeAll(() => {
+    distinctLearnerTexts();
+  }, 60_000);
+
   it("does not repeat statements that once shipped wrong", () => {
     const problems = new Map<string, string>();
-    for (const { key, path, text } of learnerTexts()) {
+    for (const { key, path, text } of distinctLearnerTexts()) {
       for (const { allowIn, pattern, rule } of CONTENT_RULES) {
         if (allowIn?.includes(key) || !pattern.test(text)) continue;
         const problem = `"${text}" → ${rule}`;
@@ -315,7 +366,7 @@ describe("learner-facing content rules", () => {
 
   it("keeps the rhythmic law: no two long syllables in a row", () => {
     const problems = new Map<string, string>();
-    for (const { key, path, text } of learnerTexts()) {
+    for (const { key, path, text } of distinctLearnerTexts()) {
       if (key === "wrong") continue;
       for (const word of rhythmicLawBreaks(text)) {
         if (!problems.has(word)) problems.set(word, `${path}: ${word} in "${text}"`);

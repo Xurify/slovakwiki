@@ -616,12 +616,12 @@ export const THING_WORDS = {
     id: "veza",
     word: "veža",
   },
-  voditko: {
+  vodzka: {
     english: "lead",
-    gender: "neuter",
-    id: "voditko",
-    stems: ["voditk"],
-    word: "vodítko",
+    gender: "feminine",
+    id: "vodzka",
+    stems: ["vodzk", "vodzok"],
+    word: "vôdzka",
   },
   zastavka: {
     english: "tram stop",

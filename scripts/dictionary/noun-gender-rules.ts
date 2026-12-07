@@ -39,7 +39,7 @@ const VOWELS = /[aáäeéiíoóuúyý]$/;
  */
 export function genderFromEnding(lemma: string): NounGender | undefined {
   const word = lemma.toLocaleLowerCase("sk");
-  if (word.endsWith("osť")) return "feminine"; // kosť
+  if (word.endsWith("sť")) return "feminine"; // kosť, časť, päsť; hosť is an exception
   if (word.endsWith("um")) return "neuter"; // múzeum, štúdium
   if (/(?:ci|[ýí])$/.test(word)) return "masculine-animate"; // vedúci, dospelý
   if (!VOWELS.test(word)) return "masculine-inanimate"; // dub, stroj

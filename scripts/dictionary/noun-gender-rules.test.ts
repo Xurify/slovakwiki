@@ -23,6 +23,8 @@ describe("genderFromEnding", () => {
     expect(genderFromEnding("žena")).toBe("feminine");
     expect(genderFromEnding("akcia")).toBe("feminine");
     expect(genderFromEnding("radosť")).toBe("feminine");
+    expect(genderFromEnding("časť")).toBe("feminine");
+    expect(genderFromEnding("hrsť")).toBe("feminine");
     expect(genderFromEnding("mesto")).toBe("neuter");
     expect(genderFromEnding("srdce")).toBe("neuter");
     expect(genderFromEnding("rozhodnutie")).toBe("neuter");

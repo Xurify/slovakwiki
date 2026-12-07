@@ -11,7 +11,7 @@
  *   bun scripts/audio/generate.ts -- --force --verify --stt elevenlabs --concurrency 4
  */
 
-import { access, mkdir, rm, writeFile } from "node:fs/promises";
+import { access, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import { ROOT } from "../lib/paths";
@@ -284,6 +284,9 @@ async function main(): Promise<void> {
 
       // A bark has no words for Scribe to hear: one take, judged by ear.
       const sound = soundFor(target);
+      const replaced = verify
+        ? await readFile(filePath).catch(() => undefined)
+        : undefined;
 
       for (const attempt of sound ? attempts.slice(0, 1) : attempts) {
         audio = await synthesizeWithRateLimitRetry(() =>
@@ -333,7 +336,9 @@ async function main(): Promise<void> {
       if (!audio) {
         // A failed take left on disk would count as present for --missing-only, with no
         // manifest, index or mouth entry. To keep one for a person's ear, run without --verify.
-        await rm(filePath, { force: true });
+        // A --force retake puts back the clip it replaced: its manifest entry still points here.
+        if (replaced) await writeFile(filePath, replaced);
+        else await rm(filePath, { force: true });
         failed += 1;
         verifyFailures.push({
           text: target.text,

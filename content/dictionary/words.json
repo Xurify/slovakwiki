@@ -13403,7 +13403,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Hľadá životného partnera, nie len priateľa.",
+        "slovak": "Hľadá životného partnera, nielen priateľa.",
         "english": "He is looking for a life partner, not just a friend.",
         "note": "Curated"
       },
@@ -19142,6 +19142,16 @@
     "category": "Verbs",
     "examples": [
       {
+        "slovak": "Odmietol ponuku práce v zahraničí.",
+        "english": "He refused a job offer abroad.",
+        "note": "Curated"
+      },
+      {
+        "slovak": "Zdvorilo odmietla ďalší pohár vína.",
+        "english": "She politely refused another glass of wine.",
+        "note": "Curated"
+      },
+      {
         "slovak": "Nemohol som odmietnuť.",
         "english": "I couldn't refuse.",
         "note": "Tatoeba",
@@ -19166,18 +19176,8 @@
         "tatoebaId": 10080202
       },
       {
-        "slovak": "Odmietol ponuku práce v zahraničí.",
-        "english": "He refused a job offer abroad.",
-        "note": "Curated"
-      },
-      {
         "slovak": "Súd odmietol žalobu ako neopodstatnenú.",
         "english": "The court rejected the lawsuit as unfounded.",
-        "note": "Curated"
-      },
-      {
-        "slovak": "Zdvorilo odmietla ďalší pohár vína.",
-        "english": "She politely refused another glass of wine.",
         "note": "Curated"
       },
       {
@@ -38478,7 +38478,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Fotograf zameril objektív na detaily budovy.",
+        "slovak": "Fotograf zameral objektív na detaily budovy.",
         "english": "The photographer aimed the lens at the building's details.",
         "note": "Curated"
       },
@@ -57891,7 +57891,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Pes natiahol vodítko až na doraz.",
+        "slovak": "Pes natiahol vôdzku až na doraz.",
         "english": "The dog stretched the leash as far as it would go.",
         "note": "Curated"
       },
@@ -76453,7 +76453,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Učiteľ hodnotí obsah eseje, nie len dĺžku.",
+        "slovak": "Učiteľ hodnotí obsah eseje, nielen dĺžku.",
         "english": "The teacher grades the essay's content, not only its length.",
         "note": "Curated"
       }
@@ -100773,7 +100773,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Potrebujeme konkrétny termín, nie len približný.",
+        "slovak": "Potrebujeme konkrétny termín, nielen približný.",
         "english": "We need a specific date, not just an approximate one.",
         "note": "Curated"
       },
@@ -269774,7 +269774,8 @@
     "slug": "tykanie",
     "slovak": "tykanie",
     "english": "addressing with the informal ty",
-    "category": "Verbs",
+    "category": "Nouns",
+    "gender": "neuter",
     "examples": [
       {
         "slovak": "Medzi mladými ľuďmi je tykanie úplne bežné.",
@@ -269808,7 +269809,8 @@
     "slug": "vykanie",
     "slovak": "vykanie",
     "english": "addressing with the formal vy",
-    "category": "Verbs",
+    "category": "Nouns",
+    "gender": "neuter",
     "examples": [
       {
         "slovak": "Vykanie starším ľuďom je prejavom slušnosti.",
@@ -275656,12 +275658,6 @@
         "tatoebaId": 10248963
       },
       {
-        "slovak": "Tom neni ženatý.",
-        "english": "Tom isn't married.",
-        "note": "Tatoeba",
-        "tatoebaId": 10248964
-      },
-      {
         "slovak": "Môj synovec je ženatý.",
         "english": "My nephew is married.",
         "note": "Tatoeba",
@@ -275741,7 +275737,7 @@
     "slovak": "holub",
     "english": "dove; pigeon",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -276070,7 +276066,7 @@
     "slovak": "cestovateľ",
     "english": "traveller",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -276388,7 +276384,7 @@
     "slovak": "mláďa",
     "english": "baby animal",
     "category": "Nouns",
-    "gender": "feminine",
+    "gender": "neuter",
     "origin": "wiktionary",
     "examples": [
       {
@@ -276810,7 +276806,7 @@
     "slovak": "zajac",
     "english": "hare",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -276857,7 +276853,7 @@
     "slovak": "motýľ",
     "english": "butterfly",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -277313,7 +277309,7 @@
     "slovak": "tiger",
     "english": "tiger",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -277445,7 +277441,7 @@
     "slovak": "kohút",
     "english": "cockerel, rooster",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -277758,7 +277754,7 @@
     "slovak": "kocúr",
     "english": "tomcat",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -277805,7 +277801,7 @@
     "slovak": "závisť",
     "english": "envy, jealousy",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "feminine",
     "origin": "wiktionary",
     "examples": [
       {
@@ -277936,7 +277932,7 @@
     "slovak": "pavúk",
     "english": "spider",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -278248,7 +278244,7 @@
     "slovak": "slon",
     "english": "elephant",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -278688,7 +278684,7 @@
     "slovak": "dvojča",
     "english": "twin",
     "category": "Nouns",
-    "gender": "feminine",
+    "gender": "neuter",
     "origin": "wiktionary",
     "examples": [
       {
@@ -278843,7 +278839,7 @@
     "slovak": "chrobák",
     "english": "beetle",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -278876,7 +278872,7 @@
     "slovak": "komár",
     "english": "mosquito",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -279129,7 +279125,7 @@
     "slovak": "fajčiar",
     "english": "smoker",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -279195,7 +279191,7 @@
     "slovak": "hrsť",
     "english": "handful",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "feminine",
     "origin": "wiktionary",
     "examples": [
       {
@@ -279372,7 +279368,7 @@
     "slovak": "jeleň",
     "english": "deer",
     "category": "Nouns",
-    "gender": "masculine-inanimate",
+    "gender": "masculine-animate",
     "origin": "wiktionary",
     "examples": [
       {
@@ -335530,7 +335526,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Chybu musíme riešiť plošne, nie len na jednom oddelení.",
+        "slovak": "Chybu musíme riešiť plošne, nielen na jednom oddelení.",
         "english": "We must fix the mistake across the board, not just in one department.",
         "note": "Curated"
       },
@@ -339552,7 +339548,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Auto išlo vzad k garáži.",
+        "slovak": "Auto išlo vzad ku garáži.",
         "english": "The car went backward to the garage.",
         "note": "Curated"
       },
@@ -341880,7 +341876,7 @@
         "note": "Curated"
       },
       {
-        "slovak": "Nenásilne sa snažil ukľudniť dav.",
+        "slovak": "Nenásilne sa snažil upokojiť dav.",
         "english": "He tried to calm the crowd non-violently.",
         "note": "Curated"
       }
