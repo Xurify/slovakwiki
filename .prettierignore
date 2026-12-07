@@ -31,3 +31,6 @@ scripts/images/judge-thumbs/
 scripts/images/_audit-batch/
 scripts/images/_audit-check/
 **/*.generated.ts
+
+# Verbatim PR bodies replayed by scripts/agent/evals
+scripts/agent/evals/fixtures/

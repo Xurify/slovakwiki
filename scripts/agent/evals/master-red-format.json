@@ -1,0 +1,13 @@
+{
+  "id": "master-red-format",
+  "title": "Master stayed red for three merges because format:check failed",
+  "request": "#160: move full typecheck to pre-push, enable incremental checks, and split AGENTS.md by topic. Master CI had been red since #158 added three unformatted skill references; #160, #161 and #162 merged on top without anyone noticing. #163 formatted them.",
+  "sources": [
+    "https://github.com/Xurify/slovakwiki/pull/160",
+    "https://github.com/Xurify/slovakwiki/pull/163"
+  ],
+  "bad": { "sha": "4b3b1c49" },
+  "fix": { "sha": "8743ffa8" },
+  "check": "bun run format:check",
+  "needsNodeModules": true
+}
