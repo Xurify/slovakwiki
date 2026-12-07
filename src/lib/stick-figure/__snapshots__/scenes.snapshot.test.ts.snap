@@ -1367,6 +1367,316 @@ exports[`every scene, directed > lesson everyday/numbers-and-personal-details 1`
 }
 `;
 
+exports[`every scene, directed > lesson everyday/retell-the-news 1`] = `
+{
+  "cast": [
+    "marek",
+    "anna",
+    "alex",
+  ],
+  "lines": [
+    {
+      "line": "marek: Anna, čo píšu v novinách?",
+      "plan": {
+        "beats": [
+          "0 ask",
+        ],
+        "ms": 2000,
+        "questions": "0-1850",
+        "sentences": "0-1850",
+        "words": "0-404 516-718 718-1166 1166-1166 1166-1850",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "anna",
+            "gesture": "lean",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "held": {
+        "anna": "newspaper",
+      },
+      "line": "anna: Mestský úrad zvýši ceny parkovania takmer o dvadsať percent.",
+      "plan": {
+        "beats": [
+          "0 show",
+          "2600 tell",
+        ],
+        "ms": 4350,
+        "sentences": "0-4150",
+        "words": "0-516 516-937 937-1390 1390-1770 1770-2602 2602-3044 3044-3202 3202-3676 3676-4150",
+      },
+      "props": [
+        "newspaper",
+      ],
+      "staging": {
+        "addressee": "marek",
+        "approach": {
+          "characterId": "marek",
+          "toward": 1,
+        },
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+        "reactions": [
+          {
+            "at": 1,
+            "characterId": "marek",
+            "gesture": "nod",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "held": {
+        "anna": "newspaper",
+      },
+      "line": "marek: Zase? A prečo?",
+      "plan": {
+        "beats": [
+          "0 ask",
+          "950 ask",
+        ],
+        "ms": 1800,
+        "questions": "0-500 950-1750",
+        "sentences": "0-500 950-1750",
+        "words": "0-500 950-1172 1172-1750",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+        "looksAt": "anna",
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "anna",
+            "gesture": "lean",
+            "sentence": 1,
+          },
+        ],
+      },
+    },
+    {
+      "held": {
+        "anna": "newspaper",
+      },
+      "line": "anna: Primátor povedal, že mesto nemá peniaze na nové cesty. Dodal, že parkovanie v centre je príliš lacné.",
+      "plan": {
+        "beats": [
+          "50 tell",
+          "2650 muse",
+          "4100 tell",
+        ],
+        "ms": 7400,
+        "sentences": "50-3993 4100-7400",
+        "words": "50-709 709-1296 1399-1584 1584-1985 1985-2397 2397-2994 2994-3179 3179-3591 3591-3993 4100-4536 4648-4849 4849-5733 5733-5733 5733-6203 6203-6404 6404-6919 6919-7400",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+        "reactions": [
+          {
+            "at": 1,
+            "characterId": "marek",
+            "gesture": "nod",
+            "sentence": 1,
+          },
+        ],
+      },
+    },
+    {
+      "line": "alex: To je problém najmä pre ľudí, ktorí bývajú v centre.",
+      "plan": {
+        "beats": [
+          "100 tell",
+        ],
+        "ms": 3300,
+        "sentences": "100-3150",
+        "words": "100-261 261-421 421-858 858-1206 1206-1393 1393-1750 1839-2223 2223-2775 2775-2775 2775-3150",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": 1,
+          "marek": 1,
+        },
+      },
+    },
+    {
+      "line": "marek: Pre mňa vôbec nie. Do centra totiž chodím pešo.",
+      "plan": {
+        "beats": [
+          "0 tell",
+          "1550 tell",
+        ],
+        "ms": 3300,
+        "sentences": "0-1033 1550-3100",
+        "words": "0-203 203-406 406-821 821-1033 1550-1707 1707-2072 2072-2412 2412-2787 2787-3100",
+      },
+      "staging": {
+        "addressee": "alex",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+      },
+    },
+    {
+      "line": "anna: Je tu aj dobrá správa. Rodiny s deťmi vraj dostanú od štátu viac peňazí.",
+      "plan": {
+        "beats": [
+          "0 tell",
+          "1800 tell",
+        ],
+        "ms": 5200,
+        "sentences": "0-1441 1800-5050",
+        "words": "0-181 181-363 363-544 544-978 978-1441 1800-2345 2345-2345 2345-2739 2739-2981 2981-3597 3597-3778 3778-4212 4212-4465 4465-5050",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+      },
+    },
+    {
+      "line": "marek: A koľko?",
+      "plan": {
+        "beats": [
+          "0 ask",
+        ],
+        "ms": 1150,
+        "questions": "0-1150",
+        "sentences": "0-1150",
+        "words": "0-319 319-1150",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "anna",
+            "gesture": "lean",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "line": "anna: Minister uviedol, že je to sto eur ročne na každé dieťa.",
+      "plan": {
+        "beats": [
+          "0 tell",
+          "2600 muse",
+        ],
+        "ms": 4200,
+        "sentences": "0-4050",
+        "words": "0-666 666-1309 1420-1620 1620-1820 1820-2019 2019-2252 2252-2497 2497-2929 2929-3129 3129-3606 3606-4050",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+        },
+        "reactions": [
+          {
+            "at": 1,
+            "characterId": "marek",
+            "gesture": "nod",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "line": "alex: To je dobrá správa pre mladé rodiny.",
+      "plan": {
+        "beats": [
+          "100 tell",
+        ],
+        "ms": 2400,
+        "sentences": "100-2200",
+        "words": "100-256 256-411 411-783 783-1180 1180-1362 1362-1733 1733-2200",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": 1,
+          "marek": 1,
+        },
+      },
+    },
+  ],
+  "setting": "home",
+  "things": [
+    "muz",
+    "zena",
+    "okno",
+    "taska",
+    "zaves",
+    "obraz",
+    "pohovka",
+    "vankus",
+    "lampa",
+    "koberec",
+    "voditko",
+    "miska",
+    "kufor",
+    "lopticka",
+    "rastlina",
+    "dvere",
+    "knihy",
+    "televizor",
+    "kniznica",
+    "stolik",
+    "radiator",
+    "zrkadlo",
+    "pelech",
+    "vesiak",
+    "hodiny",
+    "kabat",
+    "hrncek",
+    "pes",
+    "robot",
+    "topanky",
+  ],
+}
+`;
+
 exports[`every scene, directed > lesson grammar/aspect 1`] = `
 {
   "cast": [

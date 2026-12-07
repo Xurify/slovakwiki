@@ -11,6 +11,7 @@ bun scripts/dictionary/import-frequency.ts       # SNK noun/verb/adjective/adver
 bun scripts/dictionary/report-missing-glosses.ts # report frequency lemmas needing English glosses
 bun scripts/dictionary/publish-frequency.ts      # glosses → content/dictionary/words.json
 bun scripts/dictionary/import-wiktionary.ts      # wty sk→en → pronouns, conjunctions, prepositions, particles, numerals
+bun scripts/frequency/top-words-coverage.ts      # top 1,000 SNK lemmas: met / heard / used in lessons, practice, episodes → content/frequency/top-words-coverage.json
 bun scripts/dictionary/publish-frequency.ts -- --dry-run # preview additions without writing words.json
 bun scripts/dictionary/assign-noun-gender.ts     # ending rule + exceptions → noun `gender` in words.json
 bun scripts/dictionary/enrich-examples.ts        # Tatoeba dumps → examples for empty / underfilled lemmas

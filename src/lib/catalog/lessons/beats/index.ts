@@ -32,3 +32,4 @@ export {
   demonstrativesLineIds,
 } from "./demonstratives";
 export { aspectBeatShells, withAspectExercises, aspectLineIds } from "./aspect";
+export { newsBeats, newsExercises, withNewsExercises, newsLineIds } from "./news";

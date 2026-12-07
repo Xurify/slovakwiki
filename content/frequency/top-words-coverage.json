@@ -1,0 +1,10066 @@
+{
+  "bands": [
+    {
+      "band": "1–100",
+      "words": 100,
+      "met": 84,
+      "heard": 84,
+      "used": 57,
+      "metPercent": 84,
+      "heardPercent": 84,
+      "usedPercent": 57
+    },
+    {
+      "band": "101–250",
+      "words": 150,
+      "met": 68,
+      "heard": 66,
+      "used": 25,
+      "metPercent": 45.3,
+      "heardPercent": 44,
+      "usedPercent": 16.7
+    },
+    {
+      "band": "251–500",
+      "words": 250,
+      "met": 62,
+      "heard": 56,
+      "used": 33,
+      "metPercent": 24.8,
+      "heardPercent": 22.4,
+      "usedPercent": 13.2
+    },
+    {
+      "band": "501–1000",
+      "words": 500,
+      "met": 87,
+      "heard": 77,
+      "used": 35,
+      "metPercent": 17.4,
+      "heardPercent": 15.4,
+      "usedPercent": 7
+    },
+    {
+      "band": "1–250",
+      "words": 250,
+      "met": 152,
+      "heard": 150,
+      "used": 82,
+      "metPercent": 60.8,
+      "heardPercent": 60,
+      "usedPercent": 32.8
+    },
+    {
+      "band": "1–1000",
+      "words": 1000,
+      "met": 301,
+      "heard": 283,
+      "used": 150,
+      "metPercent": 30.1,
+      "heardPercent": 28.3,
+      "usedPercent": 15
+    }
+  ],
+  "lemmas": [
+    {
+      "rank": 1,
+      "lemma": "byť",
+      "partOfSpeech": "verb",
+      "lesson": 200,
+      "practice": 86,
+      "episode": 340,
+      "heard": 410,
+      "used": 138
+    },
+    {
+      "rank": 2,
+      "lemma": "a",
+      "partOfSpeech": "conjunction",
+      "lesson": 28,
+      "practice": 10,
+      "episode": 130,
+      "heard": 135,
+      "used": 25
+    },
+    {
+      "rank": 3,
+      "lemma": "že",
+      "partOfSpeech": "conjunction",
+      "lesson": 17,
+      "practice": 7,
+      "episode": 20,
+      "heard": 34,
+      "used": 8
+    },
+    {
+      "rank": 4,
+      "lemma": "mať",
+      "partOfSpeech": "verb",
+      "lesson": 32,
+      "practice": 6,
+      "episode": 57,
+      "heard": 57,
+      "used": 23
+    },
+    {
+      "rank": 5,
+      "lemma": "aj",
+      "partOfSpeech": "particle",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 19,
+      "heard": 19,
+      "used": 1
+    },
+    {
+      "rank": 6,
+      "lemma": "ako",
+      "partOfSpeech": "conjunction",
+      "lesson": 1,
+      "practice": 3,
+      "episode": 31,
+      "heard": 24,
+      "used": 2
+    },
+    {
+      "rank": 7,
+      "lemma": "rok",
+      "partOfSpeech": "noun",
+      "lesson": 23,
+      "practice": 7,
+      "episode": 3,
+      "heard": 21,
+      "used": 14
+    },
+    {
+      "rank": 8,
+      "lemma": "ale",
+      "partOfSpeech": "conjunction",
+      "lesson": 10,
+      "practice": 1,
+      "episode": 31,
+      "heard": 34,
+      "used": 10
+    },
+    {
+      "rank": 9,
+      "lemma": "už",
+      "partOfSpeech": "particle",
+      "lesson": 5,
+      "practice": 5,
+      "episode": 30,
+      "heard": 34,
+      "used": 3
+    },
+    {
+      "rank": 10,
+      "lemma": "keď",
+      "partOfSpeech": "conjunction",
+      "lesson": 4,
+      "practice": 10,
+      "episode": 8,
+      "heard": 7,
+      "used": 7
+    },
+    {
+      "rank": 11,
+      "lemma": "môcť",
+      "partOfSpeech": "verb",
+      "lesson": 3,
+      "practice": 8,
+      "episode": 3,
+      "heard": 6,
+      "used": 5
+    },
+    {
+      "rank": 12,
+      "lemma": "aby",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 13,
+      "lemma": "nie",
+      "partOfSpeech": "particle",
+      "lesson": 18,
+      "practice": 3,
+      "episode": 36,
+      "heard": 42,
+      "used": 15
+    },
+    {
+      "rank": 14,
+      "lemma": "len",
+      "partOfSpeech": "particle",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 20,
+      "heard": 19,
+      "used": 3
+    },
+    {
+      "rank": 15,
+      "lemma": "človek",
+      "partOfSpeech": "noun",
+      "lesson": 12,
+      "practice": 7,
+      "episode": 5,
+      "heard": 16,
+      "used": 7
+    },
+    {
+      "rank": 16,
+      "lemma": "veľký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 17,
+      "lemma": "nový",
+      "partOfSpeech": "adjective",
+      "lesson": 6,
+      "practice": 3,
+      "episode": 5,
+      "heard": 8,
+      "used": 4
+    },
+    {
+      "rank": 18,
+      "lemma": "alebo",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 19,
+      "heard": 15,
+      "used": 0
+    },
+    {
+      "rank": 19,
+      "lemma": "povedať",
+      "partOfSpeech": "verb",
+      "lesson": 10,
+      "practice": 5,
+      "episode": 62,
+      "heard": 32,
+      "used": 5
+    },
+    {
+      "rank": 20,
+      "lemma": "však",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 21,
+      "lemma": "či",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 22,
+      "lemma": "ak",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 23,
+      "lemma": "chcieť",
+      "partOfSpeech": "verb",
+      "lesson": 2,
+      "practice": 4,
+      "episode": 10,
+      "heard": 6,
+      "used": 3
+    },
+    {
+      "rank": 24,
+      "lemma": "až",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 25,
+      "lemma": "musieť",
+      "partOfSpeech": "verb",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 4,
+      "heard": 8,
+      "used": 2
+    },
+    {
+      "rank": 26,
+      "lemma": "slovenský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 27,
+      "lemma": "deň",
+      "partOfSpeech": "noun",
+      "lesson": 14,
+      "practice": 7,
+      "episode": 22,
+      "heard": 31,
+      "used": 9
+    },
+    {
+      "rank": 28,
+      "lemma": "dobrý",
+      "partOfSpeech": "adjective",
+      "lesson": 28,
+      "practice": 6,
+      "episode": 30,
+      "heard": 51,
+      "used": 13
+    },
+    {
+      "rank": 29,
+      "lemma": "ísť",
+      "partOfSpeech": "verb",
+      "lesson": 14,
+      "practice": 10,
+      "episode": 47,
+      "heard": 47,
+      "used": 8
+    },
+    {
+      "rank": 30,
+      "lemma": "ešte",
+      "partOfSpeech": "particle",
+      "lesson": 4,
+      "practice": 1,
+      "episode": 28,
+      "heard": 30,
+      "used": 3
+    },
+    {
+      "rank": 31,
+      "lemma": "nebyť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 32,
+      "lemma": "ďalší",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 33,
+      "lemma": "ani",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 3,
+      "used": 1
+    },
+    {
+      "rank": 34,
+      "lemma": "veľmi",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 35,
+      "lemma": "čas",
+      "partOfSpeech": "noun",
+      "lesson": 14,
+      "practice": 3,
+      "episode": 11,
+      "heard": 17,
+      "used": 12
+    },
+    {
+      "rank": 36,
+      "lemma": "mesto",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 3,
+      "episode": 4,
+      "heard": 9,
+      "used": 2
+    },
+    {
+      "rank": 37,
+      "lemma": "i",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 38,
+      "lemma": "celý",
+      "partOfSpeech": "adjective",
+      "lesson": 4,
+      "practice": 14,
+      "episode": 21,
+      "heard": 22,
+      "used": 8
+    },
+    {
+      "rank": 39,
+      "lemma": "dieťa",
+      "partOfSpeech": "noun",
+      "lesson": 8,
+      "practice": 6,
+      "episode": 11,
+      "heard": 15,
+      "used": 4
+    },
+    {
+      "rank": 40,
+      "lemma": "život",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 41,
+      "lemma": "strana",
+      "partOfSpeech": "noun",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 42,
+      "lemma": "dať",
+      "partOfSpeech": "verb",
+      "lesson": 12,
+      "practice": 0,
+      "episode": 8,
+      "heard": 13,
+      "used": 7
+    },
+    {
+      "rank": 43,
+      "lemma": "nemať",
+      "partOfSpeech": "verb",
+      "lesson": 18,
+      "practice": 5,
+      "episode": 9,
+      "heard": 16,
+      "used": 15
+    },
+    {
+      "rank": 44,
+      "lemma": "miesto",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 45,
+      "lemma": "hovoriť",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 12,
+      "episode": 27,
+      "heard": 28,
+      "used": 6
+    },
+    {
+      "rank": 46,
+      "lemma": "vedieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 21,
+      "heard": 20,
+      "used": 0
+    },
+    {
+      "rank": 47,
+      "lemma": "začať",
+      "partOfSpeech": "verb",
+      "lesson": 11,
+      "practice": 4,
+      "episode": 1,
+      "heard": 8,
+      "used": 7
+    },
+    {
+      "rank": 48,
+      "lemma": "práca",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 5,
+      "episode": 7,
+      "heard": 10,
+      "used": 4
+    },
+    {
+      "rank": 49,
+      "lemma": "potom",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 50,
+      "lemma": "prísť",
+      "partOfSpeech": "verb",
+      "lesson": 2,
+      "practice": 3,
+      "episode": 20,
+      "heard": 18,
+      "used": 3
+    },
+    {
+      "rank": 51,
+      "lemma": "dostať",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 52,
+      "lemma": "iba",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 53,
+      "lemma": "spoločnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 54,
+      "lemma": "zápas",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 55,
+      "lemma": "vysoký",
+      "partOfSpeech": "adjective",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 2
+    },
+    {
+      "rank": 56,
+      "lemma": "svet",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 57,
+      "lemma": "dnes",
+      "partOfSpeech": "adverb",
+      "lesson": 10,
+      "practice": 9,
+      "episode": 26,
+      "heard": 31,
+      "used": 6
+    },
+    {
+      "rank": 58,
+      "lemma": "škola",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 8,
+      "heard": 7,
+      "used": 0
+    },
+    {
+      "rank": 59,
+      "lemma": "krajina",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 60,
+      "lemma": "stať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 61,
+      "lemma": "problém",
+      "partOfSpeech": "noun",
+      "lesson": 3,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 3
+    },
+    {
+      "rank": 62,
+      "lemma": "cesta",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 1,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 63,
+      "lemma": "prípad",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 64,
+      "lemma": "starý",
+      "partOfSpeech": "adjective",
+      "lesson": 1,
+      "practice": 2,
+      "episode": 4,
+      "heard": 3,
+      "used": 2
+    },
+    {
+      "rank": 65,
+      "lemma": "cena",
+      "partOfSpeech": "noun",
+      "lesson": 7,
+      "practice": 4,
+      "episode": 0,
+      "heard": 6,
+      "used": 4
+    },
+    {
+      "rank": 66,
+      "lemma": "no",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 15,
+      "heard": 15,
+      "used": 0
+    },
+    {
+      "rank": 67,
+      "lemma": "dobre",
+      "partOfSpeech": "adverb",
+      "lesson": 5,
+      "practice": 0,
+      "episode": 45,
+      "heard": 46,
+      "used": 4
+    },
+    {
+      "rank": 68,
+      "lemma": "teraz",
+      "partOfSpeech": "adverb",
+      "lesson": 11,
+      "practice": 9,
+      "episode": 23,
+      "heard": 32,
+      "used": 8
+    },
+    {
+      "rank": 69,
+      "lemma": "euro",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 1
+    },
+    {
+      "rank": 70,
+      "lemma": "malý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 13,
+      "heard": 12,
+      "used": 1
+    },
+    {
+      "rank": 71,
+      "lemma": "časť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 72,
+      "lemma": "žena",
+      "partOfSpeech": "noun",
+      "lesson": 11,
+      "practice": 1,
+      "episode": 5,
+      "heard": 9,
+      "used": 6
+    },
+    {
+      "rank": 73,
+      "lemma": "vláda",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 3,
+      "episode": 0,
+      "heard": 4,
+      "used": 3
+    },
+    {
+      "rank": 74,
+      "lemma": "vidieť",
+      "partOfSpeech": "verb",
+      "lesson": 5,
+      "practice": 4,
+      "episode": 15,
+      "heard": 20,
+      "used": 2
+    },
+    {
+      "rank": 75,
+      "lemma": "gól",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 76,
+      "lemma": "ruka",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 5,
+      "episode": 4,
+      "heard": 7,
+      "used": 4
+    },
+    {
+      "rank": 77,
+      "lemma": "slovo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 37,
+      "heard": 12,
+      "used": 0
+    },
+    {
+      "rank": 78,
+      "lemma": "lebo",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 79,
+      "lemma": "štát",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 80,
+      "lemma": "najmä",
+      "partOfSpeech": "particle",
+      "lesson": 5,
+      "practice": 1,
+      "episode": 0,
+      "heard": 2,
+      "used": 5
+    },
+    {
+      "rank": 81,
+      "lemma": "zákon",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 2
+    },
+    {
+      "rank": 82,
+      "lemma": "robiť",
+      "partOfSpeech": "verb",
+      "lesson": 5,
+      "practice": 2,
+      "episode": 8,
+      "heard": 10,
+      "used": 2
+    },
+    {
+      "rank": 83,
+      "lemma": "skupina",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 84,
+      "lemma": "vec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 85,
+      "lemma": "myslieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 86,
+      "lemma": "nemôcť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 2,
+      "episode": 1,
+      "heard": 1,
+      "used": 1
+    },
+    {
+      "rank": 87,
+      "lemma": "muž",
+      "partOfSpeech": "noun",
+      "lesson": 21,
+      "practice": 11,
+      "episode": 15,
+      "heard": 23,
+      "used": 18
+    },
+    {
+      "rank": 88,
+      "lemma": "výsledok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 89,
+      "lemma": "mladý",
+      "partOfSpeech": "adjective",
+      "lesson": 5,
+      "practice": 1,
+      "episode": 0,
+      "heard": 2,
+      "used": 5
+    },
+    {
+      "rank": 90,
+      "lemma": "napríklad",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 91,
+      "lemma": "nevedieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 92,
+      "lemma": "asi",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 9,
+      "heard": 9,
+      "used": 0
+    },
+    {
+      "rank": 93,
+      "lemma": "týždeň",
+      "partOfSpeech": "noun",
+      "lesson": 6,
+      "practice": 0,
+      "episode": 1,
+      "heard": 2,
+      "used": 6
+    },
+    {
+      "rank": 94,
+      "lemma": "rád",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 95,
+      "lemma": "dom",
+      "partOfSpeech": "noun",
+      "lesson": 7,
+      "practice": 0,
+      "episode": 5,
+      "heard": 11,
+      "used": 2
+    },
+    {
+      "rank": 96,
+      "lemma": "vlastný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 97,
+      "lemma": "hrať",
+      "partOfSpeech": "verb",
+      "lesson": 4,
+      "practice": 1,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 98,
+      "lemma": "percento",
+      "partOfSpeech": "noun",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 0,
+      "heard": 3,
+      "used": 2
+    },
+    {
+      "rank": 99,
+      "lemma": "získať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 100,
+      "lemma": "nájsť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 101,
+      "lemma": "pretože",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 102,
+      "lemma": "súťaž",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 103,
+      "lemma": "rodina",
+      "partOfSpeech": "noun",
+      "lesson": 7,
+      "practice": 1,
+      "episode": 2,
+      "heard": 5,
+      "used": 6
+    },
+    {
+      "rank": 104,
+      "lemma": "hráč",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 105,
+      "lemma": "kniha",
+      "partOfSpeech": "noun",
+      "lesson": 24,
+      "practice": 19,
+      "episode": 0,
+      "heard": 19,
+      "used": 17
+    },
+    {
+      "rank": 106,
+      "lemma": "stále",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 7,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 107,
+      "lemma": "pán",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 7,
+      "heard": 7,
+      "used": 0
+    },
+    {
+      "rank": 108,
+      "lemma": "tiež",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 109,
+      "lemma": "otázka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 110,
+      "lemma": "firma",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 4,
+      "episode": 0,
+      "heard": 6,
+      "used": 2
+    },
+    {
+      "rank": 111,
+      "lemma": "práve",
+      "partOfSpeech": "particle",
+      "lesson": 1,
+      "practice": 8,
+      "episode": 3,
+      "heard": 4,
+      "used": 4
+    },
+    {
+      "rank": 112,
+      "lemma": "veľa",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 113,
+      "lemma": "tak",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 57,
+      "heard": 57,
+      "used": 0
+    },
+    {
+      "rank": 114,
+      "lemma": "kolo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 115,
+      "lemma": "hlavný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 116,
+      "lemma": "stretnutie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 117,
+      "lemma": "situácia",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 3,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 118,
+      "lemma": "služba",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 3,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 119,
+      "lemma": "program",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 120,
+      "lemma": "možnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 121,
+      "lemma": "urobiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 122,
+      "lemma": "mesiac",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 123,
+      "lemma": "európsky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 124,
+      "lemma": "správa",
+      "partOfSpeech": "noun",
+      "lesson": 7,
+      "practice": 0,
+      "episode": 1,
+      "heard": 4,
+      "used": 5
+    },
+    {
+      "rank": 125,
+      "lemma": "koniec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 126,
+      "lemma": "takmer",
+      "partOfSpeech": "particle",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 127,
+      "lemma": "treba",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 128,
+      "lemma": "zmena",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 129,
+      "lemma": "stáť",
+      "partOfSpeech": "verb",
+      "lesson": 12,
+      "practice": 2,
+      "episode": 5,
+      "heard": 11,
+      "used": 9
+    },
+    {
+      "rank": 130,
+      "lemma": "úrad",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 131,
+      "lemma": "patriť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 132,
+      "lemma": "projekt",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 133,
+      "lemma": "posledný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 5,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 134,
+      "lemma": "informácia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 135,
+      "lemma": "rozhodnúť",
+      "partOfSpeech": "verb",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 0,
+      "heard": 2,
+      "used": 1
+    },
+    {
+      "rank": 136,
+      "lemma": "klub",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 137,
+      "lemma": "hlava",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 138,
+      "lemma": "obec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 139,
+      "lemma": "domáci",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 140,
+      "lemma": "hodina",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 4,
+      "episode": 16,
+      "heard": 13,
+      "used": 3
+    },
+    {
+      "rank": 141,
+      "lemma": "hra",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 142,
+      "lemma": "bod",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 143,
+      "lemma": "možno",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 144,
+      "lemma": "oko",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 145,
+      "lemma": "minúta",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 146,
+      "lemma": "voda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 147,
+      "lemma": "oblasť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 148,
+      "lemma": "tréner",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 149,
+      "lemma": "teda",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 150,
+      "lemma": "trh",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 5,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 151,
+      "lemma": "film",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 152,
+      "lemma": "totiž",
+      "partOfSpeech": "particle",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 153,
+      "lemma": "tím",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 154,
+      "lemma": "dôležitý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 155,
+      "lemma": "obdobie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 156,
+      "lemma": "minulý",
+      "partOfSpeech": "adjective",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 0,
+      "heard": 3,
+      "used": 2
+    },
+    {
+      "rank": 157,
+      "lemma": "člen",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 158,
+      "lemma": "keby",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 159,
+      "lemma": "čakať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 1,
+      "episode": 26,
+      "heard": 15,
+      "used": 8
+    },
+    {
+      "rank": 160,
+      "lemma": "banka",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 3,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 161,
+      "lemma": "spolu",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 162,
+      "lemma": "hoci",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 163,
+      "lemma": "žiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 164,
+      "lemma": "základný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 165,
+      "lemma": "systém",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 166,
+      "lemma": "spôsob",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 167,
+      "lemma": "štátny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 168,
+      "lemma": "záujem",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 169,
+      "lemma": "často",
+      "partOfSpeech": "adverb",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 1,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 170,
+      "lemma": "otec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 4,
+      "episode": 0,
+      "heard": 0,
+      "used": 2
+    },
+    {
+      "rank": 171,
+      "lemma": "uviesť",
+      "partOfSpeech": "verb",
+      "lesson": 3,
+      "practice": 1,
+      "episode": 0,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 172,
+      "lemma": "prezident",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 2
+    },
+    {
+      "rank": 173,
+      "lemma": "nielen",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 174,
+      "lemma": "počet",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 175,
+      "lemma": "koruna",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 176,
+      "lemma": "hosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 7,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 177,
+      "lemma": "opäť",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 178,
+      "lemma": "americký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 179,
+      "lemma": "vrátiť",
+      "partOfSpeech": "verb",
+      "lesson": 5,
+      "practice": 4,
+      "episode": 0,
+      "heard": 6,
+      "used": 2
+    },
+    {
+      "rank": 180,
+      "lemma": "ročný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 181,
+      "lemma": "akcia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 182,
+      "lemma": "láska",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 183,
+      "lemma": "meno",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 184,
+      "lemma": "auto",
+      "partOfSpeech": "noun",
+      "lesson": 13,
+      "practice": 0,
+      "episode": 18,
+      "heard": 20,
+      "used": 5
+    },
+    {
+      "rank": 185,
+      "lemma": "priestor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 186,
+      "lemma": "predseda",
+      "partOfSpeech": "noun",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 187,
+      "lemma": "sociálny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 188,
+      "lemma": "rôzny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 189,
+      "lemma": "vzťah",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 190,
+      "lemma": "podmienka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 191,
+      "lemma": "politický",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 192,
+      "lemma": "cieľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 193,
+      "lemma": "poslanec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 194,
+      "lemma": "právo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 195,
+      "lemma": "ministerstvo",
+      "partOfSpeech": "noun",
+      "lesson": 3,
+      "practice": 3,
+      "episode": 0,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 196,
+      "lemma": "kým",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 197,
+      "lemma": "finančný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 198,
+      "lemma": "začiatok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 199,
+      "lemma": "nechcieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 9,
+      "heard": 4,
+      "used": 1
+    },
+    {
+      "rank": 200,
+      "lemma": "viesť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 201,
+      "lemma": "stav",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 202,
+      "lemma": "sezóna",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 203,
+      "lemma": "liga",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 204,
+      "lemma": "dôvod",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 205,
+      "lemma": "voľba",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 2,
+      "episode": 0,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 206,
+      "lemma": "možný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 207,
+      "lemma": "sila",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 208,
+      "lemma": "smer",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 209,
+      "lemma": "dokázať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 210,
+      "lemma": "minister",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 1,
+      "episode": 0,
+      "heard": 2,
+      "used": 3
+    },
+    {
+      "rank": 211,
+      "lemma": "mestský",
+      "partOfSpeech": "adjective",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 212,
+      "lemma": "ostatný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 213,
+      "lemma": "skončiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 214,
+      "lemma": "základ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 215,
+      "lemma": "svetový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 216,
+      "lemma": "tvrdiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 217,
+      "lemma": "pracovať",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 2,
+      "episode": 6,
+      "heard": 5,
+      "used": 4
+    },
+    {
+      "rank": 218,
+      "lemma": "známy",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 219,
+      "lemma": "verejný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 220,
+      "lemma": "vedenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 221,
+      "lemma": "návrh",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 222,
+      "lemma": "súd",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 1,
+      "episode": 0,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 223,
+      "lemma": "národný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 224,
+      "lemma": "hodnota",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 225,
+      "lemma": "chvíľa",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 226,
+      "lemma": "riaditeľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 227,
+      "lemma": "dodať",
+      "partOfSpeech": "verb",
+      "lesson": 2,
+      "practice": 0,
+      "episode": 0,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 228,
+      "lemma": "pomôcť",
+      "partOfSpeech": "verb",
+      "lesson": 4,
+      "practice": 3,
+      "episode": 4,
+      "heard": 7,
+      "used": 4
+    },
+    {
+      "rank": 229,
+      "lemma": "zároveň",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 230,
+      "lemma": "dlhý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 231,
+      "lemma": "zlý",
+      "partOfSpeech": "adjective",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 232,
+      "lemma": "centrum",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 0,
+      "episode": 0,
+      "heard": 3,
+      "used": 3
+    },
+    {
+      "rank": 233,
+      "lemma": "osoba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 234,
+      "lemma": "ulica",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 235,
+      "lemma": "bývalý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 236,
+      "lemma": "peniaz",
+      "partOfSpeech": "noun",
+      "lesson": 11,
+      "practice": 7,
+      "episode": 0,
+      "heard": 12,
+      "used": 4
+    },
+    {
+      "rank": 237,
+      "lemma": "vôbec",
+      "partOfSpeech": "particle",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 238,
+      "lemma": "činnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 239,
+      "lemma": "pokračovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 240,
+      "lemma": "úroveň",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 241,
+      "lemma": "sobota",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 242,
+      "lemma": "potrebovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 243,
+      "lemma": "rámec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 244,
+      "lemma": "ďalej",
+      "partOfSpeech": "adverb",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 4,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 245,
+      "lemma": "naozaj",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 246,
+      "lemma": "snažiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 247,
+      "lemma": "zmluva",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 248,
+      "lemma": "dokonca",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 249,
+      "lemma": "pozrieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 250,
+      "lemma": "určite",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 251,
+      "lemma": "český",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 252,
+      "lemma": "pohľad",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 253,
+      "lemma": "divák",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 254,
+      "lemma": "keďže",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 255,
+      "lemma": "výkon",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 256,
+      "lemma": "úloha",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 2,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 257,
+      "lemma": "informovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 258,
+      "lemma": "šanca",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 259,
+      "lemma": "pracovný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 260,
+      "lemma": "pravda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 261,
+      "lemma": "medzinárodný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 262,
+      "lemma": "názor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 263,
+      "lemma": "rada",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 264,
+      "lemma": "znamenať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 265,
+      "lemma": "výška",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 266,
+      "lemma": "včera",
+      "partOfSpeech": "adverb",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 9,
+      "heard": 11,
+      "used": 2
+    },
+    {
+      "rank": 267,
+      "lemma": "než",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 268,
+      "lemma": "ročník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 269,
+      "lemma": "neskôr",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 270,
+      "lemma": "autor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 271,
+      "lemma": "občan",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 272,
+      "lemma": "podariť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 273,
+      "lemma": "hlas",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 274,
+      "lemma": "tvár",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 275,
+      "lemma": "istý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 276,
+      "lemma": "aspoň",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 277,
+      "lemma": "pomoc",
+      "partOfSpeech": "noun",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 1,
+      "heard": 3,
+      "used": 2
+    },
+    {
+      "rank": 278,
+      "lemma": "srdce",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 279,
+      "lemma": "súčasný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 280,
+      "lemma": "rozhodnutie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 281,
+      "lemma": "väčšina",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 282,
+      "lemma": "ťažký",
+      "partOfSpeech": "adjective",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 6,
+      "heard": 9,
+      "used": 2
+    },
+    {
+      "rank": 283,
+      "lemma": "hneď",
+      "partOfSpeech": "adverb",
+      "lesson": 4,
+      "practice": 2,
+      "episode": 4,
+      "heard": 8,
+      "used": 2
+    },
+    {
+      "rank": 284,
+      "lemma": "platiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 285,
+      "lemma": "silný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 286,
+      "lemma": "svätý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 287,
+      "lemma": "polícia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 288,
+      "lemma": "ukázať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 289,
+      "lemma": "dosiahnuť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 290,
+      "lemma": "rodič",
+      "partOfSpeech": "noun",
+      "lesson": 9,
+      "practice": 0,
+      "episode": 3,
+      "heard": 11,
+      "used": 3
+    },
+    {
+      "rank": 291,
+      "lemma": "mužstvo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 292,
+      "lemma": "zostať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 293,
+      "lemma": "cítiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 294,
+      "lemma": "prostredie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 295,
+      "lemma": "akoby",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 296,
+      "lemma": "žiak",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 297,
+      "lemma": "číslo",
+      "partOfSpeech": "noun",
+      "lesson": 9,
+      "practice": 0,
+      "episode": 3,
+      "heard": 6,
+      "used": 6
+    },
+    {
+      "rank": 298,
+      "lemma": "noc",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 2,
+      "episode": 2,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 299,
+      "lemma": "hľadať",
+      "partOfSpeech": "verb",
+      "lesson": 3,
+      "practice": 11,
+      "episode": 6,
+      "heard": 6,
+      "used": 5
+    },
+    {
+      "rank": 300,
+      "lemma": "zdroj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 301,
+      "lemma": "budúci",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 302,
+      "lemma": "ľudský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 303,
+      "lemma": "víťazstvo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 304,
+      "lemma": "organizácia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 305,
+      "lemma": "nízky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 306,
+      "lemma": "síce",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 307,
+      "lemma": "poznať",
+      "partOfSpeech": "verb",
+      "lesson": 9,
+      "practice": 2,
+      "episode": 14,
+      "heard": 16,
+      "used": 7
+    },
+    {
+      "rank": 308,
+      "lemma": "dielo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 309,
+      "lemma": "dlho",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 7,
+      "heard": 4,
+      "used": 1
+    },
+    {
+      "rank": 310,
+      "lemma": "vyhrať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 311,
+      "lemma": "podobný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 312,
+      "lemma": "potrebný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 313,
+      "lemma": "blízky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 314,
+      "lemma": "predstaviť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 315,
+      "lemma": "obyvateľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 316,
+      "lemma": "spoločný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 317,
+      "lemma": "úplne",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 318,
+      "lemma": "syn",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 3,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 319,
+      "lemma": "nedať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 320,
+      "lemma": "byt",
+      "partOfSpeech": "noun",
+      "lesson": 10,
+      "practice": 2,
+      "episode": 3,
+      "heard": 9,
+      "used": 7
+    },
+    {
+      "rank": 321,
+      "lemma": "doma",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 10,
+      "heard": 7,
+      "used": 2
+    },
+    {
+      "rank": 322,
+      "lemma": "nedeľa",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 0,
+      "episode": 2,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 323,
+      "lemma": "veriť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 324,
+      "lemma": "jazyk",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 9,
+      "heard": 6,
+      "used": 1
+    },
+    {
+      "rank": 325,
+      "lemma": "plný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 326,
+      "lemma": "smrť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 327,
+      "lemma": "podpora",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 328,
+      "lemma": "množstvo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 329,
+      "lemma": "venovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 330,
+      "lemma": "kultúra",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 331,
+      "lemma": "telo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 332,
+      "lemma": "krok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 333,
+      "lemma": "rovnako",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 334,
+      "lemma": "súčasnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 335,
+      "lemma": "áno",
+      "partOfSpeech": "particle",
+      "lesson": 26,
+      "practice": 3,
+      "episode": 26,
+      "heard": 36,
+      "used": 21
+    },
+    {
+      "rank": 336,
+      "lemma": "dvere",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 2,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 337,
+      "lemma": "riešenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 338,
+      "lemma": "kraj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 339,
+      "lemma": "vojna",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 340,
+      "lemma": "politika",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 341,
+      "lemma": "rovnaký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 342,
+      "lemma": "pocit",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 343,
+      "lemma": "zamestnanec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 344,
+      "lemma": "stretnúť",
+      "partOfSpeech": "verb",
+      "lesson": 5,
+      "practice": 2,
+      "episode": 0,
+      "heard": 4,
+      "used": 3
+    },
+    {
+      "rank": 345,
+      "lemma": "pekný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 346,
+      "lemma": "daň",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 347,
+      "lemma": "zmeniť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 348,
+      "lemma": "zahraničný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 349,
+      "lemma": "vyjsť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 350,
+      "lemma": "odísť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 351,
+      "lemma": "spolupráca",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 352,
+      "lemma": "máj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 353,
+      "lemma": "téma",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 8,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 354,
+      "lemma": "komisia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 355,
+      "lemma": "otvoriť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 356,
+      "lemma": "september",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 2,
+      "episode": 0,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 357,
+      "lemma": "republika",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 358,
+      "lemma": "prijať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 359,
+      "lemma": "považovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 360,
+      "lemma": "rýchlo",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 361,
+      "lemma": "cirkev",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 362,
+      "lemma": "agentúra",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 363,
+      "lemma": "záver",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 364,
+      "lemma": "chlapec",
+      "partOfSpeech": "noun",
+      "lesson": 9,
+      "practice": 3,
+      "episode": 4,
+      "heard": 13,
+      "used": 3
+    },
+    {
+      "rank": 365,
+      "lemma": "polovica",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 8,
+      "heard": 6,
+      "used": 1
+    },
+    {
+      "rank": 366,
+      "lemma": "prejsť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 367,
+      "lemma": "pričom",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 368,
+      "lemma": "dávať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 369,
+      "lemma": "storočie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 370,
+      "lemma": "súper",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 371,
+      "lemma": "rozdiel",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 372,
+      "lemma": "forma",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 373,
+      "lemma": "funkcia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 374,
+      "lemma": "stránka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 375,
+      "lemma": "chodiť",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 376,
+      "lemma": "január",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 377,
+      "lemma": "pôsobiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 378,
+      "lemma": "názov",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 379,
+      "lemma": "nemocnica",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 380,
+      "lemma": "plán",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 381,
+      "lemma": "životný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 382,
+      "lemma": "únia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 383,
+      "lemma": "podujatie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 384,
+      "lemma": "nemecký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 385,
+      "lemma": "zdať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 386,
+      "lemma": "matka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 387,
+      "lemma": "proces",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 388,
+      "lemma": "zaujímavý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 389,
+      "lemma": "čierny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 390,
+      "lemma": "zariadenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 391,
+      "lemma": "nechať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 392,
+      "lemma": "futbalový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 393,
+      "lemma": "začínať",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 394,
+      "lemma": "list",
+      "partOfSpeech": "noun",
+      "lesson": 15,
+      "practice": 5,
+      "episode": 0,
+      "heard": 15,
+      "used": 5
+    },
+    {
+      "rank": 395,
+      "lemma": "predstavovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 396,
+      "lemma": "kategória",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 397,
+      "lemma": "písať",
+      "partOfSpeech": "verb",
+      "lesson": 18,
+      "practice": 4,
+      "episode": 4,
+      "heard": 20,
+      "used": 6
+    },
+    {
+      "rank": 398,
+      "lemma": "chýbať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 5,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 399,
+      "lemma": "turnaj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 400,
+      "lemma": "predovšetkým",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 401,
+      "lemma": "nemusieť",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 402,
+      "lemma": "uskutočniť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 403,
+      "lemma": "priniesť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 404,
+      "lemma": "potvrdiť",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 405,
+      "lemma": "príprava",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 406,
+      "lemma": "vybrať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 407,
+      "lemma": "lekár",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 408,
+      "lemma": "fond",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 409,
+      "lemma": "osobný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 410,
+      "lemma": "jednotlivý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 411,
+      "lemma": "jún",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 412,
+      "lemma": "prostriedok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 413,
+      "lemma": "vraj",
+      "partOfSpeech": "particle",
+      "lesson": 6,
+      "practice": 3,
+      "episode": 0,
+      "heard": 6,
+      "used": 2
+    },
+    {
+      "rank": 414,
+      "lemma": "úspech",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 415,
+      "lemma": "boj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 416,
+      "lemma": "príležitosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 417,
+      "lemma": "celkový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 418,
+      "lemma": "vytvoriť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 419,
+      "lemma": "región",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 420,
+      "lemma": "samozrejme",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 421,
+      "lemma": "marec",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 422,
+      "lemma": "skutočnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 423,
+      "lemma": "parlament",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 424,
+      "lemma": "budova",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 425,
+      "lemma": "vlastne",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 426,
+      "lemma": "tešiť",
+      "partOfSpeech": "verb",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 0,
+      "heard": 2,
+      "used": 1
+    },
+    {
+      "rank": 427,
+      "lemma": "zdravotný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 428,
+      "lemma": "ruský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 429,
+      "lemma": "postup",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 430,
+      "lemma": "noha",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 431,
+      "lemma": "šéf",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 432,
+      "lemma": "vek",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 433,
+      "lemma": "predsa",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 434,
+      "lemma": "príbeh",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 435,
+      "lemma": "podnik",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 436,
+      "lemma": "rad",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 437,
+      "lemma": "skúsenosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 438,
+      "lemma": "zistiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 439,
+      "lemma": "aktivita",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 440,
+      "lemma": "študent",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 10,
+      "heard": 9,
+      "used": 0
+    },
+    {
+      "rank": 441,
+      "lemma": "úspešný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 442,
+      "lemma": "hranica",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 443,
+      "lemma": "výstava",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 444,
+      "lemma": "zem",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 445,
+      "lemma": "vyhlásiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 446,
+      "lemma": "zvýšiť",
+      "partOfSpeech": "verb",
+      "lesson": 5,
+      "practice": 3,
+      "episode": 0,
+      "heard": 5,
+      "used": 2
+    },
+    {
+      "rank": 447,
+      "lemma": "priateľ",
+      "partOfSpeech": "noun",
+      "lesson": 19,
+      "practice": 3,
+      "episode": 0,
+      "heard": 12,
+      "used": 12
+    },
+    {
+      "rank": 448,
+      "lemma": "pripraviť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 449,
+      "lemma": "piatok",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 1
+    },
+    {
+      "rank": 450,
+      "lemma": "súčasť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 451,
+      "lemma": "stredný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 452,
+      "lemma": "minulosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 453,
+      "lemma": "náklad",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 454,
+      "lemma": "budúcnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 455,
+      "lemma": "zrejme",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 456,
+      "lemma": "zmysel",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 457,
+      "lemma": "streda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 458,
+      "lemma": "vzniknúť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 459,
+      "lemma": "apríl",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 460,
+      "lemma": "kultúrny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 461,
+      "lemma": "november",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 462,
+      "lemma": "príjem",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 463,
+      "lemma": "október",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 464,
+      "lemma": "približne",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 465,
+      "lemma": "územie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 466,
+      "lemma": "miestny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 467,
+      "lemma": "jasný",
+      "partOfSpeech": "adjective",
+      "lesson": 3,
+      "practice": 0,
+      "episode": 6,
+      "heard": 7,
+      "used": 3
+    },
+    {
+      "rank": 468,
+      "lemma": "dohoda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 469,
+      "lemma": "očakávať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 470,
+      "lemma": "ekonomický",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 471,
+      "lemma": "pohár",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 472,
+      "lemma": "presne",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 9,
+      "heard": 7,
+      "used": 0
+    },
+    {
+      "rank": 473,
+      "lemma": "vyzerať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 474,
+      "lemma": "dnešný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 475,
+      "lemma": "predaj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 476,
+      "lemma": "málo",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 477,
+      "lemma": "konať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 478,
+      "lemma": "rast",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 479,
+      "lemma": "významný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 480,
+      "lemma": "priamo",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 481,
+      "lemma": "majster",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 482,
+      "lemma": "nakoniec",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 483,
+      "lemma": "trochu",
+      "partOfSpeech": "adverb",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 3,
+      "heard": 3,
+      "used": 4
+    },
+    {
+      "rank": 484,
+      "lemma": "navyše",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 485,
+      "lemma": "ponuka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 486,
+      "lemma": "počuť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 2,
+      "episode": 5,
+      "heard": 5,
+      "used": 1
+    },
+    {
+      "rank": 487,
+      "lemma": "postaviť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 1,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 488,
+      "lemma": "miera",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 489,
+      "lemma": "obraz",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 490,
+      "lemma": "výroba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 491,
+      "lemma": "obchodný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 492,
+      "lemma": "biely",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 493,
+      "lemma": "brat",
+      "partOfSpeech": "noun",
+      "lesson": 22,
+      "practice": 5,
+      "episode": 9,
+      "heard": 28,
+      "used": 7
+    },
+    {
+      "rank": 494,
+      "lemma": "hudba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 495,
+      "lemma": "dievča",
+      "partOfSpeech": "noun",
+      "lesson": 5,
+      "practice": 0,
+      "episode": 11,
+      "heard": 12,
+      "used": 2
+    },
+    {
+      "rank": 496,
+      "lemma": "sieť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 497,
+      "lemma": "pracovník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 498,
+      "lemma": "takže",
+      "partOfSpeech": "conjunction",
+      "lesson": 4,
+      "practice": 2,
+      "episode": 6,
+      "heard": 10,
+      "used": 2
+    },
+    {
+      "rank": 499,
+      "lemma": "futbal",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 500,
+      "lemma": "rozvoj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 501,
+      "lemma": "samotný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 502,
+      "lemma": "text",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 503,
+      "lemma": "predtým",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 504,
+      "lemma": "bývať",
+      "partOfSpeech": "verb",
+      "lesson": 9,
+      "practice": 0,
+      "episode": 0,
+      "heard": 3,
+      "used": 8
+    },
+    {
+      "rank": 505,
+      "lemma": "vývoj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 506,
+      "lemma": "myšlienka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 507,
+      "lemma": "júl",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 508,
+      "lemma": "športový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 509,
+      "lemma": "titul",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 510,
+      "lemma": "čo",
+      "partOfSpeech": "conjunction",
+      "lesson": 9,
+      "practice": 4,
+      "episode": 53,
+      "heard": 38,
+      "used": 2
+    },
+    {
+      "rank": 511,
+      "lemma": "brankár",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 512,
+      "lemma": "december",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 513,
+      "lemma": "rozpočet",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 514,
+      "lemma": "ponúkať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 515,
+      "lemma": "druh",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 516,
+      "lemma": "využiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 517,
+      "lemma": "objaviť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 518,
+      "lemma": "august",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 519,
+      "lemma": "rozhovor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 520,
+      "lemma": "obchod",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 521,
+      "lemma": "útok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 522,
+      "lemma": "premiér",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 523,
+      "lemma": "napokon",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 524,
+      "lemma": "zástupca",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 525,
+      "lemma": "majetok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 526,
+      "lemma": "noviny",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 2,
+      "episode": 0,
+      "heard": 2,
+      "used": 3
+    },
+    {
+      "rank": 527,
+      "lemma": "priebeh",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 528,
+      "lemma": "kríza",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 529,
+      "lemma": "rokovanie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 530,
+      "lemma": "trieda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 531,
+      "lemma": "doba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 532,
+      "lemma": "správny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 5,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 533,
+      "lemma": "médium",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 534,
+      "lemma": "divadlo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 535,
+      "lemma": "konanie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 536,
+      "lemma": "potreba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 537,
+      "lemma": "doteraz",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 538,
+      "lemma": "hlavne",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 539,
+      "lemma": "kvalita",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 540,
+      "lemma": "účasť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 541,
+      "lemma": "napísať",
+      "partOfSpeech": "verb",
+      "lesson": 5,
+      "practice": 1,
+      "episode": 2,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 542,
+      "lemma": "krátky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 543,
+      "lemma": "sedieť",
+      "partOfSpeech": "verb",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 7,
+      "heard": 8,
+      "used": 3
+    },
+    {
+      "rank": 544,
+      "lemma": "odpovedať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 545,
+      "lemma": "chyba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 546,
+      "lemma": "história",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 547,
+      "lemma": "tvoriť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 548,
+      "lemma": "pritom",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 549,
+      "lemma": "šport",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 550,
+      "lemma": "rozhodovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 551,
+      "lemma": "ekonomika",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 552,
+      "lemma": "február",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 553,
+      "lemma": "postupne",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 554,
+      "lemma": "skôr",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 555,
+      "lemma": "ťažko",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 556,
+      "lemma": "nachádzať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 557,
+      "lemma": "ochrana",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 558,
+      "lemma": "výstavba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 559,
+      "lemma": "súvislosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 560,
+      "lemma": "radosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 561,
+      "lemma": "televízia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 562,
+      "lemma": "vziať",
+      "partOfSpeech": "verb",
+      "lesson": 4,
+      "practice": 0,
+      "episode": 5,
+      "heard": 6,
+      "used": 2
+    },
+    {
+      "rank": 563,
+      "lemma": "suma",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 564,
+      "lemma": "meter",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 565,
+      "lemma": "poslať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 566,
+      "lemma": "dolár",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 567,
+      "lemma": "spomínať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 568,
+      "lemma": "voľný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 2,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 569,
+      "lemma": "držať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 570,
+      "lemma": "vyše",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 571,
+      "lemma": "stačiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 572,
+      "lemma": "bratislavský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 573,
+      "lemma": "pozícia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 574,
+      "lemma": "boží",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 575,
+      "lemma": "naopak",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 576,
+      "lemma": "preto",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 577,
+      "lemma": "policajt",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 578,
+      "lemma": "trvať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 579,
+      "lemma": "financie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 580,
+      "lemma": "mama",
+      "partOfSpeech": "noun",
+      "lesson": 11,
+      "practice": 12,
+      "episode": 0,
+      "heard": 7,
+      "used": 11
+    },
+    {
+      "rank": 581,
+      "lemma": "predstaviteľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 582,
+      "lemma": "tvorba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 583,
+      "lemma": "pani",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 12,
+      "heard": 10,
+      "used": 0
+    },
+    {
+      "rank": 584,
+      "lemma": "poisťovňa",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 585,
+      "lemma": "používať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 586,
+      "lemma": "typ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 587,
+      "lemma": "primátor",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 1,
+      "episode": 0,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 588,
+      "lemma": "čitateľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 589,
+      "lemma": "verejnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 590,
+      "lemma": "odbor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 591,
+      "lemma": "raz",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 592,
+      "lemma": "vozidlo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 593,
+      "lemma": "výber",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 594,
+      "lemma": "sloboda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 595,
+      "lemma": "štúdium",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 22,
+      "heard": 16,
+      "used": 0
+    },
+    {
+      "rank": 596,
+      "lemma": "udalosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 597,
+      "lemma": "trestný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 598,
+      "lemma": "domov",
+      "partOfSpeech": "adverb",
+      "lesson": 3,
+      "practice": 4,
+      "episode": 8,
+      "heard": 10,
+      "used": 3
+    },
+    {
+      "rank": 599,
+      "lemma": "poriadok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 4,
+      "used": 0
+    },
+    {
+      "rank": 600,
+      "lemma": "odborný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 601,
+      "lemma": "odpoveď",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 602,
+      "lemma": "denník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 603,
+      "lemma": "svetlo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 604,
+      "lemma": "vplyv",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 605,
+      "lemma": "fakt",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 606,
+      "lemma": "polčas",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 607,
+      "lemma": "dosť",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 608,
+      "lemma": "okolie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 609,
+      "lemma": "povinnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 610,
+      "lemma": "pomáhať",
+      "partOfSpeech": "verb",
+      "lesson": 6,
+      "practice": 4,
+      "episode": 1,
+      "heard": 7,
+      "used": 2
+    },
+    {
+      "rank": 611,
+      "lemma": "univerzita",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 612,
+      "lemma": "krásny",
+      "partOfSpeech": "adjective",
+      "lesson": 4,
+      "practice": 0,
+      "episode": 1,
+      "heard": 2,
+      "used": 4
+    },
+    {
+      "rank": 613,
+      "lemma": "klient",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 614,
+      "lemma": "umenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 615,
+      "lemma": "zisk",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 616,
+      "lemma": "obrovský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 617,
+      "lemma": "pondelok",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 4,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 618,
+      "lemma": "materiál",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 619,
+      "lemma": "podobne",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 620,
+      "lemma": "oveľa",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 621,
+      "lemma": "stôl",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 2,
+      "episode": 13,
+      "heard": 7,
+      "used": 3
+    },
+    {
+      "rank": 622,
+      "lemma": "určitý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 623,
+      "lemma": "zlatý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 624,
+      "lemma": "sledovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 625,
+      "lemma": "historický",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 626,
+      "lemma": "kúpiť",
+      "partOfSpeech": "verb",
+      "lesson": 6,
+      "practice": 0,
+      "episode": 3,
+      "heard": 5,
+      "used": 2
+    },
+    {
+      "rank": 627,
+      "lemma": "sestra",
+      "partOfSpeech": "noun",
+      "lesson": 14,
+      "practice": 2,
+      "episode": 9,
+      "heard": 19,
+      "used": 6
+    },
+    {
+      "rank": 628,
+      "lemma": "jednoduchý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 629,
+      "lemma": "manželka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 630,
+      "lemma": "víťaz",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 631,
+      "lemma": "volať",
+      "partOfSpeech": "verb",
+      "lesson": 22,
+      "practice": 6,
+      "episode": 4,
+      "heard": 18,
+      "used": 14
+    },
+    {
+      "rank": 632,
+      "lemma": "družstvo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 633,
+      "lemma": "podoba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 634,
+      "lemma": "dôjsť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 635,
+      "lemma": "príliš",
+      "partOfSpeech": "adverb",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 636,
+      "lemma": "detský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 637,
+      "lemma": "doprava",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 638,
+      "lemma": "návšteva",
+      "partOfSpeech": "noun",
+      "lesson": 1,
+      "practice": 0,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 639,
+      "lemma": "vydať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 640,
+      "lemma": "kontrola",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 641,
+      "lemma": "manžel",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 642,
+      "lemma": "oznámiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 643,
+      "lemma": "vhodný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 644,
+      "lemma": "žiadať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 645,
+      "lemma": "ostať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 646,
+      "lemma": "veď",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 7,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 647,
+      "lemma": "pravý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 648,
+      "lemma": "úver",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 649,
+      "lemma": "existovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 650,
+      "lemma": "moc",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 651,
+      "lemma": "okres",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 652,
+      "lemma": "banský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 653,
+      "lemma": "široký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 654,
+      "lemma": "riešiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 1,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 655,
+      "lemma": "opatrenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 656,
+      "lemma": "brána",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 657,
+      "lemma": "vyjadriť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 658,
+      "lemma": "vlani",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 659,
+      "lemma": "obrana",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 660,
+      "lemma": "dôsledok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 661,
+      "lemma": "vstup",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 662,
+      "lemma": "rýchly",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 663,
+      "lemma": "vravieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 664,
+      "lemma": "rozprávať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 665,
+      "lemma": "maďarský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 666,
+      "lemma": "majiteľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 667,
+      "lemma": "údaj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 668,
+      "lemma": "pripravovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 669,
+      "lemma": "podať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 1,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 670,
+      "lemma": "technický",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 671,
+      "lemma": "štvrtok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 672,
+      "lemma": "dcéra",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 4,
+      "episode": 2,
+      "heard": 2,
+      "used": 2
+    },
+    {
+      "rank": 673,
+      "lemma": "stanica",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 674,
+      "lemma": "spýtať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 675,
+      "lemma": "prichádzať",
+      "partOfSpeech": "verb",
+      "lesson": 1,
+      "practice": 1,
+      "episode": 0,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 676,
+      "lemma": "národ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 677,
+      "lemma": "pacient",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 678,
+      "lemma": "celkom",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 679,
+      "lemma": "šťastie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 680,
+      "lemma": "spoločenský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 681,
+      "lemma": "stratiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 682,
+      "lemma": "zahraničie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 683,
+      "lemma": "festival",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 684,
+      "lemma": "červený",
+      "partOfSpeech": "adjective",
+      "lesson": 2,
+      "practice": 0,
+      "episode": 5,
+      "heard": 3,
+      "used": 1
+    },
+    {
+      "rank": 685,
+      "lemma": "strata",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 686,
+      "lemma": "súkromný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 687,
+      "lemma": "učiteľ",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 0,
+      "episode": 4,
+      "heard": 7,
+      "used": 2
+    },
+    {
+      "rank": 688,
+      "lemma": "využívať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 689,
+      "lemma": "pôvodný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 690,
+      "lemma": "partner",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 691,
+      "lemma": "znížiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 692,
+      "lemma": "pridať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 693,
+      "lemma": "podiel",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 694,
+      "lemma": "vysvetliť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 1,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 695,
+      "lemma": "leto",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 0,
+      "episode": 0,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 696,
+      "lemma": "postava",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 697,
+      "lemma": "kostol",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 698,
+      "lemma": "politik",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 699,
+      "lemma": "termín",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 700,
+      "lemma": "zaplatiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 701,
+      "lemma": "pokiaľ",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 702,
+      "lemma": "predať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 703,
+      "lemma": "prístup",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 704,
+      "lemma": "hľadisko",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 705,
+      "lemma": "účastník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 706,
+      "lemma": "stavba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 707,
+      "lemma": "energia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 708,
+      "lemma": "zúčastniť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 709,
+      "lemma": "strela",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 710,
+      "lemma": "školský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 711,
+      "lemma": "preteky",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 712,
+      "lemma": "daňový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 713,
+      "lemma": "rodinný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 714,
+      "lemma": "starosta",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 715,
+      "lemma": "fotografia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 716,
+      "lemma": "výbor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 717,
+      "lemma": "čítať",
+      "partOfSpeech": "verb",
+      "lesson": 31,
+      "practice": 17,
+      "episode": 0,
+      "heard": 23,
+      "used": 22
+    },
+    {
+      "rank": 718,
+      "lemma": "tabuľka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 719,
+      "lemma": "brať",
+      "partOfSpeech": "verb",
+      "lesson": 2,
+      "practice": 0,
+      "episode": 1,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 720,
+      "lemma": "okno",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 4,
+      "episode": 16,
+      "heard": 9,
+      "used": 5
+    },
+    {
+      "rank": 721,
+      "lemma": "ves",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 722,
+      "lemma": "viera",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 723,
+      "lemma": "večer",
+      "partOfSpeech": "adverb",
+      "lesson": 3,
+      "practice": 4,
+      "episode": 18,
+      "heard": 19,
+      "used": 1
+    },
+    {
+      "rank": 724,
+      "lemma": "literatúra",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 725,
+      "lemma": "majstrovstvá",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 726,
+      "lemma": "utorok",
+      "partOfSpeech": "noun",
+      "lesson": 4,
+      "practice": 2,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 727,
+      "lemma": "naďalej",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 728,
+      "lemma": "najprv",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 729,
+      "lemma": "stavebný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 730,
+      "lemma": "generálny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 731,
+      "lemma": "kandidát",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 732,
+      "lemma": "vojak",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 733,
+      "lemma": "ihrisko",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 734,
+      "lemma": "izba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 7,
+      "episode": 0,
+      "heard": 0,
+      "used": 3
+    },
+    {
+      "rank": 735,
+      "lemma": "vojenský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 736,
+      "lemma": "snaha",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 737,
+      "lemma": "duch",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 738,
+      "lemma": "kvalitný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 739,
+      "lemma": "stupeň",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 740,
+      "lemma": "priamy",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 741,
+      "lemma": "nevidieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 742,
+      "lemma": "francúzsky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 743,
+      "lemma": "týkať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 744,
+      "lemma": "hospodársky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 745,
+      "lemma": "bohatý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 746,
+      "lemma": "duša",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 747,
+      "lemma": "pravidlo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 748,
+      "lemma": "výskum",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 749,
+      "lemma": "súboj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 750,
+      "lemma": "znova",
+      "partOfSpeech": "adverb",
+      "lesson": 3,
+      "practice": 2,
+      "episode": 1,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 751,
+      "lemma": "príspevok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 752,
+      "lemma": "karta",
+      "partOfSpeech": "noun",
+      "lesson": 7,
+      "practice": 0,
+      "episode": 0,
+      "heard": 2,
+      "used": 6
+    },
+    {
+      "rank": 753,
+      "lemma": "tlak",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 754,
+      "lemma": "zomrieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 755,
+      "lemma": "bežný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 756,
+      "lemma": "predpokladať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 757,
+      "lemma": "farba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 758,
+      "lemma": "odborník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 759,
+      "lemma": "jednotka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 760,
+      "lemma": "bojovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 761,
+      "lemma": "schopný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 762,
+      "lemma": "význam",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 763,
+      "lemma": "znovu",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 764,
+      "lemma": "ráno",
+      "partOfSpeech": "adverb",
+      "lesson": 6,
+      "practice": 7,
+      "episode": 26,
+      "heard": 26,
+      "used": 9
+    },
+    {
+      "rank": 765,
+      "lemma": "konferencia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 766,
+      "lemma": "peniaze",
+      "partOfSpeech": "noun",
+      "lesson": 11,
+      "practice": 7,
+      "episode": 0,
+      "heard": 12,
+      "used": 4
+    },
+    {
+      "rank": 767,
+      "lemma": "dopravný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 768,
+      "lemma": "biskup",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 769,
+      "lemma": "pozornosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 770,
+      "lemma": "konkrétny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 771,
+      "lemma": "finále",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 772,
+      "lemma": "koncert",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 773,
+      "lemma": "predmet",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 774,
+      "lemma": "foto",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 775,
+      "lemma": "to",
+      "partOfSpeech": "conjunction",
+      "lesson": 71,
+      "practice": 24,
+      "episode": 106,
+      "heard": 153,
+      "used": 40
+    },
+    {
+      "rank": 776,
+      "lemma": "jednoducho",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 777,
+      "lemma": "hovorca",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 778,
+      "lemma": "výrazne",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 779,
+      "lemma": "vzhľad",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 780,
+      "lemma": "zdravie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 781,
+      "lemma": "orgán",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 782,
+      "lemma": "nádej",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 783,
+      "lemma": "vychádzať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 784,
+      "lemma": "poplatok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 785,
+      "lemma": "oddelenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 786,
+      "lemma": "požiadať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 787,
+      "lemma": "zastaviť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 788,
+      "lemma": "strom",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 789,
+      "lemma": "pravdepodobne",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 790,
+      "lemma": "lopta",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 791,
+      "lemma": "čistý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 792,
+      "lemma": "príroda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 793,
+      "lemma": "moderný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 794,
+      "lemma": "žiadosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 795,
+      "lemma": "škoda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 796,
+      "lemma": "krv",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 797,
+      "lemma": "zväz",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 798,
+      "lemma": "slabý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 799,
+      "lemma": "právny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 800,
+      "lemma": "investor",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 801,
+      "lemma": "reč",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 802,
+      "lemma": "požiadavka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 803,
+      "lemma": "veda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 804,
+      "lemma": "schopnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 805,
+      "lemma": "múzeum",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 806,
+      "lemma": "skutočný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 807,
+      "lemma": "nedokázať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 808,
+      "lemma": "dúfať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 809,
+      "lemma": "dozvedieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 810,
+      "lemma": "účet",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 811,
+      "lemma": "prax",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 812,
+      "lemma": "zabezpečiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 813,
+      "lemma": "podnikateľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 814,
+      "lemma": "obsah",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 815,
+      "lemma": "pes",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 10,
+      "heard": 9,
+      "used": 0
+    },
+    {
+      "rank": 816,
+      "lemma": "pripomínať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 817,
+      "lemma": "vládny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 818,
+      "lemma": "fungovať",
+      "partOfSpeech": "verb",
+      "lesson": 3,
+      "practice": 4,
+      "episode": 1,
+      "heard": 4,
+      "used": 3
+    },
+    {
+      "rank": 819,
+      "lemma": "meniť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 820,
+      "lemma": "pozerať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 12,
+      "heard": 10,
+      "used": 1
+    },
+    {
+      "rank": 821,
+      "lemma": "pôda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 822,
+      "lemma": "internet",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 823,
+      "lemma": "trest",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 824,
+      "lemma": "drahý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 825,
+      "lemma": "použiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 826,
+      "lemma": "podstata",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 827,
+      "lemma": "vodič",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 828,
+      "lemma": "pozemok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 829,
+      "lemma": "komunikácia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 830,
+      "lemma": "kráľ",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 831,
+      "lemma": "policajný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 832,
+      "lemma": "vysoko",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 833,
+      "lemma": "výrazný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 834,
+      "lemma": "pýtať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 3,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 835,
+      "lemma": "dokument",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 836,
+      "lemma": "predstava",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 837,
+      "lemma": "narodiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 838,
+      "lemma": "článok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 839,
+      "lemma": "nastúpiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 840,
+      "lemma": "investícia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 841,
+      "lemma": "vysvetľovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 1,
+      "episode": 0,
+      "heard": 0,
+      "used": 1
+    },
+    {
+      "rank": 842,
+      "lemma": "starostlivosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 843,
+      "lemma": "odohrať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 844,
+      "lemma": "osobnosť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 845,
+      "lemma": "pomaly",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 846,
+      "lemma": "čin",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 847,
+      "lemma": "vážny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 848,
+      "lemma": "pripomenúť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 849,
+      "lemma": "sen",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 850,
+      "lemma": "spokojný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 851,
+      "lemma": "spôsobiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 852,
+      "lemma": "odchod",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 853,
+      "lemma": "hudobný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 854,
+      "lemma": "produkt",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 855,
+      "lemma": "pohyb",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 856,
+      "lemma": "obeť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 857,
+      "lemma": "poskytnúť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 858,
+      "lemma": "prejav",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 859,
+      "lemma": "dedina",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 860,
+      "lemma": "príčina",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 861,
+      "lemma": "kontakt",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 862,
+      "lemma": "volebný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 863,
+      "lemma": "obrátiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 864,
+      "lemma": "duel",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 865,
+      "lemma": "náročný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 866,
+      "lemma": "nejsť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 867,
+      "lemma": "choroba",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 868,
+      "lemma": "model",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 869,
+      "lemma": "hviezda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 870,
+      "lemma": "návštevník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 871,
+      "lemma": "kôň",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 872,
+      "lemma": "odmietnuť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 873,
+      "lemma": "strach",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 874,
+      "lemma": "regionálny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 875,
+      "lemma": "čelo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 876,
+      "lemma": "dostávať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 877,
+      "lemma": "pochopiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 878,
+      "lemma": "séria",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 879,
+      "lemma": "porovnanie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 880,
+      "lemma": "uvádzať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 881,
+      "lemma": "dejiny",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 882,
+      "lemma": "spomienka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 883,
+      "lemma": "opustiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 884,
+      "lemma": "tradičný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 885,
+      "lemma": "milovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 886,
+      "lemma": "slúžiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 887,
+      "lemma": "les",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 888,
+      "lemma": "riziko",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 889,
+      "lemma": "zákazník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 890,
+      "lemma": "umelecký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 891,
+      "lemma": "nech",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 7,
+      "heard": 7,
+      "used": 0
+    },
+    {
+      "rank": 892,
+      "lemma": "kňaz",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 893,
+      "lemma": "pokus",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 894,
+      "lemma": "počasie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 895,
+      "lemma": "zámok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 896,
+      "lemma": "televízny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 897,
+      "lemma": "britský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 898,
+      "lemma": "kancelária",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 899,
+      "lemma": "výborný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 3,
+      "used": 1
+    },
+    {
+      "rank": 900,
+      "lemma": "vyrovnať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 901,
+      "lemma": "park",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 902,
+      "lemma": "pokoj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 903,
+      "lemma": "konečný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 904,
+      "lemma": "spomenúť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 905,
+      "lemma": "uvidieť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 6,
+      "heard": 6,
+      "used": 0
+    },
+    {
+      "rank": 906,
+      "lemma": "plánovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 907,
+      "lemma": "kurz",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 908,
+      "lemma": "šťastný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 4,
+      "heard": 3,
+      "used": 0
+    },
+    {
+      "rank": 909,
+      "lemma": "nedostatok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 910,
+      "lemma": "mládež",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 911,
+      "lemma": "zbraň",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 912,
+      "lemma": "pápež",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 913,
+      "lemma": "ponúknuť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 914,
+      "lemma": "stávať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 915,
+      "lemma": "bolesť",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 916,
+      "lemma": "vznik",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 917,
+      "lemma": "blízko",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 918,
+      "lemma": "kolega",
+      "partOfSpeech": "noun",
+      "lesson": 2,
+      "practice": 0,
+      "episode": 0,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 919,
+      "lemma": "združenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 920,
+      "lemma": "letný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 921,
+      "lemma": "reagovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 922,
+      "lemma": "príklad",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 923,
+      "lemma": "ďakovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 10,
+      "heard": 10,
+      "used": 0
+    },
+    {
+      "rank": 924,
+      "lemma": "hotel",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 925,
+      "lemma": "dohodnúť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 926,
+      "lemma": "vyhlásenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 927,
+      "lemma": "učiť",
+      "partOfSpeech": "verb",
+      "lesson": 6,
+      "practice": 1,
+      "episode": 2,
+      "heard": 7,
+      "used": 4
+    },
+    {
+      "rank": 928,
+      "lemma": "špeciálny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 929,
+      "lemma": "zvýšenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 930,
+      "lemma": "aktuálny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 931,
+      "lemma": "návrat",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 932,
+      "lemma": "inštitúcia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 933,
+      "lemma": "prestať",
+      "partOfSpeech": "verb",
+      "lesson": 4,
+      "practice": 2,
+      "episode": 0,
+      "heard": 4,
+      "used": 2
+    },
+    {
+      "rank": 934,
+      "lemma": "nasledovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 935,
+      "lemma": "novinár",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 936,
+      "lemma": "pole",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 937,
+      "lemma": "líder",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 938,
+      "lemma": "výročie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 939,
+      "lemma": "avšak",
+      "partOfSpeech": "conjunction",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 940,
+      "lemma": "priznať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 941,
+      "lemma": "živý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 942,
+      "lemma": "vnútorný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 943,
+      "lemma": "konštatovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 944,
+      "lemma": "sviatok",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 945,
+      "lemma": "ľahký",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 946,
+      "lemma": "tradícia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 947,
+      "lemma": "prevádzka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 948,
+      "lemma": "fanúšik",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 949,
+      "lemma": "výhoda",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 950,
+      "lemma": "poskytovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 951,
+      "lemma": "uvedomiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 952,
+      "lemma": "zranenie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 953,
+      "lemma": "zelený",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 954,
+      "lemma": "papier",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 955,
+      "lemma": "futbalista",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 956,
+      "lemma": "technika",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 957,
+      "lemma": "ležať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 958,
+      "lemma": "hroziť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 959,
+      "lemma": "útočník",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 960,
+      "lemma": "skvelý",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 1,
+      "used": 0
+    },
+    {
+      "rank": 961,
+      "lemma": "ústav",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 962,
+      "lemma": "západný",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 963,
+      "lemma": "diskusia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 964,
+      "lemma": "prípadne",
+      "partOfSpeech": "particle",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 965,
+      "lemma": "občiansky",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 966,
+      "lemma": "podporovať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 967,
+      "lemma": "postoj",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 968,
+      "lemma": "podpísať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 969,
+      "lemma": "značka",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 970,
+      "lemma": "navštíviť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 971,
+      "lemma": "jedlo",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 1,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 972,
+      "lemma": "dodávať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 973,
+      "lemma": "rásť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 974,
+      "lemma": "plocha",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 975,
+      "lemma": "stena",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 976,
+      "lemma": "námestie",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 9,
+      "heard": 8,
+      "used": 0
+    },
+    {
+      "rank": 977,
+      "lemma": "krajský",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 978,
+      "lemma": "ľahko",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 979,
+      "lemma": "báť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 980,
+      "lemma": "prinášať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 981,
+      "lemma": "osud",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 982,
+      "lemma": "adresa",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 983,
+      "lemma": "zaujímať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 984,
+      "lemma": "kampaň",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 985,
+      "lemma": "zobrať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 2,
+      "heard": 2,
+      "used": 0
+    },
+    {
+      "rank": 986,
+      "lemma": "zaznamenať",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 987,
+      "lemma": "koalícia",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 988,
+      "lemma": "kilometer",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 989,
+      "lemma": "pomer",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 990,
+      "lemma": "zle",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 991,
+      "lemma": "páčiť",
+      "partOfSpeech": "verb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 5,
+      "heard": 5,
+      "used": 0
+    },
+    {
+      "rank": 992,
+      "lemma": "filmový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 993,
+      "lemma": "zrazu",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 994,
+      "lemma": "pozitívny",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 995,
+      "lemma": "čoraz",
+      "partOfSpeech": "adverb",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 996,
+      "lemma": "pokles",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 997,
+      "lemma": "ľudový",
+      "partOfSpeech": "adjective",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 998,
+      "lemma": "objekt",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 999,
+      "lemma": "vnútro",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    },
+    {
+      "rank": 1000,
+      "lemma": "prehra",
+      "partOfSpeech": "noun",
+      "lesson": 0,
+      "practice": 0,
+      "episode": 0,
+      "heard": 0,
+      "used": 0
+    }
+  ]
+}
