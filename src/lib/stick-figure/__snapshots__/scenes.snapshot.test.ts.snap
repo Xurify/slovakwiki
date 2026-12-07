@@ -1367,6 +1367,396 @@ exports[`every scene, directed > lesson everyday/numbers-and-personal-details 1`
 }
 `;
 
+exports[`every scene, directed > lesson everyday/plan-a-project 1`] = `
+{
+  "cast": [
+    "marek",
+    "maria",
+    "anna",
+    "alex",
+  ],
+  "lines": [
+    {
+      "held": {
+        "marek": "clipboard",
+      },
+      "line": "marek: Dobré ráno. Dnes máme na programe jednu vec: ponuku pre nového klienta.",
+      "plan": {
+        "beats": [
+          "0 show",
+          "1100 tell",
+          "3700 muse",
+        ],
+        "ms": 5200,
+        "sentences": "0-814 1100-5000",
+        "words": "0-422 422-814 1100-1339 1339-1738 1738-1918 1918-2516 2516-2905 2905-3115 3215-3753 3753-3963 3963-4541 4541-5000",
+      },
+      "props": [
+        "clipboard",
+        undefined,
+      ],
+      "staging": {
+        "addressee": "maria",
+        "approach": {
+          "characterId": "maria",
+          "toward": -1,
+        },
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+      },
+    },
+    {
+      "held": {
+        "marek": "clipboard",
+      },
+      "line": "maria: Pre toho klienta z konferencie? Čo vlastne robia?",
+      "plan": {
+        "beats": [
+          "17 point → marek's prop",
+          "2300 ask",
+        ],
+        "ms": 3550,
+        "questions": "0-1913 2300-3350",
+        "sentences": "0-1913 2300-3350",
+        "words": "0-217 217-589 589-1065 1065-1065 1065-1913 2300-2483 2483-2942 2942-3350",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+        "looksAt": "marek",
+        "reactions": [
+          {
+            "at": 0,
+            "characterId": "marek",
+            "gesture": "show",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "held": {
+        "marek": "clipboard",
+      },
+      "line": "marek: Ich hlavná činnosť je doprava.",
+      "plan": {
+        "beats": [
+          "0 tell",
+        ],
+        "ms": 2350,
+        "sentences": "0-2100",
+        "words": "0-205 205-730 730-1244 1244-1449 1449-2100",
+      },
+      "staging": {
+        "addressee": "maria",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+        "reactions": [
+          {
+            "at": 1,
+            "characterId": "maria",
+            "gesture": "nod",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "held": {
+        "marek": "clipboard",
+      },
+      "line": "marek: Majú veľký záujem o spoluprácu, preto chce riaditeľ ponuku najneskôr do piatku.",
+      "plan": {
+        "beats": [
+          "0 tell",
+          "2600 muse",
+        ],
+        "ms": 5400,
+        "sentences": "0-5200",
+        "words": "0-377 377-783 783-1331 1331-1472 1472-2246 2340-2709 2709-2907 2907-3482 3482-3992 3992-4624 4624-4794 4794-5200",
+      },
+      "staging": {
+        "addressee": "maria",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+      },
+    },
+    {
+      "line": "anna: Do piatku? To je dosť krátky termín.",
+      "plan": {
+        "beats": [
+          "0 ask",
+          "1250 tell",
+        ],
+        "ms": 3000,
+        "questions": "0-674",
+        "sentences": "0-674 1250-2750",
+        "words": "0-199 199-674 1250-1428 1428-1605 1605-1842 1842-2296 2296-2750",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": 1,
+        },
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "marek",
+            "gesture": "lean",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "line": "marek: Viem. Ale základ už máme z minulej ponuky. Doplniť treba len cenovú časť a podmienky zmluvy.",
+      "plan": {
+        "beats": [
+          "50 tell",
+          "800 tell",
+          "3400 tell",
+        ],
+        "ms": 6650,
+        "sentences": "50-291 800-3024 3400-6450",
+        "words": "50-291 800-1096 1096-1508 1508-1670 1670-2028 2028-2028 2028-2540 2540-3024 3400-3943 3943-4315 4315-4515 4515-5068 5068-5297 5297-5440 5440-6050 6050-6450",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+      },
+    },
+    {
+      "line": "alex: Cenovú časť pripravím ja.",
+      "plan": {
+        "beats": [
+          "0 tell",
+        ],
+        "ms": 2000,
+        "sentences": "0-1700",
+        "words": "0-590 590-835 835-1517 1517-1700",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": 1,
+          "marek": 1,
+          "maria": 1,
+        },
+      },
+    },
+    {
+      "line": "marek: Výborne. Mária, zistíš na právnom oddelení, v akom stave je zmluva?",
+      "plan": {
+        "beats": [
+          "50 cheer",
+          "1700 ask",
+          "4300 tell",
+        ],
+        "ms": 5600,
+        "questions": "1700-5450",
+        "sentences": "50-633 1700-5450",
+        "words": "50-633 1700-2217 2311-2743 2743-2912 2912-3373 3373-4087 4087-4087 4181-4520 4520-4886 4886-5055 5055-5450",
+      },
+      "staging": {
+        "addressee": "alex",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "alex",
+            "gesture": "lean",
+            "sentence": 1,
+          },
+        ],
+      },
+    },
+    {
+      "line": "maria: Zistím to ešte dnes. A aká je hodnota zmluvy?",
+      "plan": {
+        "beats": [
+          "0 tell",
+          "1800 ask",
+        ],
+        "ms": 3850,
+        "questions": "1800-3700",
+        "sentences": "0-1395 1800-3700",
+        "words": "0-517 517-720 720-1125 1125-1395 1800-1969 1969-2385 2385-2587 2587-3228 3228-3700",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "marek",
+            "gesture": "lean",
+            "sentence": 1,
+          },
+        ],
+      },
+    },
+    {
+      "line": "marek: Asi pol milióna eur na dva roky. Po slabšom období by to bol pre firmu veľký úspech.",
+      "plan": {
+        "beats": [
+          "0 shrug",
+          "2650 tell",
+        ],
+        "ms": 5800,
+        "sentences": "0-2167 2650-5650",
+        "words": "0-319 319-522 522-1229 1229-1442 1442-1616 1616-1819 1819-2167 2650-2817 2817-3233 3233-3770 3770-3937 3937-4104 4104-4298 4298-4493 4493-4854 4854-5252 5252-5650",
+      },
+      "staging": {
+        "addressee": "maria",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+        "reactions": [
+          {
+            "at": 1,
+            "characterId": "maria",
+            "gesture": "nod",
+            "sentence": 1,
+          },
+        ],
+      },
+    },
+    {
+      "line": "anna: Dokážeme to? Na dva projekty naraz nám nestačia sily.",
+      "plan": {
+        "beats": [
+          "0 ask",
+          "1250 tell",
+        ],
+        "ms": 4100,
+        "questions": "0-928",
+        "sentences": "0-928 1250-3850",
+        "words": "0-750 750-928 1250-1430 1430-1640 1640-2240 2240-2630 2630-2880 2880-3490 3490-3850",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": 1,
+        },
+        "reactions": [
+          {
+            "at": 0.5,
+            "characterId": "marek",
+            "gesture": "lean",
+            "sentence": 0,
+          },
+        ],
+      },
+    },
+    {
+      "line": "marek: Dokážeme. Ten druhý projekt týždeň počká. Dobre, ďakujem, v stredu budeme pokračovať.",
+      "plan": {
+        "beats": [
+          "0 tell",
+          "1150 tell",
+          "3500 nod",
+        ],
+        "ms": 6350,
+        "sentences": "0-735 1150-2998 3500-6150",
+        "words": "0-735 1150-1346 1346-1747 1747-2167 2167-2596 2596-2998 3500-3856 3948-4469 4469-4469 4560-4944 4944-5437 5437-6150",
+      },
+      "staging": {
+        "addressee": "anna",
+        "facing": {
+          "alex": -1,
+          "anna": -1,
+          "marek": 1,
+          "maria": -1,
+        },
+      },
+    },
+    {
+      "line": "alex: Platí. Cenovú časť ti pošlem do utorka.",
+      "plan": {
+        "beats": [
+          "100 tell",
+          "950 tell",
+        ],
+        "ms": 3150,
+        "sentences": "100-518 950-2950",
+        "words": "100-518 950-1492 1492-1716 1716-1885 1885-2277 2277-2445 2445-2950",
+      },
+      "staging": {
+        "addressee": "marek",
+        "facing": {
+          "alex": -1,
+          "anna": 1,
+          "marek": 1,
+          "maria": 1,
+        },
+      },
+    },
+  ],
+  "setting": "cafe",
+  "things": [
+    "okno",
+    "lampa",
+    "tabula",
+    "pult",
+    "kolac",
+    "torta",
+    "kavovar",
+    "stol",
+    "salka",
+    "diktafon",
+    "stolicka",
+    "rastlina",
+    "dvere",
+    "hodiny",
+    "vesiak",
+    "lavicka",
+    "polica",
+  ],
+}
+`;
+
 exports[`every scene, directed > lesson everyday/retell-the-news 1`] = `
 {
   "cast": [

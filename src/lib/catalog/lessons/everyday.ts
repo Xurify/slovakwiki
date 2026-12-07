@@ -12,6 +12,8 @@ import {
   negationLineIds,
   newsLineIds,
   withNewsExercises,
+  projectLineIds,
+  withProjectExercises,
 } from "./beats";
 
 export const everydayLessons: Lesson[] = [
@@ -755,6 +757,246 @@ export const everydayLessons: Lesson[] = [
     referenceLinks: [
       { href: "/grammar/cases/genitive", label: "Genitive" },
       { href: "/grammar/numbers-and-numerals", label: "Numbers and numerals" },
+    ],
+  },
+  {
+    id: "everyday/plan-a-project",
+    track: "everyday",
+    slug: "plan-a-project",
+    group: "Core tools",
+    title: "Plan a project at work",
+    promise:
+      "Agree who does what and by when: say what you'll do (pripravím), by when (do piatku), and what keeps going (budeme pokračovať).",
+    scene: [
+      {
+        id: projectLineIds.marekAgenda,
+        speaker: "Marek",
+        slovak: "Dobré ráno. Dnes máme na programe jednu vec: ponuku pre nového klienta.",
+        english:
+          "Good morning. Today we have one thing on the agenda: an offer for a new client.",
+        audio: {
+          transcript:
+            "Dobré ráno. Dnes máme na programe jednu vec: ponuku pre nového klienta.",
+        },
+        props: ["clipboard"],
+      },
+      {
+        id: projectLineIds.mariaConference,
+        speaker: "Mária",
+        slovak: "Pre toho klienta z konferencie? Čo vlastne robia?",
+        english: "For that client from the conference? What do they actually do?",
+        audio: { transcript: "Pre toho klienta z konferencie? Čo vlastne robia?" },
+      },
+      {
+        id: projectLineIds.marekTransport,
+        speaker: "Marek",
+        slovak: "Ich hlavná činnosť je doprava.",
+        english: "Their main business is transport.",
+        audio: { transcript: "Ich hlavná činnosť je doprava." },
+      },
+      {
+        id: projectLineIds.marekDeadline,
+        speaker: "Marek",
+        slovak:
+          "Majú veľký záujem o spoluprácu, preto chce riaditeľ ponuku najneskôr do piatku.",
+        english:
+          "They're very interested in working with us, so the director wants the offer by Friday at the latest.",
+        audio: {
+          transcript:
+            "Majú veľký záujem o spoluprácu, preto chce riaditeľ ponuku najneskôr do piatku.",
+        },
+      },
+      {
+        id: projectLineIds.annaTight,
+        speaker: "Anna",
+        slovak: "Do piatku? To je dosť krátky termín.",
+        english: "By Friday? That's a pretty tight deadline.",
+        audio: { transcript: "Do piatku? To je dosť krátky termín." },
+      },
+      {
+        id: projectLineIds.marekBasis,
+        speaker: "Marek",
+        slovak:
+          "Viem. Ale základ už máme z minulej ponuky. Doplniť treba len cenovú časť a podmienky zmluvy.",
+        english:
+          "I know. But we already have the groundwork from the last offer. We only need to add the pricing section and the contract terms.",
+        audio: {
+          transcript:
+            "Viem. Ale základ už máme z minulej ponuky. Doplniť treba len cenovú časť a podmienky zmluvy.",
+        },
+      },
+      {
+        id: projectLineIds.youPrepare,
+        speaker: "You",
+        slovak: "Cenovú časť pripravím ja.",
+        english: "I'll prepare the pricing section.",
+        audio: { transcript: "Cenovú časť pripravím ja." },
+        sayChoices: {
+          answerId: "perfective",
+          choices: [
+            { id: "perfective", label: "Cenovú časť pripravím ja." },
+            {
+              id: "budem-perfective",
+              label: "Cenovú časť budem pripraviť ja.",
+              whyWrong:
+                "**Pripraviť** is perfective, so its present form already means the future: **pripravím**. **Budem** goes only with imperfective verbs.",
+            },
+            {
+              id: "too-late",
+              label: "Cenovú časť pripravím do budúceho mesiaca.",
+              whyWrong:
+                "The director wants the offer **do piatku**. Next month is far too late.",
+            },
+          ],
+        },
+      },
+      {
+        id: projectLineIds.marekLegal,
+        speaker: "Marek",
+        slovak: "Výborne. Mária, zistíš na právnom oddelení, v akom stave je zmluva?",
+        english:
+          "Great. Mária, will you find out from the legal department where the contract stands?",
+        audio: {
+          transcript:
+            "Výborne. [pause] Mária, zistíš na právnom oddelení, v akom stave je zmluva?",
+        },
+      },
+      {
+        id: projectLineIds.mariaValue,
+        speaker: "Mária",
+        slovak: "Zistím to ešte dnes. A aká je hodnota zmluvy?",
+        english: "I'll find out today. And what is the contract worth?",
+        audio: { transcript: "Zistím to ešte dnes. A aká je hodnota zmluvy?" },
+      },
+      {
+        id: projectLineIds.marekSuccess,
+        speaker: "Marek",
+        slovak:
+          "Asi pol milióna eur na dva roky. Po slabšom období by to bol pre firmu veľký úspech.",
+        english:
+          "About two hundred thousand euros over two years. After a weaker spell, that would be a big success for the company.",
+        audio: {
+          transcript:
+            "Asi pol milióna eur na dva roky. Po slabšom období by to bol pre firmu veľký úspech.",
+        },
+      },
+      {
+        id: projectLineIds.annaCapacity,
+        speaker: "Anna",
+        slovak: "Dokážeme to? Na dva projekty naraz nám nestačia sily.",
+        english:
+          "Can we manage it? We haven't got the strength for two projects at once.",
+        audio: { transcript: "Dokážeme to? Na dva projekty naraz nám nestačia sily." },
+      },
+      {
+        id: projectLineIds.marekContinue,
+        speaker: "Marek",
+        slovak:
+          "Dokážeme. Ten druhý projekt týždeň počká. Dobre, ďakujem, v stredu budeme pokračovať.",
+        english:
+          "We can. The other project will wait a week. Right, thank you, we'll carry on on Wednesday.",
+        audio: {
+          transcript:
+            "Dokážeme. Ten druhý projekt týždeň počká. Dobre, ďakujem, v stredu budeme pokračovať.",
+        },
+      },
+      {
+        id: projectLineIds.youSend,
+        speaker: "You",
+        slovak: "Platí. Cenovú časť ti pošlem do utorka.",
+        english: "Deal. I'll send you the pricing section by Tuesday.",
+        audio: { transcript: "Platí. Cenovú časť ti pošlem do utorka." },
+        sayChoices: {
+          answerId: "genitive",
+          choices: [
+            { id: "genitive", label: "Platí. Cenovú časť ti pošlem do utorka." },
+            {
+              id: "nominative",
+              label: "Platí. Cenovú časť ti pošlem do utorok.",
+              whyWrong: "**Do** takes the genitive: **utorok → do utorka**.",
+            },
+            {
+              id: "saturday",
+              label: "Platí. Cenovú časť ti pošlem v sobotu.",
+              whyWrong:
+                "Saturday comes after the Friday deadline. Promise it before then: **do utorka**.",
+            },
+          ],
+        },
+      },
+    ],
+    keyPhrases: [
+      {
+        slovak: "Pripravím to.",
+        english: "I'll prepare it.",
+        note: "Perfective present = future. Never budem pripraviť.",
+        audio: { transcript: "Pripravím to." },
+      },
+      {
+        slovak: "Zistím to ešte dnes.",
+        english: "I'll find out today.",
+        audio: { transcript: "Zistím to ešte dnes." },
+      },
+      {
+        slovak: "do piatku",
+        english: "by Friday",
+        note: "do + genitive: do stredy, do konca mesiaca",
+        audio: { transcript: "do piatku" },
+      },
+      {
+        slovak: "Termín je v piatok.",
+        english: "The deadline is Friday.",
+        audio: { transcript: "Termín je v piatok." },
+      },
+      {
+        slovak: "o dva týždne",
+        english: "in two weeks",
+        note: "za dva týždne means the same",
+        audio: { transcript: "o dva týždne" },
+      },
+      {
+        slovak: "Budeme pokračovať.",
+        english: "We'll carry on.",
+        note: "budem + imperfective infinitive",
+        audio: { transcript: "Budeme pokračovať." },
+      },
+      {
+        slovak: "Budem to riešiť.",
+        english: "I'll deal with it.",
+        audio: { transcript: "Budem to riešiť." },
+      },
+      {
+        slovak: "Snažíme sa to stihnúť.",
+        english: "We're trying to get it done in time.",
+        audio: { transcript: "Snažíme sa to stihnúť." },
+      },
+      {
+        slovak: "Ideme správnym smerom.",
+        english: "We're heading in the right direction.",
+        audio: { transcript: "Ideme správnym smerom." },
+      },
+      {
+        slovak: "Teraz je priestor na otázky.",
+        english: "Now there's time for questions.",
+        note: "What you hear at the end of a meeting or a talk.",
+        audio: { transcript: "Teraz je priestor na otázky." },
+      },
+    ],
+    pattern: {
+      title: "Promise it with the right future",
+      body: "A perfective verb in the present form is already the future: pripravím (I'll prepare), zistím (I'll find out), pošlem (I'll send). Budem goes only with imperfective verbs, for work that goes on: budeme pokračovať, budem to riešiť, bude viesť. So never budem pripraviť. To set a deadline, use do + genitive (do piatku, do stredy, do konca mesiaca) and add najneskôr for “at the latest”. O dva týždne counts forward from today.",
+    },
+    beats: withProjectExercises({
+      id: "plan-a-project-personal",
+      type: "personal",
+      prompt:
+        "Say one thing you'll finish at work this week and by when, and one thing you'll keep working on.",
+      example: "Do piatku pripravím ponuku. Potom budem pokračovať v práci na projekte.",
+    }),
+    referenceLinks: [
+      { href: "/grammar/future-tense", label: "Future tense" },
+      { href: "/grammar/aspect", label: "Aspect" },
+      { href: "/grammar/cases/genitive", label: "Genitive" },
     ],
   },
 ];
