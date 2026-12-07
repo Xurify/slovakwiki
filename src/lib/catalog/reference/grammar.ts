@@ -2100,7 +2100,7 @@ export const grammarEntries: GrammarTopic[] = [
       "Ten, tento, and tamten point at people and things, and agree with their noun in gender, number, and case.",
     body: [
       "Ten (tá, to) is the everyday demonstrative. Slovak has no articles: most English “the” is simply left out, and ten points to a person or thing you both already know about. Tento (táto, toto) points at something near you; tamten (tamtá, tamto) at something over there.",
-      "All three agree with their noun: ten muž, tá žena, to dievča. In the plural, only masculine nouns for people take tí; every other plural takes tie, including deti and ženy. In other cases they follow the noun: Poznám toho muža. Býva v tom dome. Idem s tou ženou.",
+      "All three agree with their noun: ten muž, tá žena, to dievča. In the plural, only masculine nouns for people take tí; every other plural takes tie, including deti and ženy. In other cases they take the noun’s case: Poznám toho muža. Býva v tom dome. Idem s tou ženou.",
       "In To je… and To sú…, to stays the same whatever the noun's gender or number; only the verb changes, je for one and sú for more: To je môj brat. To sú moji rodičia.",
     ],
     examples: [
@@ -2145,7 +2145,7 @@ export const grammarEntries: GrammarTopic[] = [
     order: 3,
     rule: [
       "**Ten**, **tá**, **to** agree with the noun in gender, number, and case. **Tento** adds **-to** to every form, and **tamten** adds **tam-** in front.",
-      "In **To je…** and **To sú…**, **to** stays **to** whatever the noun's gender or number; only the verb follows the noun: **To je** môj brat. **To sú** moji rodičia.",
+      "In **To je…** and **To sú…**, **to** stays **to** whatever the noun's gender or number; only the verb changes, **je** for one and **sú** for more: **To je** môj brat. **To sú** moji rodičia.",
     ],
     pattern: {
       label: "Nominative (agreement)",
@@ -2282,7 +2282,7 @@ export const grammarEntries: GrammarTopic[] = [
         id: "pad",
         term: "pád",
         gloss: "case",
-        body: "Slovak has six: nominatív, genitív, datív, akuzatív, lokál, inštrumentál. A verb or a preposition picks the case; the noun takes it, and **ten**, **tento**, **tamten** follow the noun.",
+        body: "Slovak has six: nominatív, genitív, datív, akuzatív, lokál, inštrumentál. A verb or a preposition picks the case; the noun takes it, and **ten**, **tento**, **tamten** take the same case.",
         examples: ["bez toho muža", "o tom mužovi", "s tým mužom"],
       },
       {
@@ -3055,7 +3055,7 @@ export const grammarEntries: GrammarTopic[] = [
       {
         wrong: "moja brat",
         right: "môj brat",
-        why: "Follows the noun, not the speaker.",
+        why: "Agrees with the noun, not the speaker.",
       },
       {
         wrong: "Svoj brat je učiteľ.",

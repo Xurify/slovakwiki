@@ -26,6 +26,11 @@ describe("search forms", () => {
     expect(conjugateVerbForTest("stretnúť")).toEqual(
       expect.arrayContaining(["stretnem", "stretol", "stretla"]),
     );
+    expect(conjugateVerbForTest("zvládnuť")).toEqual(
+      expect.arrayContaining(["zvládnem", "zvládne", "zvládnu", "zvládol", "zvládla"]),
+    );
+    expect(conjugateVerbForTest("zvládnuť")).not.toContain("zvládnum");
+    expect(conjugateVerbForTest("zvládnuť")).not.toContain("zvládnú");
     expect(conjugateVerbForTest("smiať")).toContain("smejem");
     expect(conjugateVerbForTest("pozrieť")).toEqual(
       expect.arrayContaining(["pozriem", "pozrú", "pozrel"]),
@@ -170,6 +175,26 @@ describe("search forms", () => {
     );
     expect(searchFormsForLemma("kolega", "Nouns", "masculine-animate")).toEqual(
       expect.arrayContaining(["kolegu", "kolegovi", "kolegovia"]),
+    );
+  });
+
+  it("gives animals the plural of things", () => {
+    const plurals: [string, string, string][] = [
+      ["zajac", "zajace", "zajaci"],
+      ["pavúk", "pavúky", "pavúci"],
+      ["komár", "komáre", "komári"],
+      ["jeleň", "jelene", "jelení"],
+      ["orol", "orly", "orli"],
+      ["tiger", "tigre", "tigeri"],
+    ];
+    for (const [lemma, right, wrong] of plurals) {
+      const forms = searchFormsForLemma(lemma, "Nouns", "masculine-animate");
+      expect(forms, lemma).toContain(right);
+      expect(forms, lemma).not.toContain(wrong);
+    }
+    expect(searchFormsForLemma("tiger", "Nouns", "masculine-animate")).toContain("tigra");
+    expect(searchFormsForLemma("vták", "Nouns", "masculine-animate")).toEqual(
+      expect.arrayContaining(["vtáka", "vtáky", "vtáci"]),
     );
   });
 

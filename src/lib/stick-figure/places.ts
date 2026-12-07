@@ -517,7 +517,7 @@ export const PLACES: Readonly<Record<StageSetting, Place>> = {
       // The rail along the top of the embankment wall (Park.svelte).
       drawn(WORDS.zabradlie, [0, 202, 960, 24]),
       onSet(WORDS.lopticka, ["ball"], [452, 196, 10, 10]),
-      onSet(WORDS.voditko, ["park-lead"], [300, 200, 30, 40]),
+      onSet(WORDS.vodzka, ["park-lead"], [300, 200, 30, 40]),
       // Whichever dog the scene brings, measured where it is drawn, as at home.
       onSet(WORDS.pes, ["dog"], [440, 200, 60, 40]),
     ],
@@ -572,7 +572,7 @@ export const PLACES: Readonly<Record<StageSetting, Place>> = {
       drawn(WORDS.vankus, [540, 156, 36, 33], [588, 156, 36, 33]),
       drawn(WORDS.lampa, [392, 4, 36, 38], [676, 74, 28, 160]),
       drawn(WORDS.koberec, [256, 248, 360, 52]),
-      onSet(WORDS.voditko, ["lead"], [282, 92, 44, 66]),
+      onSet(WORDS.vodzka, ["lead"], [282, 92, 44, 66]),
       onSet(WORDS.miska, ["bowl"], [370, 240, 20, 10]),
       onSet(WORDS.kufor, ["suitcase"], [372, 214, 22, 34]),
       onSet(WORDS.lopticka, ["ball"], [628, 254, 10, 10]),
@@ -893,8 +893,8 @@ export const PROP_THINGS: Readonly<Partial<Record<string, SceneThing>>> = {
   phone: { ...WORDS.telefon, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
   keys: { ...WORDS.kluce, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
   bag: { ...WORDS.taska, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
-  // Held, or clipped on and walked: the home's own vodítko covers it on its peg.
-  lead: { ...WORDS.voditko, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
+  // Held, or clipped on and walked: the home's own vôdzka covers it on its peg.
+  lead: { ...WORDS.vodzka, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
   umbrella: { ...WORDS.dazdnik, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
   clipboard: { ...WORDS.papier, box: { x: 0, y: 0, width: 0, height: 0 }, quiet: true },
 };

@@ -431,7 +431,7 @@ const photos: ListeningChapter = {
       answerId: "moje",
       feedback: {
         english: "No, that's my car.",
-        why: "**Auto** is neuter, so **moje auto**. The owner is a man, but the word follows the noun.",
+        why: "**Auto** is neuter, so **moje auto**. The owner is a man, but the word agrees with the noun.",
       },
     },
     {
@@ -673,7 +673,7 @@ const school: ListeningChapter = {
       answerId: "vasi",
       feedback: {
         english: "Yesterday your students were at our studio.",
-        why: "Marek speaks to Mária formally, so **vaši**, like **vy**. **Študenti** are men or a mixed group, so **vaši**, not **vaše**.",
+        why: "Marek speaks to Mária formally, so **vaši**, like **vy**. **Študenti** is a masculine noun for people, so **vaši**, not **vaše**.",
       },
     },
     {
@@ -1081,7 +1081,7 @@ const quiz: ListeningChapter = {
         line(
           "anna-brat-masculine",
           "Anna",
-          ["Nesprávne! ", PAUSE, "Brat je mužský rod: ", mark("môj"), " brat."],
+          ["Nesprávne! ", PAUSE, "Brat je mužského rodu: ", mark("môj"), " brat."],
           "Wrong! Brat is masculine: môj brat.",
         ),
       ),

@@ -1097,6 +1097,7 @@ export const OBLIQUE_STEMS: Record<string, string> = {
   stôl: "stol",
   stupeň: "stupň",
   tender: "tendr",
+  tiger: "tigr",
   týždeň: "týždň",
   uhol: "uhl",
   utorok: "utork",
@@ -1289,9 +1290,42 @@ export const ANIMATE_NOMINATIVE_PLURAL: Record<string, string[]> = {
   svedok: ["svedkovia"],
   syn: ["synovia"],
   šéf: ["šéfovia"],
+  tiger: ["tigre"],
   tvor: ["tvorovia"],
+  vlk: ["vlky", "vlci"],
+  vták: ["vtáky", "vtáci"],
   žid: ["židia"],
 };
+
+/**
+ * Animals are animate in the singular (vidím zajaca), but their nominative and
+ * accusative plural are those of dub or stroj: zajace, pavúky, komáre. Pes and
+ * kôň are in IRREGULAR_NOUNS.
+ */
+export const ANIMAL_MASCULINES = new Set([
+  "baran",
+  "býk",
+  "chrobák",
+  "drak",
+  "had",
+  "holub",
+  "jeleň",
+  "kocúr",
+  "kohút",
+  "komár",
+  "lev",
+  "medveď",
+  "motýľ",
+  "orol",
+  "pavúk",
+  "psík",
+  "slon",
+  "tiger",
+  "vlk",
+  "vták",
+  "zajac",
+  "živočích",
+]);
 
 /** Nouns used only in the singular: no plural forms (teplo, not teplá). */
 export const SINGULAR_ONLY = new Set(["dobro", "krv", "obuv", "teplo", "ticho"]);

@@ -616,7 +616,7 @@ export function checkCues(
     // Carried in a hand or a dog's mouth as often as set down: these boxes too are stand-ins until measured.
     "kufor",
     "lopticka",
-    "voditko",
+    "vodzka",
   ]);
 
   /** What floor object a person standing at cast x `x` stands on: a bag, plant, dog bowl, suitcase, etc. */
