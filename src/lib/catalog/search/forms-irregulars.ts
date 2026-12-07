@@ -1272,6 +1272,8 @@ export const ANIMATE_NOMINATIVE_PLURAL: Record<string, string[]> = {
   brat: ["bratia"],
   člen: ["členovia"],
   dedič: ["dediči", "dedičia"],
+  // The dragon keeps the people plural; draky are kites.
+  drak: ["draci"],
   duch: ["duchovia"],
   ekonóm: ["ekonómi", "ekonómovia"],
   fanúšik: ["fanúšikovia"],

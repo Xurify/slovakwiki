@@ -196,6 +196,9 @@ describe("search forms", () => {
     expect(searchFormsForLemma("vták", "Nouns", "masculine-animate")).toEqual(
       expect.arrayContaining(["vtáka", "vtáky", "vtáci"]),
     );
+    const drak = searchFormsForLemma("drak", "Nouns", "masculine-animate");
+    expect(drak).toContain("draci");
+    expect(drak).not.toContain("draky");
   });
 
   it("gives masculine inanimate nouns genitive -u unless they take -a", () => {
