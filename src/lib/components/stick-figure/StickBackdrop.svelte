@@ -221,7 +221,11 @@
   const RING_PAD = 5;
   /** The smallest a target is, ring and all, in screen px: a held lead was 16×19 to hit. */
   const MIN_TARGET = 24;
-  /** The stage's px are whole (clientWidth) and the drawing's are not, so a ring can land a fraction under MIN_TARGET. */
+  /**
+   * clientWidth and clientHeight round the stage to whole px, but the drawing is
+   * not: at 353 px wide the stage is 176.5 tall and reads as 177, so a ring can
+   * land a fraction under MIN_TARGET.
+   */
   const MEASURE_SLACK = 1;
 
   /** The drawing's part the stage shows, in backdrop units. */
