@@ -60,7 +60,7 @@ export async function writeDictionaryExport(outputPaths: string[]): Promise<{
   wordCount: number;
 }> {
   const payload = buildDictionaryExport();
-  const body = `${JSON.stringify(payload, null, 2)}\n`;
+  const body = JSON.stringify(payload);
   const bytes = Buffer.byteLength(body, "utf8");
 
   for (const outputPath of outputPaths) {
