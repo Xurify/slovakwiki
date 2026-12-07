@@ -1,27 +1,40 @@
 import svelte from "@astrojs/svelte";
 import vercel from "@astrojs/vercel";
 import tailwindcss from "@tailwindcss/vite";
-import { defineConfig } from "astro/config";
+import { defineConfig, passthroughImageService } from "astro/config";
 
 import { audioDevFallback } from "./src/integrations/audio-dev-fallback";
 import { dictionaryDownloads } from "./src/integrations/dictionary-downloads";
 import { dictionaryIndex } from "./src/integrations/dictionary-index";
+import { dictionaryPrewarm } from "./src/integrations/dictionary-prewarm";
 import { frequencyStatic } from "./src/integrations/frequency-static";
 import { groupedSitemap } from "./src/integrations/grouped-sitemap";
-import { onDemandRoutes } from "./src/integrations/on-demand-routes";
 import { pagefindSearch } from "./src/integrations/pagefind-search";
 import { SITE_ORIGIN } from "./src/lib/seo/site";
 
-// Every retained Vercel deployment counts toward Deployment Storage, and the ~7k
-// prerendered dictionary pages are ~285 MB of each one. Previews render them on
-// request instead; production still prerenders everything.
-const renderDictionaryOnDemand = process.env.VERCEL_ENV === "preview";
+// Production prewarms the top 500 dictionary words as static CDN files and
+// serves the remaining ~9.7k rare words through Vercel ISR (cached indefinitely
+// per deploy). Previews skip prewarm so preview storage stays minimal.
+const isPreview = process.env.VERCEL_ENV === "preview";
 
 export default defineConfig({
   adapter: vercel({
-    // On-demand dictionary pages read the audio index from disk at request time.
-    includeFiles: renderDictionaryOnDemand ? ["content/audio/runtime-index.json"] : [],
+    // Dictionary ISR pages read the audio index from disk at request time.
+    includeFiles: ["content/audio/runtime-index.json"],
+    isr: {
+      expiration: false,
+      exclude: [
+        "/api/level-test/score",
+        "/api/level-test/status",
+        "/api/level-test/transcribe",
+        "/dictionary",
+        "/w/[...word]",
+      ],
+    },
   }),
+  image: {
+    service: passthroughImageService(),
+  },
   site: SITE_ORIGIN,
   experimental: {
     incrementalBuild: true,
@@ -34,7 +47,7 @@ export default defineConfig({
     dictionaryDownloads(),
     dictionaryIndex(),
     frequencyStatic(),
-    onDemandRoutes(renderDictionaryOnDemand ? ["src/pages/dictionary/[slug].astro"] : []),
+    ...(isPreview ? [] : [dictionaryPrewarm(500)]),
   ],
   publicDir: "./static",
   vite: {

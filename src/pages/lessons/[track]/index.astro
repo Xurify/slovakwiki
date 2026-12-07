@@ -30,5 +30,5 @@ const payload = buildLessonsBootPayload(track.id);
   <LessonsProgressBoot {payload} stage="gate" />
   <LessonTrackPage data={{ track, lessons }} />
   <LessonsProgressBoot {payload} stage="script" />
-  <LessonsProgressClient client:load payload={payload} />
+  <LessonsProgressClient client:load />
 </SiteLayout>

@@ -15,5 +15,5 @@ const payload = buildLessonsBootPayload(null);
   <LessonsProgressBoot {payload} stage="gate" />
   <LessonsIndexPage />
   <LessonsProgressBoot {payload} stage="script" />
-  <LessonsProgressClient client:load payload={payload} />
+  <LessonsProgressClient client:load />
 </SiteLayout>
